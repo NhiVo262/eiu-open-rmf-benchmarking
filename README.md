@@ -191,8 +191,7 @@ src/
 ├── benchmark/
 │   ├── collect/              # rmf/, simulation/ and hardware/ runners and recorders
 │   ├── analyse/              # Feature analysers, validity checks and summaries
-│   ├── data/                 # simulation/ and hardware/ datasets
-│   └── results/              # Report figures and other cited outputs
+│   └── data/                 # simulation/ and hardware/ datasets
 ├── scripts/                  # Container, dependency and network configuration
              
               
@@ -492,8 +491,10 @@ The [evaluation report](benchmark/RESULTS.md) documents these principal findings
 
 ## Known limitations
 
-- Each scenario or baseline route has five repeats. Comparisons are descriptive;
-  statistical significance has not been established.
+- Five repeats were targeted per scenario and per baseline route. Retained counts differ
+  where the retention criteria were not met; see
+  [SYSTEM_UNDER_TEST.md](benchmark/SYSTEM_UNDER_TEST.md), Section 4. Comparisons are
+  descriptive; statistical significance has not been established.
 - N=1 and N=3 are the evaluated fleet sizes. Two points do not establish a scaling law
   or the fleet's operating limit.
 - Robots start at their routes' initial waypoints, constraining task allocation.
@@ -515,6 +516,7 @@ The [evaluation report](benchmark/RESULTS.md) documents these principal findings
 | [Scenario design](benchmark/SCENARIO_DESIGN.md) | Graph, routes, placement and workload limits |
 | [Benchmark architecture](benchmark/ARCHITECTURE.md) | Collection-to-analysis contracts and file layout |
 | [Results and discussion](benchmark/RESULTS.md) | Findings, diagnostics and case studies |
+| [Statistical appendix](benchmark/APPENDIX.md) | Per-feature tables A1–A15 behind the reported findings |
 | [Simulation procedure](benchmark/collect/simulation/PROCEDURE.md) | Simulation collection and analysis |
 | [Hardware procedure](benchmark/collect/hardware/PROCEDURE.md) | Physical setup, collection and troubleshooting |
 
