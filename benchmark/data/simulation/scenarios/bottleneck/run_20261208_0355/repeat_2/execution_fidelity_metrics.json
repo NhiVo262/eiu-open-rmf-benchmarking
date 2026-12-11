@@ -1,0 +1,83 @@
+{
+  "scenario": "simulation/scenarios/bottleneck/run_20261208_0355/repeat_2",
+  "bag": "/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/repeat_2/bag",
+  "analysis_version": 2,
+  "method": "finish_time from the winning bid_response, converted to wall time through the /clock samples bracketing it in simulation; actual finish from the terminal task state. duration_error_pct = (D_actual - D_planned) / D_planned, D_planned from bid_response to the predicted finish, D_actual from award to the terminal state; delta = actual finish - predicted finish, a difference of two instants",
+  "n_tasks_considered": 3,
+  "n_tasks_with_delta": 3,
+  "n_tasks_no_terminal_state": 0,
+  "actual_finish_source": "task terminal transition (websocket task state)",
+  "5a_delta_s": {
+    "n": 3,
+    "mean": 42.52855920791626,
+    "stdev": 38.989824208653864,
+    "min": 18.95777463912964,
+    "max": 87.53322267532349
+  },
+  "5a_duration_error_pct": {
+    "n": 3,
+    "mean": 109.96006590637332,
+    "stdev": 116.0366526761046,
+    "min": 40.60249785614674,
+    "max": 243.91951562170834
+  },
+  "per_task": [
+    {
+      "task_id": "patrol.dispatch-6f0e39b69f",
+      "robot": "tb3_robot1",
+      "t_bid_response_wall": 1796703679.9808223,
+      "finish_time_sim": 95.321382572,
+      "predicted_wall_finish": 1796703715.027233,
+      "clock_extrapolated": false,
+      "t_actual_finish_wall": 1796703736.1219132,
+      "terminal_status": "completed",
+      "t_end_physical_wall": 1796703736.089552,
+      "5a_delta_actual_minus_predicted_s": 21.095,
+      "5a_delta_v1_bid_offset_s": 21.228,
+      "drift_correction_s": -0.133,
+      "queueing_s": 5.313431978225708,
+      "t_award": 1796703685.1790872,
+      "predicted_duration_s": 35.046,
+      "actual_duration_s": 50.943,
+      "5a_duration_error_pct": 45.4
+    },
+    {
+      "task_id": "patrol.dispatch-68081f7415",
+      "robot": "tb3_robot2",
+      "t_bid_response_wall": 1796703685.3802993,
+      "finish_time_sim": 99.511108478,
+      "predicted_wall_finish": 1796703719.2170937,
+      "clock_extrapolated": false,
+      "t_actual_finish_wall": 1796703806.7503164,
+      "terminal_status": "completed",
+      "t_end_physical_wall": 1796703805.789912,
+      "5a_delta_actual_minus_predicted_s": 87.533,
+      "5a_delta_v1_bid_offset_s": 87.657,
+      "drift_correction_s": -0.123,
+      "queueing_s": 10.513267993927002,
+      "t_award": 1796703690.378977,
+      "predicted_duration_s": 33.837,
+      "actual_duration_s": 116.371,
+      "5a_duration_error_pct": 243.9
+    },
+    {
+      "task_id": "patrol.dispatch-1a9ab45360",
+      "robot": "tb3_robot3",
+      "t_bid_response_wall": 1796703690.5800169,
+      "finish_time_sim": 104.759975295,
+      "predicted_wall_finish": 1796703724.4666314,
+      "clock_extrapolated": false,
+      "t_actual_finish_wall": 1796703743.424406,
+      "terminal_status": "completed",
+      "t_end_physical_wall": 1796703742.6895304,
+      "5a_delta_actual_minus_predicted_s": 18.958,
+      "5a_delta_v1_bid_offset_s": 19.082,
+      "drift_correction_s": -0.124,
+      "queueing_s": 15.913235664367676,
+      "t_award": 1796703695.7789795,
+      "predicted_duration_s": 33.887,
+      "actual_duration_s": 47.645,
+      "5a_duration_error_pct": 40.6
+    }
+  ]
+}

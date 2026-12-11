@@ -1,0 +1,108 @@
+{
+  "scenario": "Bottleneck wp_3-wp_4 baseline repeat 1",
+  "bag_path": "/home/eiu/rmf_ws/src/benchmark/data/simulation/baselines/bottleneck_r2/run_20261208_0216/attempt_3/bag",
+  "robots": [
+    "tb3_robot1"
+  ],
+  "analysis_version": 2,
+  "api_state_path": "/home/eiu/rmf_ws/src/benchmark/data/simulation/baselines/bottleneck_r2/run_20261208_0216/api_state_attempt3.jsonl",
+  "n_tasks": 1,
+  "n_tasks_completed": 1,
+  "n_tasks_censored": 0,
+  "n_makespan_unresolved": 0,
+  "makespan_resolution_rate_pct": 100.0,
+  "per_task": [
+    {
+      "task_id": "patrol.dispatch-31598d6a51",
+      "t_submit": 1796696507.952953,
+      "places": [
+        "wp_3",
+        "wp_4"
+      ],
+      "t_bid_notice": 1796696507.960886,
+      "t_bid_response": 1796696507.9623265,
+      "planning_latency_s": 0.0014405250549316406,
+      "dispatch_id": 0,
+      "dispatch_success": true,
+      "t_award": 1796696509.9608824,
+      "route_start_xy": [
+        18.586686207580414,
+        -7.702956449065112
+      ],
+      "robot": "tb3_robot1",
+      "reassigned": false,
+      "task_status": "completed",
+      "t_completed": 1796696558.1057317,
+      "completed": true,
+      "censored": false,
+      "t_last_observed_api": 1796696558.1057317,
+      "queueing_s": 2.0079293251037598,
+      "makespan_incl_transit_s": 50.15277862548828,
+      "t_arrival_at_route_start": 1796696509.9944348,
+      "t_end_physical": 1796696557.2945604,
+      "makespan_s": 48.11129689216614,
+      "censored_lower_bound_s": null,
+      "makespan_unresolved_reason": null
+    }
+  ],
+  "per_robot": {
+    "tb3_robot1": {
+      "n_tasks": 1,
+      "makespan_s": {
+        "n": 1,
+        "mean": 48.11129689216614,
+        "stdev": 0.0,
+        "min": 48.11129689216614,
+        "max": 48.11129689216614
+      },
+      "observed_path_m": 7.329
+    }
+  },
+  "1a_task_dispatch_success_rate_pct": 100.0,
+  "1b_planning_latency_s": {
+    "n": 1,
+    "mean": 0.0014405250549316406,
+    "stdev": 0.0,
+    "min": 0.0014405250549316406,
+    "max": 0.0014405250549316406
+  },
+  "1c_makespan_s": {
+    "n": 1,
+    "mean": 48.11129689216614,
+    "stdev": 0.0,
+    "min": 48.11129689216614,
+    "max": 48.11129689216614
+  },
+  "1c_makespan_incl_transit_s": {
+    "n": 1,
+    "mean": 50.15277862548828,
+    "stdev": 0.0,
+    "min": 50.15277862548828,
+    "max": 50.15277862548828
+  },
+  "1c_queueing_s": {
+    "n": 1,
+    "mean": 2.0079293251037598,
+    "stdev": 0.0,
+    "min": 2.0079293251037598,
+    "max": 2.0079293251037598
+  },
+  "1c_batch_makespan_s": 50.15277862548828,
+  "1c_batch_makespan_status": "complete",
+  "1c_batch_censored_lower_bound_s": null,
+  "1c_batch_makespan_detail": null,
+  "negotiation_message_counts": {
+    "/rmf_traffic/negotiation_notice": 0,
+    "/rmf_traffic/negotiation_proposal": 0,
+    "/rmf_traffic/negotiation_conclusion": 0,
+    "/rmf_traffic/negotiation_rejection": 0,
+    "/rmf_traffic/negotiation_forfeit": 0
+  },
+  "blockade_message_counts": {
+    "/rmf_traffic/blockade_set": 0,
+    "/rmf_traffic/blockade_ready": 0,
+    "/rmf_traffic/blockade_reached": 0,
+    "/rmf_traffic/blockade_release": 0
+  }
+}
+annotated 1 repeat entr(ies) in /home/eiu/rmf_ws/src/benchmark/data/simulation/baselines/bottleneck_r2/run_20261208_0216/attempt_3/repeats_summary.json

@@ -99,7 +99,7 @@ python3 $BENCHMARK/analyse/validity/analyze_lidar_attribution.py \
 # either platform: head presence and corroboration by /fleet_states
 python3 $BENCHMARK/analyse/validity/analyze_lidar_corroboration.py \
   --run-dir <run_dir> [--run-dir ...] \
-  --output $BENCHMARK/diagnostics/<platform>/lidar_corroboration_metrics.json
+  --output $BENCHMARK/data/<platform>/lidar_corroboration_metrics.json
 ```
 
 Per repeat: 7a is the pairwise Euclidean minimum over every frame and every

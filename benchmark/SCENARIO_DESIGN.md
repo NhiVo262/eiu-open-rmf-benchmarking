@@ -35,8 +35,8 @@ Lane configuration: Bottleneck closes wp_6–wp_7; the other scenarios use the u
 | Fleet sizes | N=3 concurrent workloads; N=1 matched-route baselines |
 | Initial poses | First waypoint of each route, facing its second waypoint |
 | Intended assignment | Robot 1 → T1, Robot 2 → T2, Robot 3 → T3; actual awards checked in execution logs |
-| Repetitions | 5 per N=3 scenario/platform; 5 per N=1 route/platform |
-| Retained dataset | 160 repeats: 40 N=3 scenario repeats and 120 N=1 baseline repeats |
+| Repetitions targeted | 5 per N=3 scenario/platform; 5 per N=1 route/platform |
+| Retained dataset | 153 repeats: 35 N=3 scenario repeats and 118 N=1 baseline repeats. Simulation N=3 retains 3 Bottleneck and 2 Head-on repeats, and Bottleneck R2 retains 3 N=1 repeats, after the ground-truth arrival screening in [APPENDIX.md](APPENDIX.md), Section A15. |
 
 Robots are repositioned before each repeat. Matched N=1 runs provide route-level references for execution and stationary time.
 

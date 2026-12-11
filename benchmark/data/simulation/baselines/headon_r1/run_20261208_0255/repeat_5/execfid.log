@@ -1,0 +1,45 @@
+{
+  "scenario": "simulation/baselines/headon_r1/run_20261208_0255/repeat_5",
+  "bag": "/home/eiu/rmf_ws/src/benchmark/data/simulation/baselines/headon_r1/run_20261208_0255/repeat_5/bag",
+  "analysis_version": 2,
+  "method": "finish_time from the winning bid_response, converted to wall time through the /clock samples bracketing it in simulation; actual finish from the terminal task state. duration_error_pct = (D_actual - D_planned) / D_planned, D_planned from bid_response to the predicted finish, D_actual from award to the terminal state; delta = actual finish - predicted finish, a difference of two instants",
+  "n_tasks_considered": 1,
+  "n_tasks_with_delta": 1,
+  "n_tasks_no_terminal_state": 0,
+  "actual_finish_source": "task terminal transition (websocket task state)",
+  "5a_delta_s": {
+    "n": 1,
+    "mean": 0.19602251052856445,
+    "stdev": 0.0,
+    "min": 0.19602251052856445,
+    "max": 0.19602251052856445
+  },
+  "5a_duration_error_pct": {
+    "n": 1,
+    "mean": -5.165562139177112,
+    "stdev": 0.0,
+    "min": -5.165562139177112,
+    "max": -5.165562139177112
+  },
+  "per_task": [
+    {
+      "task_id": "patrol.dispatch-1aa2248c80",
+      "robot": "tb3_robot1",
+      "t_bid_response_wall": 1796699041.157403,
+      "finish_time_sim": 67.929650674,
+      "predicted_wall_finish": 1796699076.0486457,
+      "clock_extrapolated": false,
+      "t_actual_finish_wall": 1796699076.2446682,
+      "terminal_status": "completed",
+      "t_end_physical_wall": 1796699076.2327616,
+      "5a_delta_actual_minus_predicted_s": 0.196,
+      "5a_delta_v1_bid_offset_s": 0.196,
+      "drift_correction_s": 0.0,
+      "queueing_s": 2.1459860801696777,
+      "t_award": 1796699043.1557543,
+      "predicted_duration_s": 34.891,
+      "actual_duration_s": 33.089,
+      "5a_duration_error_pct": -5.2
+    }
+  ]
+}

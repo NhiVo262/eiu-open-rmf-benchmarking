@@ -1,0 +1,195 @@
+{
+  "scenario": "Head-on, N=3, CONFIG_01, repeat 1",
+  "bag_path": "/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_10/bag",
+  "robots": [
+    "tb3_robot1",
+    "tb3_robot2",
+    "tb3_robot3"
+  ],
+  "analysis_version": 2,
+  "api_state_path": "/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/api_state_attempt10.jsonl",
+  "n_tasks": 3,
+  "n_tasks_completed": 3,
+  "n_tasks_censored": 0,
+  "n_makespan_unresolved": 0,
+  "makespan_resolution_rate_pct": 100.0,
+  "per_task": [
+    {
+      "task_id": "patrol.dispatch-73d4e19e89",
+      "t_submit": 1796710379.625978,
+      "places": [
+        "wp_2",
+        "wp_5"
+      ],
+      "t_bid_notice": 1796710379.947447,
+      "t_bid_response": 1796710379.9492152,
+      "planning_latency_s": 0.0017681121826171875,
+      "dispatch_id": 0,
+      "dispatch_success": true,
+      "t_award": 1796710384.947452,
+      "route_start_xy": [
+        18.647486653140287,
+        -6.031494200199116
+      ],
+      "robot": "tb3_robot1",
+      "reassigned": false,
+      "task_status": "completed",
+      "t_completed": 1796710510.6573129,
+      "completed": true,
+      "censored": false,
+      "t_last_observed_api": 1796710510.6573129,
+      "queueing_s": 5.321474075317383,
+      "makespan_incl_transit_s": 131.03133487701416,
+      "t_arrival_at_route_start": 1796710385.0064216,
+      "t_end_physical": 1796710510.606427,
+      "makespan_s": 125.65089130401611,
+      "censored_lower_bound_s": null,
+      "makespan_unresolved_reason": null
+    },
+    {
+      "task_id": "patrol.dispatch-e1732328ce",
+      "t_submit": 1796710379.626016,
+      "places": [
+        "wp_5",
+        "wp_2"
+      ],
+      "t_bid_notice": 1796710385.1474314,
+      "t_bid_response": 1796710385.1480424,
+      "planning_latency_s": 0.0006110668182373047,
+      "dispatch_id": 1,
+      "dispatch_success": true,
+      "t_award": 1796710390.1475074,
+      "route_start_xy": [
+        23.813774512905134,
+        -9.070516470864563
+      ],
+      "robot": "tb3_robot2",
+      "reassigned": false,
+      "task_status": "completed",
+      "t_completed": 1796710503.5568755,
+      "completed": true,
+      "censored": false,
+      "t_last_observed_api": 1796710503.5568755,
+      "queueing_s": 10.521491527557373,
+      "makespan_incl_transit_s": 123.93085956573486,
+      "t_arrival_at_route_start": 1796710390.2064807,
+      "t_end_physical": 1796710503.2064044,
+      "makespan_s": 113.35039472579956,
+      "censored_lower_bound_s": null,
+      "makespan_unresolved_reason": null
+    },
+    {
+      "task_id": "patrol.dispatch-a7ac831f9a",
+      "t_submit": 1796710379.6260412,
+      "places": [
+        "wp_3",
+        "wp_7"
+      ],
+      "t_bid_notice": 1796710390.347414,
+      "t_bid_response": 1796710390.3489654,
+      "planning_latency_s": 0.0015513896942138672,
+      "dispatch_id": 2,
+      "dispatch_success": true,
+      "t_award": 1796710395.3474524,
+      "route_start_xy": [
+        18.586686207580414,
+        -7.702956449065112
+      ],
+      "robot": "tb3_robot3",
+      "reassigned": false,
+      "task_status": "completed",
+      "t_completed": 1796710473.0561986,
+      "completed": true,
+      "censored": false,
+      "t_last_observed_api": 1796710473.0561986,
+      "queueing_s": 15.721411228179932,
+      "makespan_incl_transit_s": 93.43015742301941,
+      "t_arrival_at_route_start": 1796710395.406409,
+      "t_end_physical": 1796710472.3063874,
+      "makespan_s": 77.64978957176208,
+      "censored_lower_bound_s": null,
+      "makespan_unresolved_reason": null
+    }
+  ],
+  "per_robot": {
+    "tb3_robot1": {
+      "n_tasks": 1,
+      "makespan_s": {
+        "n": 1,
+        "mean": 125.65089130401611,
+        "stdev": 0.0,
+        "min": 125.65089130401611,
+        "max": 125.65089130401611
+      },
+      "observed_path_m": 19.868
+    },
+    "tb3_robot2": {
+      "n_tasks": 1,
+      "makespan_s": {
+        "n": 1,
+        "mean": 113.35039472579956,
+        "stdev": 0.0,
+        "min": 113.35039472579956,
+        "max": 113.35039472579956
+      },
+      "observed_path_m": 17.36
+    },
+    "tb3_robot3": {
+      "n_tasks": 1,
+      "makespan_s": {
+        "n": 1,
+        "mean": 77.64978957176208,
+        "stdev": 0.0,
+        "min": 77.64978957176208,
+        "max": 77.64978957176208
+      },
+      "observed_path_m": 12.356
+    }
+  },
+  "1a_task_dispatch_success_rate_pct": 100.0,
+  "1b_planning_latency_s": {
+    "n": 3,
+    "mean": 0.0013101895650227864,
+    "stdev": 0.0006150785482762259,
+    "min": 0.0006110668182373047,
+    "max": 0.0017681121826171875
+  },
+  "1c_makespan_s": {
+    "n": 3,
+    "mean": 105.55035853385925,
+    "stdev": 24.933047654152393,
+    "min": 77.64978957176208,
+    "max": 125.65089130401611
+  },
+  "1c_makespan_incl_transit_s": {
+    "n": 3,
+    "mean": 116.13078395525615,
+    "stdev": 19.977312660330206,
+    "min": 93.43015742301941,
+    "max": 131.03133487701416
+  },
+  "1c_queueing_s": {
+    "n": 3,
+    "mean": 10.521458943684896,
+    "stdev": 5.199968576507841,
+    "min": 5.321474075317383,
+    "max": 15.721411228179932
+  },
+  "1c_batch_makespan_s": 131.03133487701416,
+  "1c_batch_makespan_status": "complete",
+  "1c_batch_censored_lower_bound_s": null,
+  "1c_batch_makespan_detail": null,
+  "negotiation_message_counts": {
+    "/rmf_traffic/negotiation_notice": 2,
+    "/rmf_traffic/negotiation_proposal": 9,
+    "/rmf_traffic/negotiation_conclusion": 2,
+    "/rmf_traffic/negotiation_rejection": 2,
+    "/rmf_traffic/negotiation_forfeit": 0
+  },
+  "blockade_message_counts": {
+    "/rmf_traffic/blockade_set": 0,
+    "/rmf_traffic/blockade_ready": 0,
+    "/rmf_traffic/blockade_reached": 0,
+    "/rmf_traffic/blockade_release": 0
+  }
+}

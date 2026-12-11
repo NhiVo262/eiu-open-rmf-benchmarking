@@ -1,0 +1,141 @@
+[
+  {
+    "repeat": 1,
+    "tasks": [
+      {
+        "request_id": "bench_patrol_1_0_0a01908b-0326-48c9-a623-0334abb25c7a",
+        "places": [
+          "wp_2",
+          "wp_5"
+        ],
+        "submit_wall_time": 1796702894.3583462,
+        "response": {
+          "state": {
+            "booking": {
+              "id": "patrol.dispatch-ae143dc76e",
+              "requester": "benchmark_task_planning",
+              "unix_millis_earliest_start_time": 0,
+              "unix_millis_request_time": 1796702894358
+            },
+            "category": "patrol",
+            "detail": {
+              "places": [
+                "wp_2",
+                "wp_5"
+              ],
+              "rounds": 1
+            },
+            "dispatch": {
+              "errors": [],
+              "status": "queued"
+            },
+            "status": "queued",
+            "unix_millis_start_time": 0
+          },
+          "success": true
+        },
+        "task_id": "patrol.dispatch-ae143dc76e",
+        "terminal_status": null,
+        "task_outcome": "unknown"
+      },
+      {
+        "request_id": "bench_patrol_1_1_f88af4e5-f3b9-4035-b4aa-34ccc7a0642e",
+        "places": [
+          "wp_3",
+          "wp_4"
+        ],
+        "submit_wall_time": 1796702894.3586655,
+        "response": {
+          "state": {
+            "booking": {
+              "id": "patrol.dispatch-d6928fa132",
+              "requester": "benchmark_task_planning",
+              "unix_millis_earliest_start_time": 0,
+              "unix_millis_request_time": 1796702894359
+            },
+            "category": "patrol",
+            "detail": {
+              "places": [
+                "wp_3",
+                "wp_4"
+              ],
+              "rounds": 1
+            },
+            "dispatch": {
+              "errors": [],
+              "status": "queued"
+            },
+            "status": "queued",
+            "unix_millis_start_time": 0
+          },
+          "success": true
+        },
+        "task_id": "patrol.dispatch-d6928fa132",
+        "terminal_status": null,
+        "task_outcome": "unknown"
+      },
+      {
+        "request_id": "bench_patrol_1_2_b6b987d8-ba76-40f7-b04b-61b5b7d49643",
+        "places": [
+          "wp_4",
+          "wp_3"
+        ],
+        "submit_wall_time": 1796702894.3587515,
+        "response": {
+          "state": {
+            "booking": {
+              "id": "patrol.dispatch-ea3ca74e68",
+              "requester": "benchmark_task_planning",
+              "unix_millis_earliest_start_time": 0,
+              "unix_millis_request_time": 1796702894359
+            },
+            "category": "patrol",
+            "detail": {
+              "places": [
+                "wp_4",
+                "wp_3"
+              ],
+              "rounds": 1
+            },
+            "dispatch": {
+              "errors": [],
+              "status": "queued"
+            },
+            "status": "queued",
+            "unix_millis_start_time": 0
+          },
+          "success": true
+        },
+        "task_id": "patrol.dispatch-ea3ca74e68",
+        "terminal_status": null,
+        "task_outcome": "unknown"
+      }
+    ],
+    "requested_tasks": 3,
+    "accepted_tasks": 3,
+    "dispatch_complete": true,
+    "fixed_wait_exceeded": true,
+    "completion_wall_time": 1796703194.648309,
+    "dispatch_status": {
+      "patrol.dispatch-ae143dc76e": 3,
+      "patrol.dispatch-d6928fa132": 3,
+      "patrol.dispatch-ea3ca74e68": 3
+    },
+    "total_distance_m": {
+      "tb3_robot1": 13.429,
+      "tb3_robot2": 5.569,
+      "tb3_robot3": 4.388
+    },
+    "task_released": {
+      "patrol.dispatch-ae143dc76e": true,
+      "patrol.dispatch-d6928fa132": false,
+      "patrol.dispatch-ea3ca74e68": false
+    },
+    "outcome": {
+      "tb3_robot1": "unknown",
+      "tb3_robot2": "unknown",
+      "tb3_robot3": "short_distance"
+    },
+    "outcome_basis": "RMF API terminal status"
+  }
+]

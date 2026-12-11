@@ -15,12 +15,9 @@ src/benchmark/
 │   ├── common/          Shared analysis utilities
 │   ├── validity/        Measurement and dataset-quality checks
 │   └── summary/         F8 and cross-repeat summaries
-├── data/
-│   ├── simulation/      Simulation recordings and metrics
-│   └── hardware/        Hardware recordings and metrics
-└── diagnostics/
-    ├── simulation/
-    └── hardware/
+└── data/
+    ├── simulation/      Simulation recordings and metrics
+    └── hardware/        Hardware recordings and metrics
 ```
 
 ## 2. Components
@@ -84,7 +81,7 @@ F7 uses analyze_safety_tracker.py for /fleet_states pose separation and analyze_
 | Hardware | N=1 | hardware/run_hardware_baselines.sh | 12 routes × 5 repeats |
 | Hardware | N=3 | hardware/run_hardware_scenarios.sh | 4 scenarios × 5 repeats |
 
-Dataset: 160 retained repeats across both platforms. Each N=1 repeat contains one robot-task; each N=3 repeat contains three dependent robot-tasks.
+Dataset: 153 retained repeats across both platforms (35 N=3 and 118 N=1), selected from the collected attempts by the retention criteria in [SYSTEM_UNDER_TEST.md](SYSTEM_UNDER_TEST.md), Section 4. Each N=1 repeat contains one robot-task; each N=3 repeat contains three dependent robot-tasks.
 
 ```text
 data/<platform>/

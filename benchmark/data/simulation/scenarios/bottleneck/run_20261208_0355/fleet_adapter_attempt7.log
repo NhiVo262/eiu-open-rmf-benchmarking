@@ -1,0 +1,713 @@
+[INFO] [launch]: All log files can be found below /home/eiu/.ros/log/2026-12-08-04-29-13-543825-nhi-Nitro-AN515-57-33947
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rmf_traffic_schedule-1]: process started with pid [33955]
+[INFO] [rmf_traffic_blockade-2]: process started with pid [33956]
+[INFO] [building_map_server-3]: process started with pid [33957]
+[INFO] [door_supervisor-4]: process started with pid [33958]
+[INFO] [lift_supervisor-5]: process started with pid [33959]
+[INFO] [mutex_group_supervisor-6]: process started with pid [33960]
+[INFO] [rmf_task_dispatcher-7]: process started with pid [33961]
+[INFO] [static_transform_publisher-8]: process started with pid [33962]
+[INFO] [navgraph_visualizer_node-9]: process started with pid [33963]
+[INFO] [floorplan_visualizer_node-10]: process started with pid [33964]
+[INFO] [schedule_visualizer_node-11]: process started with pid [33965]
+[INFO] [fleetstates_visualizer_node-12]: process started with pid [33966]
+[INFO] [python3-13]: process started with pid [33967]
+[door_supervisor-4] 1796704153.649586 [4] door_super: 192.168.10.0: optional interface was not found.
+[door_supervisor-4] 1796704153.649606 [4] door_super: selected interface "lo" is not multicast-capable: disabling multicast
+[rmf_traffic_schedule-1] 1796704153.668234 [4] rmf_traffi: 192.168.10.0: optional interface was not found.
+[rmf_traffic_schedule-1] 1796704153.669341 [4] rmf_traffi: selected interface "lo" is not multicast-capable: disabling multicast
+[rmf_traffic_schedule-1] [INFO] [1796704153.682088463] [rmf_traffic_schedule_primary]: Successfully loaded logfile .rmf_schedule_node.yaml 
+[rmf_traffic_schedule-1] [INFO] [1796704153.686162120] [rmf_traffic_schedule_primary]: Set up heartbeat on /rmf_traffic/heartbeat with liveliness lease duration of 10000 ms and deadline of 10000 ms
+[lift_supervisor-5] 1796704153.692638 [4] lift_super: 192.168.10.0: optional interface was not found.
+[lift_supervisor-5] 1796704153.692659 [4] lift_super: selected interface "lo" is not multicast-capable: disabling multicast
+[rmf_traffic_schedule-1] [INFO] [1796704153.693204373] [rmf_traffic_schedule_primary]: Beginning traffic schedule node
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.696752517] [rclcpp]: signal handler installed
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.697156676] [rmw_cyclonedds_cpp]: Config XML is <CycloneDDS><Domain><Discovery><ParticipantIndex>auto</ParticipantIndex><MaxAutoParticipantIndex>32</MaxAutoParticipantIndex></Discovery></Domain></CycloneDDS>,file:///home/eiu/rmf_ws/src/scripts/cyclonedds_ros.xml
+[rmf_task_dispatcher-7] ~Initializing Dispatcher Node~
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.697600979] [rclcpp]: deferred_signal_handler(): waiting for SIGINT/SIGTERM or uninstall
+[schedule_visualizer_node-11] 1796704153.697769 [4] schedule_v: 192.168.10.0: optional interface was not found.
+[schedule_visualizer_node-11] 1796704153.697780 [4] schedule_v: selected interface "lo" is not multicast-capable: disabling multicast
+[rmf_task_dispatcher-7] 1796704153.699136 [4] rmf_task_d: 192.168.10.0: optional interface was not found.
+[rmf_task_dispatcher-7] 1796704153.699158 [4] rmf_task_d: selected interface "lo" is not multicast-capable: disabling multicast
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.706396666] [rmw_cyclonedds_cpp]: ************ Service Details *********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.709394944] [rmw_cyclonedds_cpp]: Sub Topic rq/rmf_dispatcher_node/get_parametersRequest
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.710333233] [rmw_cyclonedds_cpp]: Pub Topic rr/rmf_dispatcher_node/get_parametersReply
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.710342011] [rmw_cyclonedds_cpp]: ***********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.711087242] [rmw_cyclonedds_cpp]: ************ Service Details *********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.711095254] [rmw_cyclonedds_cpp]: Sub Topic rq/rmf_dispatcher_node/get_parameter_typesRequest
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.711097976] [rmw_cyclonedds_cpp]: Pub Topic rr/rmf_dispatcher_node/get_parameter_typesReply
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.711100430] [rmw_cyclonedds_cpp]: ***********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.712167927] [rmw_cyclonedds_cpp]: ************ Service Details *********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.712190371] [rmw_cyclonedds_cpp]: Sub Topic rq/rmf_dispatcher_node/set_parametersRequest
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.712197537] [rmw_cyclonedds_cpp]: Pub Topic rr/rmf_dispatcher_node/set_parametersReply
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.712204591] [rmw_cyclonedds_cpp]: ***********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.712739601] [rmw_cyclonedds_cpp]: ************ Service Details *********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.712756880] [rmw_cyclonedds_cpp]: Sub Topic rq/rmf_dispatcher_node/set_parameters_atomicallyRequest
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.712762945] [rmw_cyclonedds_cpp]: Pub Topic rr/rmf_dispatcher_node/set_parameters_atomicallyReply
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.712772471] [rmw_cyclonedds_cpp]: ***********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.717855023] [rmw_cyclonedds_cpp]: ************ Service Details *********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.717881495] [rmw_cyclonedds_cpp]: Sub Topic rq/rmf_dispatcher_node/describe_parametersRequest
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.717885794] [rmw_cyclonedds_cpp]: Pub Topic rr/rmf_dispatcher_node/describe_parametersReply
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.717889117] [rmw_cyclonedds_cpp]: ***********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.718849470] [rmw_cyclonedds_cpp]: ************ Service Details *********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.718861595] [rmw_cyclonedds_cpp]: Sub Topic rq/rmf_dispatcher_node/list_parametersRequest
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.718863906] [rmw_cyclonedds_cpp]: Pub Topic rr/rmf_dispatcher_node/list_parametersReply
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.718866185] [rmw_cyclonedds_cpp]: ***********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.720980298] [rmw_cyclonedds_cpp]: ************ Service Details *********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.720991899] [rmw_cyclonedds_cpp]: Sub Topic rq/rmf_dispatcher_node/get_type_descriptionRequest
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.720994851] [rmw_cyclonedds_cpp]: Pub Topic rr/rmf_dispatcher_node/get_type_descriptionReply
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.720996842] [rmw_cyclonedds_cpp]: ***********
+[schedule_visualizer_node-11] [INFO] [1796704153.720685016] [schedule_visualizer_node]: Setting parameter rate to 1.000000
+[schedule_visualizer_node-11] [INFO] [1796704153.720774548] [schedule_visualizer_node]: Setting parameter path_width to 0.200000
+[schedule_visualizer_node-11] [INFO] [1796704153.720827168] [schedule_visualizer_node]: Setting parameter initial_map_name to world_tb3
+[schedule_visualizer_node-11] [INFO] [1796704153.720871323] [schedule_visualizer_node]: Setting parameter wait_secs to 10
+[schedule_visualizer_node-11] [INFO] [1796704153.720888540] [schedule_visualizer_node]: Setting parameter port to 8006
+[schedule_visualizer_node-11] [INFO] [1796704153.720905696] [schedule_visualizer_node]: Setting parameter retained_history_count to 0
+[mutex_group_supervisor-6] 1796704153.722447 [4] mutex_grou: 192.168.10.0: optional interface was not found.
+[mutex_group_supervisor-6] 1796704153.722464 [4] mutex_grou: selected interface "lo" is not multicast-capable: disabling multicast
+[rmf_task_dispatcher-7] [INFO] [1796704153.723898243] [rmf_dispatcher_node]:  Declared Time Window Param as: 5.000000 secs
+[rmf_task_dispatcher-7] [INFO] [1796704153.724001695] [rmf_dispatcher_node]:  Declared Terminated Tasks Max Size Param as: 100
+[rmf_task_dispatcher-7] [INFO] [1796704153.724024485] [rmf_dispatcher_node]:  Declared publish_active_tasks_period as: 2 secs
+[rmf_task_dispatcher-7] [INFO] [1796704153.724041823] [rmf_dispatcher_node]:  Use timestamp with task_id: false
+[rmf_task_dispatcher-7] [INFO] [1796704153.724057736] [rmf_dispatcher_node]:  Use unique hex string with task_id: true
+[rmf_task_dispatcher-7] [INFO] [1796704153.724080202] [rmf_dispatcher_node]: API server URI: [ws://127.0.0.1:8411]
+[rmf_task_dispatcher-7] [INFO] [1796704153.726689712] [rmf_dispatcher_node]: Attempting to connect to ws://127.0.0.1:8411
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728060787] [rmw_cyclonedds_cpp]: ************ Service Details *********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728089046] [rmw_cyclonedds_cpp]: Sub Topic rq/submit_taskRequest
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728091562] [rmw_cyclonedds_cpp]: Pub Topic rr/submit_taskReply
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728093592] [rmw_cyclonedds_cpp]: ***********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728744963] [rmw_cyclonedds_cpp]: ************ Service Details *********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728756466] [rmw_cyclonedds_cpp]: Sub Topic rq/cancel_taskRequest
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728759165] [rmw_cyclonedds_cpp]: Pub Topic rr/cancel_taskReply
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728761358] [rmw_cyclonedds_cpp]: ***********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728917320] [rmw_cyclonedds_cpp]: ************ Service Details *********
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728922151] [rmw_cyclonedds_cpp]: Sub Topic rq/get_dispatchesRequest
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728924581] [rmw_cyclonedds_cpp]: Pub Topic rr/get_dispatchesReply
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.728926803] [rmw_cyclonedds_cpp]: ***********
+[rmf_task_dispatcher-7] [INFO] [1796704153.729064682] [rmf_dispatcher_node]: Starting task dispatcher node
+[fleetstates_visualizer_node-12] 1796704153.740457 [4] fleetstate: 192.168.10.0: optional interface was not found.
+[fleetstates_visualizer_node-12] 1796704153.740477 [4] fleetstate: selected interface "lo" is not multicast-capable: disabling multicast
+[fleetstates_visualizer_node-12] [INFO] [1796704153.755355020] [fleet_states_visualizer]: Configuring fleet_states_visualizer...
+[fleetstates_visualizer_node-12] [INFO] [1796704153.755818430] [fleet_states_visualizer]: Setting parameter initial_map_name to L1
+[fleetstates_visualizer_node-12] [INFO] [1796704153.755932895] [fleet_states_visualizer]: Setting parameter fleet_state_nose_scale to 0.500000
+[static_transform_publisher-8] [WARN] [1796704153.755903438] []: Old-style arguments are deprecated; see --help for new-style arguments
+[fleetstates_visualizer_node-12] [INFO] [1796704153.769612898] [fleet_states_visualizer]: Running fleet_states_visualizer...
+[rmf_task_dispatcher-7] [INFO] [1796704153.780867799] [rmf_dispatcher_node]: Succesfully connected to ws://127.0.0.1:8411
+[rmf_task_dispatcher-7] [INFO] [1796704153.780938059] [rmf_dispatcher_node]: Connected to server
+[rmf_task_dispatcher-7] [INFO] [1796704153.780952994] [rmf_dispatcher_node]: Attempting queue flush if connected
+[rmf_task_dispatcher-7] [DEBUG] [1796704153.780961993] [rmf_dispatcher_node]: Emptied queue
+[static_transform_publisher-8] 1796704153.815528 [4] static_tra: 192.168.10.0: optional interface was not found.
+[static_transform_publisher-8] 1796704153.815549 [4] static_tra: selected interface "lo" is not multicast-capable: disabling multicast
+[navgraph_visualizer_node-9] 1796704153.818245 [4] navgraph_v: 192.168.10.0: optional interface was not found.
+[navgraph_visualizer_node-9] 1796704153.818261 [4] navgraph_v: selected interface "lo" is not multicast-capable: disabling multicast
+[rmf_traffic_blockade-2] 1796704153.820634 [4] rmf_traffi: 192.168.10.0: optional interface was not found.
+[rmf_traffic_blockade-2] 1796704153.820652 [4] rmf_traffi: selected interface "lo" is not multicast-capable: disabling multicast
+[floorplan_visualizer_node-10] 1796704153.831052 [4] floorplan_: 192.168.10.0: optional interface was not found.
+[floorplan_visualizer_node-10] 1796704153.831083 [4] floorplan_: selected interface "lo" is not multicast-capable: disabling multicast
+[navgraph_visualizer_node-9] [INFO] [1796704153.845282293] [navgraph_visualizer]: Setting parameter initial_map_name to world_tb3
+[navgraph_visualizer_node-9] [INFO] [1796704153.845427780] [navgraph_visualizer]: Setting parameter lane_width to 0.500000
+[navgraph_visualizer_node-9] [INFO] [1796704153.845470554] [navgraph_visualizer]: Setting parameter lane_transparency to 0.500000
+[navgraph_visualizer_node-9] [INFO] [1796704153.845503675] [navgraph_visualizer]: Setting parameter waypoint_scale to 1.000000
+[navgraph_visualizer_node-9] [INFO] [1796704153.845535958] [navgraph_visualizer]: Setting parameter text_scale to 1.000000
+[floorplan_visualizer_node-10] [INFO] [1796704153.851011528] [floorplan_visualizer]: Configuring floorplan_visualizer...
+[floorplan_visualizer_node-10] [INFO] [1796704153.851150570] [floorplan_visualizer]: Setting parameter initial_map_name to world_tb3
+[static_transform_publisher-8] [INFO] [1796704153.853930470] [static_transform_publisher_UcS10WxkHSjwWOzI]: Spinning until stopped - publishing transform
+[static_transform_publisher-8] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-8] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-8] from 'map' to 'world_tb3'
+[floorplan_visualizer_node-10] [INFO] [1796704153.866295355] [floorplan_visualizer]: Running floorplan_visualizer...
+[navgraph_visualizer_node-9] [INFO] [1796704153.943650502] [navgraph_visualizer]: NavGraph visualizer is running...
+[rmf_traffic_blockade-2] [INFO] [1796704153.972352226] [rmf_traffic_blockade_node]: Beginning traffic blockade node
+[rmf_traffic_schedule-1] [INFO] [1796704154.484894585] [rmf_traffic_schedule_primary]: Registered new query [1]
+[schedule_visualizer_node-11] [INFO] [1796704154.492773151] [schedule_data_node]: Registering to query topic rmf_traffic/query_update_1
+[schedule_visualizer_node-11] [INFO] [1796704154.494899897] [schedule_data_node]: [rmf_traffic_ros2::MirrorManager::request_update] Requesting changes for query ID [1] since beginning of recorded history
+[rmf_traffic_schedule-1] [INFO] [1796704154.542399600] [rmf_traffic_schedule_primary]: [ScheduleNode::update_mirrors] Sending remedial update starting from the beginning going to 3 for query 1
+[schedule_visualizer_node-11] [INFO] [1796704154.749183436] [schedule_visualizer_node]: Successfully connected to rmf_traffic_schedule node.
+[schedule_visualizer_node-11] [INFO] [1796704154.750872223] [schedule_data_node]: Mirror handling new sync of 1 queries from schedule node [2292bd9d-4156-4864-a430-e338ab245af8]
+[building_map_server-3] 1796704155.315153 [4] building_m: 192.168.10.0: optional interface was not found.
+[building_map_server-3] 1796704155.315169 [4] building_m: selected interface "lo" is not multicast-capable: disabling multicast
+[building_map_server-3] [INFO] [1796704155.424100901] [building_map_server]: loading map path: /home/eiu/rmf_ws/install/tb3_fleet/share/tb3_fleet/maps/turtlebot3_world/world_tb3.building.yaml
+[python3-13] [retreat_to_charger_interval] value is not provided, default to 10 seconds
+[python3-13] Finishing request: nothing
+[python3-13] Fleet is not configured to perform any finishing request
+[python3-13] Maximum delay is not provided, default to 10.0
+[python3-13] 1796704155.433435 [4]    python3: 192.168.10.0: optional interface was not found.
+[python3-13] 1796704155.433460 [4]    python3: selected interface "lo" is not multicast-capable: disabling multicast
+[building_map_server-3] [INFO] [1796704155.480030793] [building_map_server]: opening: /home/eiu/rmf_ws/install/tb3_fleet/share/tb3_fleet/maps/turtlebot3_world/map.png
+[building_map_server-3] [INFO] [1796704155.481230639] [building_map_server]: read 7032 byte image
+[building_map_server-3] [INFO] [1796704155.483412672] [building_map_server]: unable to generate GeoJSON for this map.
+[building_map_server-3] [INFO] [1796704155.495917278] [building_map_server]: publishing map...
+[building_map_server-3] [INFO] [1796704155.497985280] [building_map_server]: ready to serve map: "world_tb3"  Ctrl+C to exit...
+[python3-13] [INFO] [1796704155.610271825] [tb3_fleet_fleet_adapter]: Parameter [discovery_timeout] set to: 60.000000
+[rmf_traffic_schedule-1] [INFO] [1796704155.765638970] [rmf_traffic_schedule_primary]: A new mirror is tracking query ID [1]
+[schedule_visualizer_node-11] [INFO] [1796704155.765792941] [schedule_data_node]: Mirror handling new sync of 1 queries from schedule node [2292bd9d-4156-4864-a430-e338ab245af8]
+[python3-13] [INFO] [1796704155.768662927] [tb3_fleet_fleet_adapter]: Registering to query topic rmf_traffic/query_update_1
+[python3-13] [INFO] [1796704155.816024850] [tb3_fleet_fleet_adapter]: Mirror handling new sync of 1 queries from schedule node [2292bd9d-4156-4864-a430-e338ab245af8]
+[python3-13] [INFO] [1796704156.831795171] [tb3_fleet_command_handle]: Transformation error estimate for world_tb3: 0.0
+[python3-13] [INFO] [1796704156.846798412] [tb3_fleet_fleet_adapter]: Attempting to connect to ws://127.0.0.1:8411
+[python3-13] [INFO] [1796704156.848104897] [tb3_fleet_fleet_adapter]: Fleet [tb3_fleet] is configured to perform patrol tasks
+[python3-13] [INFO] [1796704156.848171899] [tb3_fleet_fleet_adapter]: Finished configuring Easy Full Control adapter for fleet [tb3_fleet]
+[python3-13] [INFO] [1796704156.849385961] [tb3_fleet_fleet_adapter]: Succesfully connected to ws://127.0.0.1:8411
+[python3-13] [INFO] [1796704156.849441524] [tb3_fleet_fleet_adapter]: Connected to server
+[python3-13] [INFO] [1796704156.849456183] [tb3_fleet_fleet_adapter]: Sent all updates
+[python3-13] [INFO] [1796704156.849462157] [tb3_fleet_fleet_adapter]: Attempting queue flush if connected
+[python3-13] [INFO] [1796704159.858072907] [tb3_fleet_command_handle]: Initializing robot [tb3_robot3]...
+[python3-13] [INFO] [1796704159.858553560] [tb3_fleet_fleet_adapter]: Adding robot [tb3_robot3] to fleet [tb3_fleet].
+[rmf_traffic_schedule-1] [INFO] [1796704159.859249047] [rmf_traffic_schedule_primary]: Registered participant [0] named [tb3_robot3] owned by [tb3_fleet]
+[python3-13] [INFO] [1796704159.862546246] [tb3_fleet_fleet_adapter]: Added a robot named [tb3_robot3] with participant ID [0]
+[python3-13] [INFO] [1796704159.863770546] [tb3_fleet_fleet_adapter]: Successfully added robot [tb3_robot3] to the fleet [tb3_fleet].
+[python3-13] [INFO] [1796704159.863832971] [tb3_fleet_fleet_adapter]: Charger waypoint for robot [tb3_fleet/tb3_robot3] set to index [4]
+[python3-13] [INFO] [1796704159.863964652] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704159.863982426] [tb3_fleet_fleet_adapter]: Got distance from [5] as 0.000000
+[python3-13] [INFO] [1796704159.864018127] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot3] to [wp_4] from one of these locations:
+[python3-13]  -- world_tb3 < 23.6479 -4.81414> [wp_4] | on waypoint | orientation -168.918
+[python3-13] [INFO] [1796704159.864323718] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_4] for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704159.865093529] [tb3_fleet_command_handle]: command [tb3_robot3] task=[wait.tb3_robot3.tb3_fleet-0] destination=[wp_4] graph_index=5 map=[world_tb3] pose=(23.445, -4.716, -2.948) d_xy=0.226 d_yaw=0.000 previous_goal=none
+[python3-13] [INFO] [1796704159.865658174] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [23.6479233  -4.81413528 -2.94818259] on map [world_tb3]
+[python3-13] [INFO] [1796704159.868577158] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.002s.
+[python3-13] [INFO] [1796704159.869142969] [tb3_fleet_command_handle]: [tb3_robot3] command 1 accepted by Nav2 (goal [10, 162, 109, 165, 70, 236, 118, 20, 155, 48, 83, 72, 126, 247, 36, 181])
+[python3-13] [INFO] [1796704162.859948687] [tb3_fleet_command_handle]: Initializing robot [tb3_robot2]...
+[python3-13] [INFO] [1796704162.860239854] [tb3_fleet_fleet_adapter]: Adding robot [tb3_robot2] to fleet [tb3_fleet].
+[rmf_traffic_schedule-1] [INFO] [1796704162.860501748] [rmf_traffic_schedule_primary]: Registered participant [1] named [tb3_robot2] owned by [tb3_fleet]
+[python3-13] [INFO] [1796704162.863330970] [tb3_fleet_fleet_adapter]: Added a robot named [tb3_robot2] with participant ID [1]
+[python3-13] [INFO] [1796704162.864197870] [tb3_fleet_fleet_adapter]: Successfully added robot [tb3_robot2] to the fleet [tb3_fleet].
+[python3-13] [INFO] [1796704162.864246671] [tb3_fleet_fleet_adapter]: Charger waypoint for robot [tb3_fleet/tb3_robot2] set to index [7]
+[python3-13] [INFO] [1796704162.864376800] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704162.864396721] [tb3_fleet_fleet_adapter]: Got distance from [1] as 0.000000
+[python3-13] [INFO] [1796704162.864431269] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot2] to [wp_3] from one of these locations:
+[python3-13]  -- world_tb3 < 18.5867 -7.70296> [wp_3] | on waypoint | orientation 82.9934
+[python3-13] [INFO] [1796704162.864971162] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_3] for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704162.865672648] [tb3_fleet_command_handle]: command [tb3_robot2] task=[wait.tb3_robot2.tb3_fleet-0] destination=[wp_3] graph_index=1 map=[world_tb3] pose=(18.599, -7.885, 1.449) d_xy=0.182 d_yaw=0.000 previous_goal=none
+[python3-13] [INFO] [1796704162.866434218] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [18.58668621 -7.70295645  1.44850855] on map [world_tb3]
+[python3-13] [INFO] [1796704162.868340685] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.001s.
+[python3-13] [INFO] [1796704162.868803593] [tb3_fleet_command_handle]: [tb3_robot2] command 1 accepted by Nav2 (goal [207, 184, 90, 160, 195, 239, 168, 186, 63, 2, 195, 203, 152, 214, 224, 133])
+[python3-13] [INFO] [1796704165.861416488] [tb3_fleet_command_handle]: Initializing robot [tb3_robot1]...
+[python3-13] [INFO] [1796704165.861674714] [tb3_fleet_fleet_adapter]: Adding robot [tb3_robot1] to fleet [tb3_fleet].
+[rmf_traffic_schedule-1] [INFO] [1796704165.861932468] [rmf_traffic_schedule_primary]: Registered participant [2] named [tb3_robot1] owned by [tb3_fleet]
+[python3-13] [INFO] [1796704165.863958009] [tb3_fleet_command_handle]: [tb3_robot3] lost-state check active: merge budget 0.300m x up to 10 = 3.00m, 18 lanes on map [world_tb3].
+[python3-13] [INFO] [1796704165.864896021] [tb3_fleet_command_handle]: Started update thread with period 0.100s
+[python3-13] [INFO] [1796704165.865594536] [tb3_fleet_fleet_adapter]: Added a robot named [tb3_robot1] with participant ID [2]
+[python3-13] [INFO] [1796704165.866023445] [tb3_fleet_command_handle]: Navigation goal [10, 162, 109, 165, 70, 236, 118, 20, 155, 48, 83, 72, 126, 247, 36, 181] reached
+[python3-13] [INFO] [1796704165.866896592] [tb3_fleet_command_handle]: [tb3_robot2] lost-state check active: merge budget 0.300m x up to 10 = 3.00m, 18 lanes on map [world_tb3].
+[python3-13] [INFO] [1796704165.867315766] [tb3_fleet_fleet_adapter]: Successfully added robot [tb3_robot1] to the fleet [tb3_fleet].
+[python3-13] [INFO] [1796704165.868201164] [tb3_fleet_fleet_adapter]: Charger waypoint for robot [tb3_fleet/tb3_robot1] set to index [8]
+[python3-13] [INFO] [1796704165.868362840] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704165.868388972] [tb3_fleet_fleet_adapter]: Got distance from [0] as 0.000000
+[python3-13] [INFO] [1796704165.868435129] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot1] to [wp_2] from one of these locations:
+[python3-13]  -- world_tb3 < 18.6475 -6.03149> [wp_2] | on waypoint | orientation -93.7055
+[python3-13] [INFO] [1796704165.868667241] [tb3_fleet_command_handle]: Navigation goal [207, 184, 90, 160, 195, 239, 168, 186, 63, 2, 195, 203, 152, 214, 224, 133] reached
+[python3-13] [INFO] [1796704165.869068864] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_2] for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704165.869382776] [tb3_fleet_command_handle]: [tb3_robot1] lost-state check active: merge budget 0.300m x up to 10 = 3.00m, 18 lanes on map [world_tb3].
+[python3-13] [WARN] [1796704165.870923694] [tb3_fleet_command_handle]: Update cycle took 52.11s, expected 0.10s.
+[python3-13] [INFO] [1796704165.872094500] [tb3_fleet_command_handle]: command [tb3_robot1] task=[wait.tb3_robot1.tb3_fleet-0] destination=[wp_2] graph_index=0 map=[world_tb3] pose=(18.682, -6.254, -1.635) d_xy=0.225 d_yaw=0.000 previous_goal=none
+[python3-13] [INFO] [1796704165.872608567] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [18.64748665 -6.0314942  -1.63546944] on map [world_tb3]
+[python3-13] [INFO] [1796704165.874062728] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.001s.
+[python3-13] [INFO] [1796704165.874569723] [tb3_fleet_command_handle]: [tb3_robot1] command 1 accepted by Nav2 (goal [247, 106, 212, 196, 146, 226, 5, 99, 230, 58, 13, 155, 248, 80, 235, 185])
+[python3-13] [INFO] [1796704165.970520460] [tb3_fleet_command_handle]: Navigation goal [247, 106, 212, 196, 146, 226, 5, 99, 230, 58, 13, 155, 248, 80, 235, 185] reached
+[python3-13] [WARN] [1796704166.857197510] [tb3_fleet_command_handle]: Canary heartbeat late by 10.34s (tick interval 1.0s).
+[python3-13] [INFO] [1796704171.001304742] [tb3_fleet_command_handle]: Update loop: 50 cycles, avg=1.042s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704173.781097300] [tb3_fleet_fleet_adapter]: Planning for [3] robot(s) and [0] request(s)
+[python3-13] [INFO] [1796704176.349580285] [tb3_fleet_command_handle]: Update loop: 100 cycles, avg=0.521s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704181.462037134] [tb3_fleet_command_handle]: Update loop: 150 cycles, avg=0.347s, max=52.110s, target=0.100s.
+[schedule_visualizer_node-11] [INFO] [1796704185.971370609] [schedule_data_node]: Requesting new schedule update because update timed out
+[schedule_visualizer_node-11] [INFO] [1796704185.971422478] [schedule_data_node]: [rmf_traffic_ros2::MirrorManager::request_update] Requesting changes for query ID [1] since version [15]
+[python3-13] [INFO] [1796704185.971438103] [tb3_fleet_fleet_adapter]: Requesting new schedule update because update timed out
+[python3-13] [INFO] [1796704185.971469286] [tb3_fleet_fleet_adapter]: [rmf_traffic_ros2::MirrorManager::request_update] Requesting changes for query ID [1] since version [15]
+[python3-13] [INFO] [1796704186.488911428] [tb3_fleet_command_handle]: Update loop: 200 cycles, avg=0.261s, max=52.110s, target=0.100s.
+[rmf_task_dispatcher-7] [INFO] [1796704186.586601012] [rmf_dispatcher_node]: Add Task [patrol.dispatch-c3a01ec798] to a bidding queue
+[rmf_task_dispatcher-7] [INFO] [1796704186.586829772] [rmf_dispatcher_node]: Add Task [patrol.dispatch-3ab2d94de6] to a bidding queue
+[rmf_task_dispatcher-7] [INFO] [1796704186.586931008] [rmf_dispatcher_node]: Add Task [patrol.dispatch-e042fd43e6] to a bidding queue
+[rmf_task_dispatcher-7] [INFO] [1796704186.728421517] [rmf_dispatcher_node]:  - Start new bidding task: patrol.dispatch-c3a01ec798
+[python3-13] [INFO] [1796704186.728731336] [tb3_fleet_fleet_adapter]: [Bidder] Received Bidding notice for task_id [patrol.dispatch-c3a01ec798]
+[python3-13] [INFO] [1796704186.728941062] [tb3_fleet_fleet_adapter]: Planning for [3] robot(s) and [1] request(s)
+[python3-13] [INFO] [1796704186.730483325] [tb3_fleet_fleet_adapter]: Submitted BidProposal to accommodate task [patrol.dispatch-c3a01ec798] by robot [tb3_robot1] with new cost [107.853682]
+[rmf_task_dispatcher-7] [DEBUG] [1796704186.730614657] [rmf_dispatcher_node]: [Auctioneer] Receive proposal from task_id: patrol.dispatch-c3a01ec798 | from: tb3_fleet
+[python3-13] [INFO] [1796704190.068950466] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704190.068992674] [tb3_fleet_fleet_adapter]: Got distance from [5] as 0.000000
+[python3-13] [INFO] [1796704190.069024992] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot3] to [wp_4] from one of these locations:
+[python3-13]  -- world_tb3 < 23.6479 -4.81414> [wp_4] | on waypoint | orientation -168.918
+[python3-13] [INFO] [1796704190.069245343] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_4] for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704190.070096266] [tb3_fleet_command_handle]: command [tb3_robot3] task=[wait.tb3_robot3.tb3_fleet-0] destination=[wp_4] graph_index=5 map=[world_tb3] pose=(23.445, -4.716, -2.948) d_xy=0.226 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704190.070573868] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [23.6479233  -4.81413528 -2.94818259] on map [world_tb3]
+[python3-13] [WARN] [1796704190.071331462] [tb3_fleet_fleet_adapter]: Failed to update using patch for DB version 16 (mirror version: none, patch base: 15); requesting new update
+[python3-13] [INFO] [1796704190.071356150] [tb3_fleet_fleet_adapter]: [rmf_traffic_ros2::MirrorManager::request_update] Requesting changes for query ID [1] since beginning of recorded history
+[schedule_visualizer_node-11] [WARN] [1796704190.071338966] [schedule_data_node]: Failed to update using patch for DB version 16 (mirror version: none, patch base: 15); requesting new update
+[schedule_visualizer_node-11] [INFO] [1796704190.071375585] [schedule_data_node]: [rmf_traffic_ros2::MirrorManager::request_update] Requesting changes for query ID [1] since beginning of recorded history
+[python3-13] [INFO] [1796704190.072126823] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.001s.
+[python3-13] [INFO] [1796704190.072687895] [tb3_fleet_command_handle]: [tb3_robot3] command 2 accepted by Nav2 (goal [210, 94, 165, 211, 249, 25, 4, 89, 239, 128, 63, 117, 166, 172, 149, 72])
+[rmf_traffic_schedule-1] [INFO] [1796704190.081555801] [rmf_traffic_schedule_primary]: [ScheduleNode::update_mirrors] Sending remedial update starting from the beginning going to 16 for query 1
+[python3-13] [INFO] [1796704190.189308217] [tb3_fleet_command_handle]: Navigation goal [210, 94, 165, 211, 249, 25, 4, 89, 239, 128, 63, 117, 166, 172, 149, 72] reached
+[python3-13] [INFO] [1796704191.487409591] [tb3_fleet_command_handle]: Update loop: 250 cycles, avg=0.208s, max=52.110s, target=0.100s.
+[rmf_task_dispatcher-7] [DEBUG] [1796704191.728048055] [rmf_dispatcher_node]: Bidding Deadline reached for [patrol.dispatch-c3a01ec798]
+[rmf_task_dispatcher-7] [INFO] [1796704191.728104367] [rmf_dispatcher_node]: Determined winning Fleet Adapter: [tb3_fleet], from 1 responses
+[rmf_task_dispatcher-7] [INFO] [1796704191.728116465] [rmf_dispatcher_node]: Dispatcher Bidding Result: task [patrol.dispatch-c3a01ec798] is awarded to fleet adapter [tb3_fleet], with expected robot [tb3_robot1].
+[python3-13] [INFO] [1796704191.728351750] [tb3_fleet_fleet_adapter]: Bid for task_id [patrol.dispatch-c3a01ec798] awarded to fleet [tb3_fleet]. Processing request...
+[python3-13] [INFO] [1796704191.729052775] [tb3_fleet_fleet_adapter]: Canceling responsive wait for [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704191.729090401] [tb3_fleet_fleet_adapter]: Canceling go_to_place for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704191.729259677] [tb3_fleet_fleet_adapter]: TaskAssignments updated for robots in fleet [tb3_fleet] to accommodate task_id [patrol.dispatch-c3a01ec798]
+[python3-13] [INFO] [1796704191.729341990] [tb3_fleet_fleet_adapter]: Beginning next task [patrol.dispatch-c3a01ec798] for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704191.729499017] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704191.729509768] [tb3_fleet_fleet_adapter]: Got distance from [0] as 0.000000
+[python3-13] [INFO] [1796704191.729532455] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot1] to [wp_2] from one of these locations:
+[python3-13]  -- world_tb3 < 18.6475 -6.03149> [wp_2] | on waypoint | orientation -93.7055
+[python3-13] [INFO] [1796704191.729589703] [tb3_fleet_fleet_adapter]: Beginning new task [patrol.dispatch-c3a01ec798] for [tb3_fleet/tb3_robot1]. Remaining queue size: 0
+[python3-13] [INFO] [1796704191.729835937] [tb3_fleet_fleet_adapter]: Robot [tb3_fleet/tb3_robot1] is already at its goal [0]
+[python3-13] [INFO] [1796704191.729901963] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704191.729910412] [tb3_fleet_fleet_adapter]: Got distance from [2] as 32.161782
+[python3-13] [INFO] [1796704191.729925493] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot1] to [wp_5] from one of these locations:
+[python3-13]  -- world_tb3 < 18.6475 -6.03149> [wp_2] | on waypoint | orientation -93.7055
+[python3-13] [INFO] [1796704191.731592000] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_5] for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704191.732349227] [tb3_fleet_command_handle]: command [tb3_robot1] task=[patrol.dispatch-c3a01ec798] destination=[wp_2] graph_index=0 map=[world_tb3] pose=(18.682, -6.254, -1.635) d_xy=0.225 d_yaw=0.028 previous_goal=None
+[python3-13] [INFO] [1796704191.732795452] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [18.64748665 -6.0314942  -1.6071559 ] on map [world_tb3]
+[python3-13] [INFO] [1796704191.735199124] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.002s.
+[python3-13] [INFO] [1796704191.735536074] [tb3_fleet_command_handle]: [tb3_robot1] command 2 accepted by Nav2 (goal [213, 44, 246, 63, 55, 218, 252, 251, 168, 154, 193, 215, 246, 66, 89, 87])
+[python3-13] [INFO] [1796704191.787136485] [tb3_fleet_command_handle]: Navigation goal [213, 44, 246, 63, 55, 218, 252, 251, 168, 154, 193, 215, 246, 66, 89, 87] reached
+[python3-13] [INFO] [1796704191.787637147] [tb3_fleet_fleet_adapter]: [tb3_fleet/tb3_robot1] waiting for traffic
+[rmf_task_dispatcher-7] [INFO] [1796704191.928066293] [rmf_dispatcher_node]:  - Start new bidding task: patrol.dispatch-3ab2d94de6
+[python3-13] [INFO] [1796704191.928410923] [tb3_fleet_fleet_adapter]: [Bidder] Received Bidding notice for task_id [patrol.dispatch-3ab2d94de6]
+[python3-13] [INFO] [1796704191.928545737] [tb3_fleet_fleet_adapter]: Planning for [3] robot(s) and [1] request(s)
+[python3-13] [INFO] [1796704191.929630854] [tb3_fleet_fleet_adapter]: Submitted BidProposal to accommodate task [patrol.dispatch-3ab2d94de6] by robot [tb3_robot2] with new cost [111.853408]
+[rmf_task_dispatcher-7] [DEBUG] [1796704191.929683142] [rmf_dispatcher_node]: [Auctioneer] Receive proposal from task_id: patrol.dispatch-3ab2d94de6 | from: tb3_fleet
+[python3-13] [INFO] [1796704193.069545372] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704193.069587003] [tb3_fleet_fleet_adapter]: Got distance from [1] as 0.000000
+[python3-13] [INFO] [1796704193.069618709] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot2] to [wp_3] from one of these locations:
+[python3-13]  -- world_tb3 < 18.5867 -7.70296> [wp_3] | on waypoint | orientation 82.9934
+[python3-13] [INFO] [1796704193.071033523] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_3] for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704193.071810124] [tb3_fleet_command_handle]: command [tb3_robot2] task=[wait.tb3_robot2.tb3_fleet-0] destination=[wp_3] graph_index=1 map=[world_tb3] pose=(18.599, -7.885, 1.449) d_xy=0.182 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704193.072382738] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [18.58668621 -7.70295645  1.44850855] on map [world_tb3]
+[python3-13] [INFO] [1796704193.075014448] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.001s.
+[python3-13] [INFO] [1796704193.075621224] [tb3_fleet_command_handle]: [tb3_robot2] command 2 accepted by Nav2 (goal [39, 75, 204, 134, 210, 248, 125, 149, 32, 181, 208, 191, 205, 231, 99, 71])
+[rmf_traffic_schedule-1] Require negotiation for: 1 2
+[python3-13] [INFO] [1796704193.081504650] [tb3_fleet_fleet_adapter]: [tb3_fleet/tb3_robot1] done waiting for traffic
+[python3-13] [INFO] [1796704193.082565516] [tb3_fleet_command_handle]: command [tb3_robot1] task=[patrol.dispatch-c3a01ec798] destination=[wp_3] graph_index=1 map=[world_tb3] pose=(18.682, -6.254, -1.635) d_xy=1.452 d_yaw=1.380 previous_goal=None
+[python3-13] [INFO] [1796704193.083044608] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [18.58668621 -7.70295645 -0.25589369] on map [world_tb3]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [0] Active negotiation: 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- [1:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [0] Active negotiation: 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 1:1 [2:0]
+[rmf_traffic_schedule-1] 
+[python3-13] [INFO] [1796704193.085369746] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.001s.
+[python3-13] [INFO] [1796704193.085851654] [tb3_fleet_command_handle]: [tb3_robot1] command 3 accepted by Nav2 (goal [23, 159, 48, 169, 90, 170, 197, 163, 213, 116, 138, 100, 50, 160, 192, 199])
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [0] Active negotiation: 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- {2:1}
+[rmf_traffic_schedule-1]  -- 1:1 [2:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [0] Active negotiation: 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- {2:1}
+[rmf_traffic_schedule-1]  -- 1:1 >2:1<
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [INFO] [1796704193.119876913] [rmf_traffic_schedule_primary]: Resolved negotiation [0]: 1:1 2:1
+[python3-13] [INFO] [1796704193.120650823] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_3] for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704193.121018242] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_5] for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704193.123377654] [tb3_fleet_command_handle]: Cancel of goal [23, 159, 48, 169, 90, 170, 197, 163, 213, 116, 138, 100, 50, 160, 192, 199] on [tb3_robot1] returned [ERROR_NONE], 1 goal(s) canceling.
+[python3-13] [INFO] [1796704193.124163265] [tb3_fleet_command_handle]: command [tb3_robot1] task=[patrol.dispatch-c3a01ec798] destination=[wp_2] graph_index=0 map=[world_tb3] pose=(18.682, -6.254, -1.635) d_xy=0.225 d_yaw=-1.267 previous_goal=[23, 159, 48, 169, 90, 170, 197, 163, 213, 116, 138, 100, 50, 160, 192, 199]
+[python3-13] [INFO] [1796704193.125677508] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [18.64748665 -6.0314942  -2.90278764] on map [world_tb3]
+[python3-13] [INFO] [1796704193.127510882] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.001s.
+[python3-13] [INFO] [1796704193.129023621] [tb3_fleet_command_handle]: [tb3_robot1] command 4 accepted by Nav2 (goal [9, 27, 224, 104, 189, 191, 76, 122, 115, 128, 100, 70, 194, 93, 30, 139])
+[python3-13] [WARN] [1796704193.129353060] [tb3_fleet_command_handle]: Cancel of goal [39, 75, 204, 134, 210, 248, 125, 149, 32, 181, 208, 191, 205, 231, 99, 71] on [tb3_robot2] returned [ERROR_GOAL_TERMINATED], 0 goal(s) canceling.
+[python3-13] [INFO] [1796704193.129872792] [tb3_fleet_command_handle]: command [tb3_robot2] task=[wait.tb3_robot2.tb3_fleet-0] destination=[wp_3] graph_index=1 map=[world_tb3] pose=(18.599, -7.885, 1.449) d_xy=0.182 d_yaw=0.000 previous_goal=[39, 75, 204, 134, 210, 248, 125, 149, 32, 181, 208, 191, 205, 231, 99, 71]
+[python3-13] [INFO] [1796704193.130315017] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [18.58668621 -7.70295645  1.44850855] on map [world_tb3]
+[python3-13] [INFO] [1796704193.131821377] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.001s.
+[python3-13] [INFO] [1796704193.132567008] [tb3_fleet_command_handle]: [tb3_robot2] command 3 accepted by Nav2 (goal [237, 130, 46, 159, 91, 182, 247, 83, 17, 82, 214, 139, 162, 47, 22, 160])
+[python3-13] [INFO] [1796704193.187783272] [tb3_fleet_command_handle]: Navigation goal [237, 130, 46, 159, 91, 182, 247, 83, 17, 82, 214, 139, 162, 47, 22, 160] reached
+[python3-13] [WARN] [1796704193.188185676] [tb3_fleet_command_handle]: Nav2 ended goal [9, 27, 224, 104, 189, 191, 76, 122, 115, 128, 100, 70, 194, 93, 30, 139] for [tb3_robot1] with status [6] instead of succeeding (Nav2 aborted the goal); asking RMF to replan after 0s (replan 1 since this robot last reached a goal).
+[python3-13] [INFO] [1796704193.286359402] [tb3_fleet_fleet_adapter]: Replanning requested for [tb3_fleet/tb3_robot1]
+[python3-13] [WARN] [1796704193.288721180] [tb3_fleet_command_handle]: Cancel of goal [9, 27, 224, 104, 189, 191, 76, 122, 115, 128, 100, 70, 194, 93, 30, 139] on [tb3_robot1] returned [ERROR_GOAL_TERMINATED], 0 goal(s) canceling.
+[python3-13] [INFO] [1796704193.289003843] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot1] to [wp_5] from one of these locations:
+[python3-13]  -- world_tb3 < 18.6475 -6.03149> [wp_2] | location <18.6816 -6.2537> | orientation -93.6753
+[python3-13]  -- lane 0: { world_tb3 < 18.6475 -6.03149> [wp_2] } -> { world_tb3 < 18.5867 -7.70296> [wp_3] } | location <18.6816 -6.2537> | orientation -93.6753
+[python3-13]  -- lane 8: { world_tb3 < 18.6475 -6.03149> [wp_2] } -> { world_tb3 < 23.6479 -4.81414> [wp_4] } | location <18.6816 -6.2537> | orientation -93.6753
+[python3-13]  -- lane 17: { world_tb3 < 18.6475 -6.03149> [wp_2] } -> { world_tb3 < 15.0918 -5.72759> [wp_1] } | location <18.6816 -6.2537> | orientation -93.6753
+[python3-13] [INFO] [1796704193.502065757] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_5] for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704193.514871781] [tb3_fleet_command_handle]: command [tb3_robot1] task=[patrol.dispatch-c3a01ec798] destination=[] graph_index=None map=[world_tb3] pose=(18.681, -6.262, -1.630) d_xy=0.009 d_yaw=-0.005 previous_goal=none
+[python3-13] [INFO] [1796704193.515533975] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [18.68157744 -6.25370467 -1.63494312] on map [world_tb3]
+[python3-13] [INFO] [1796704193.518998992] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.003s.
+[python3-13] [INFO] [1796704193.519442530] [tb3_fleet_command_handle]: [tb3_robot1] command 5 accepted by Nav2 (goal [55, 104, 184, 153, 80, 169, 96, 224, 65, 183, 212, 15, 240, 225, 212, 238])
+[python3-13] [INFO] [1796704193.587551949] [tb3_fleet_command_handle]: Navigation goal [55, 104, 184, 153, 80, 169, 96, 224, 65, 183, 212, 15, 240, 225, 212, 238] reached
+[python3-13] [INFO] [1796704193.587750927] [tb3_fleet_fleet_adapter]: [tb3_fleet/tb3_robot1] waiting for traffic
+[python3-13] [INFO] [1796704196.489669051] [tb3_fleet_command_handle]: Update loop: 300 cycles, avg=0.174s, max=52.110s, target=0.100s.
+[rmf_task_dispatcher-7] [DEBUG] [1796704196.928058779] [rmf_dispatcher_node]: Bidding Deadline reached for [patrol.dispatch-3ab2d94de6]
+[rmf_task_dispatcher-7] [INFO] [1796704196.928115563] [rmf_dispatcher_node]: Determined winning Fleet Adapter: [tb3_fleet], from 1 responses
+[rmf_task_dispatcher-7] [INFO] [1796704196.928126165] [rmf_dispatcher_node]: Dispatcher Bidding Result: task [patrol.dispatch-3ab2d94de6] is awarded to fleet adapter [tb3_fleet], with expected robot [tb3_robot2].
+[python3-13] [INFO] [1796704196.928395502] [tb3_fleet_fleet_adapter]: Bid for task_id [patrol.dispatch-3ab2d94de6] awarded to fleet [tb3_fleet]. Processing request...
+[python3-13] [INFO] [1796704196.928507087] [tb3_fleet_fleet_adapter]: Canceling responsive wait for [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704196.928516284] [tb3_fleet_fleet_adapter]: Canceling go_to_place for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704196.928646821] [tb3_fleet_fleet_adapter]: TaskAssignments updated for robots in fleet [tb3_fleet] to accommodate task_id [patrol.dispatch-3ab2d94de6]
+[python3-13] [INFO] [1796704196.928723519] [tb3_fleet_fleet_adapter]: Beginning next task [patrol.dispatch-3ab2d94de6] for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704196.928883507] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704196.928894000] [tb3_fleet_fleet_adapter]: Got distance from [1] as 0.000000
+[python3-13] [INFO] [1796704196.928921925] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot2] to [wp_3] from one of these locations:
+[python3-13]  -- world_tb3 < 18.5867 -7.70296> [wp_3] | on waypoint | orientation 82.9934
+[python3-13] [INFO] [1796704196.928995155] [tb3_fleet_fleet_adapter]: Beginning new task [patrol.dispatch-3ab2d94de6] for [tb3_fleet/tb3_robot2]. Remaining queue size: 0
+[python3-13] [INFO] [1796704196.929340427] [tb3_fleet_fleet_adapter]: Robot [tb3_fleet/tb3_robot2] is already at its goal [1]
+[python3-13] [INFO] [1796704196.929405688] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704196.929414396] [tb3_fleet_fleet_adapter]: Got distance from [5] as 30.995704
+[python3-13] [INFO] [1796704196.929430527] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot2] to [wp_4] from one of these locations:
+[python3-13]  -- world_tb3 < 18.5867 -7.70296> [wp_3] | on waypoint | orientation 82.9934
+[python3-13] [INFO] [1796704196.931357825] [tb3_fleet_fleet_adapter]: [tb3_fleet/tb3_robot1] done waiting for traffic
+[python3-13] [INFO] [1796704196.932159471] [tb3_fleet_command_handle]: command [tb3_robot1] task=[patrol.dispatch-c3a01ec798] destination=[wp_3] graph_index=1 map=[world_tb3] pose=(18.681, -6.262, -1.630) d_xy=1.444 d_yaw=1.374 previous_goal=None
+[python3-13] [INFO] [1796704196.932629245] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [18.58668621 -7.70295645 -0.25589369] on map [world_tb3]
+[python3-13] [INFO] [1796704196.935443132] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_4] for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704196.935476739] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.002s.
+[python3-13] [INFO] [1796704196.935950743] [tb3_fleet_command_handle]: [tb3_robot1] command 6 accepted by Nav2 (goal [50, 77, 12, 184, 4, 5, 182, 93, 160, 119, 83, 98, 242, 145, 36, 136])
+[python3-13] [INFO] [1796704196.936902348] [tb3_fleet_command_handle]: command [tb3_robot2] task=[patrol.dispatch-3ab2d94de6] destination=[wp_5] graph_index=2 map=[world_tb3] pose=(18.599, -7.885, 1.449) d_xy=5.348 d_yaw=1.720 previous_goal=None
+[python3-13] [INFO] [1796704196.937530651] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [23.81377451 -9.07051647 -3.11462163] on map [world_tb3]
+[python3-13] [INFO] [1796704196.938817474] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.001s.
+[python3-13] [INFO] [1796704196.939330037] [tb3_fleet_command_handle]: [tb3_robot2] command 4 accepted by Nav2 (goal [168, 57, 234, 39, 175, 214, 98, 34, 107, 110, 149, 229, 33, 174, 208, 193])
+[rmf_task_dispatcher-7] [INFO] [1796704197.128057767] [rmf_dispatcher_node]:  - Start new bidding task: patrol.dispatch-e042fd43e6
+[python3-13] [INFO] [1796704197.128445496] [tb3_fleet_fleet_adapter]: [Bidder] Received Bidding notice for task_id [patrol.dispatch-e042fd43e6]
+[python3-13] [INFO] [1796704197.128595804] [tb3_fleet_fleet_adapter]: Planning for [3] robot(s) and [1] request(s)
+[python3-13] [INFO] [1796704197.129168845] [tb3_fleet_fleet_adapter]: Submitted BidProposal to accommodate task [patrol.dispatch-e042fd43e6] by robot [tb3_robot3] with new cost [117.116757]
+[rmf_task_dispatcher-7] [DEBUG] [1796704197.129242119] [rmf_dispatcher_node]: [Auctioneer] Receive proposal from task_id: patrol.dispatch-e042fd43e6 | from: tb3_fleet
+[python3-13] [INFO] [1796704201.486479576] [tb3_fleet_command_handle]: Update loop: 350 cycles, avg=0.149s, max=52.110s, target=0.100s.
+[rmf_task_dispatcher-7] [DEBUG] [1796704202.128062136] [rmf_dispatcher_node]: Bidding Deadline reached for [patrol.dispatch-e042fd43e6]
+[rmf_task_dispatcher-7] [INFO] [1796704202.128136713] [rmf_dispatcher_node]: Determined winning Fleet Adapter: [tb3_fleet], from 1 responses
+[rmf_task_dispatcher-7] [INFO] [1796704202.128147853] [rmf_dispatcher_node]: Dispatcher Bidding Result: task [patrol.dispatch-e042fd43e6] is awarded to fleet adapter [tb3_fleet], with expected robot [tb3_robot3].
+[python3-13] [INFO] [1796704202.128396281] [tb3_fleet_fleet_adapter]: Bid for task_id [patrol.dispatch-e042fd43e6] awarded to fleet [tb3_fleet]. Processing request...
+[python3-13] [INFO] [1796704202.128511332] [tb3_fleet_fleet_adapter]: Canceling responsive wait for [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704202.128520528] [tb3_fleet_fleet_adapter]: Canceling go_to_place for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704202.128639893] [tb3_fleet_fleet_adapter]: TaskAssignments updated for robots in fleet [tb3_fleet] to accommodate task_id [patrol.dispatch-e042fd43e6]
+[python3-13] [INFO] [1796704202.128718823] [tb3_fleet_fleet_adapter]: Beginning next task [patrol.dispatch-e042fd43e6] for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704202.128880274] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704202.128890898] [tb3_fleet_fleet_adapter]: Got distance from [5] as 0.000000
+[python3-13] [INFO] [1796704202.128914584] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot3] to [wp_4] from one of these locations:
+[python3-13]  -- world_tb3 < 23.6479 -4.81414> [wp_4] | on waypoint | orientation -168.918
+[python3-13] [INFO] [1796704202.128988131] [tb3_fleet_fleet_adapter]: Beginning new task [patrol.dispatch-e042fd43e6] for [tb3_fleet/tb3_robot3]. Remaining queue size: 0
+[python3-13] [INFO] [1796704202.129348356] [tb3_fleet_fleet_adapter]: Robot [tb3_fleet/tb3_robot3] is already at its goal [5]
+[python3-13] [INFO] [1796704202.129422306] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704202.129431186] [tb3_fleet_fleet_adapter]: Got distance from [1] as 30.995704
+[python3-13] [INFO] [1796704202.129452233] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot3] to [wp_3] from one of these locations:
+[python3-13]  -- world_tb3 < 23.6479 -4.81414> [wp_4] | on waypoint | orientation -168.918
+[python3-13] [INFO] [1796704202.136395293] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_3] for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704202.137574214] [tb3_fleet_command_handle]: command [tb3_robot3] task=[patrol.dispatch-e042fd43e6] destination=[wp_4] graph_index=5 map=[world_tb3] pose=(23.445, -4.716, -2.948) d_xy=0.226 d_yaw=0.045 previous_goal=None
+[python3-13] [INFO] [1796704202.138042510] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [23.6479233  -4.81413528 -2.90278764] on map [world_tb3]
+[python3-13] [INFO] [1796704202.139617526] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.001s.
+[python3-13] [INFO] [1796704202.139999305] [tb3_fleet_command_handle]: [tb3_robot3] command 3 accepted by Nav2 (goal [219, 197, 70, 70, 225, 35, 201, 254, 60, 77, 19, 102, 149, 89, 47, 215])
+[python3-13] [INFO] [1796704202.288027284] [tb3_fleet_command_handle]: Navigation goal [219, 197, 70, 70, 225, 35, 201, 254, 60, 77, 19, 102, 149, 89, 47, 215] reached
+[python3-13] [INFO] [1796704202.288256008] [tb3_fleet_fleet_adapter]: [tb3_fleet/tb3_robot3] waiting for traffic
+[python3-13] [INFO] [1796704202.288407902] [tb3_fleet_fleet_adapter]: [tb3_fleet/tb3_robot3] done waiting for traffic
+[python3-13] [INFO] [1796704202.289355904] [tb3_fleet_command_handle]: command [tb3_robot3] task=[patrol.dispatch-e042fd43e6] destination=[wp_2] graph_index=0 map=[world_tb3] pose=(23.445, -4.716, -2.948) d_xy=4.974 d_yaw=1.341 previous_goal=None
+[python3-13] [INFO] [1796704202.290112533] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [18.64748665 -6.0314942  -1.6071559 ] on map [world_tb3]
+[python3-13] [INFO] [1796704202.291602876] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.001s.
+[python3-13] [INFO] [1796704202.292006429] [tb3_fleet_command_handle]: [tb3_robot3] command 4 accepted by Nav2 (goal [101, 185, 34, 7, 48, 99, 148, 235, 93, 86, 183, 152, 153, 231, 3, 85])
+[python3-13] [INFO] [1796704206.487641652] [tb3_fleet_command_handle]: Update loop: 400 cycles, avg=0.130s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704207.686326426] [tb3_fleet_command_handle]: Navigation goal [50, 77, 12, 184, 4, 5, 182, 93, 160, 119, 83, 98, 242, 145, 36, 136] reached
+[python3-13] [INFO] [1796704207.687145119] [tb3_fleet_command_handle]: command [tb3_robot1] task=[patrol.dispatch-c3a01ec798] destination=[wp_5] graph_index=2 map=[world_tb3] pose=(18.382, -7.675, 0.024) d_xy=5.608 d_yaw=-0.280 previous_goal=None
+[python3-13] [INFO] [1796704207.688033763] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [23.81377451 -9.07051647 -0.25589369] on map [world_tb3]
+[python3-13] [INFO] [1796704207.690789672] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.002s.
+[python3-13] [INFO] [1796704207.691341548] [tb3_fleet_command_handle]: [tb3_robot1] command 7 accepted by Nav2 (goal [154, 73, 212, 216, 207, 167, 72, 161, 129, 234, 224, 41, 30, 214, 136, 87])
+[python3-13] [INFO] [1796704211.486900805] [tb3_fleet_command_handle]: Update loop: 450 cycles, avg=0.116s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704216.487229067] [tb3_fleet_command_handle]: Update loop: 500 cycles, avg=0.104s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704221.489094553] [tb3_fleet_command_handle]: Update loop: 550 cycles, avg=0.095s, max=52.110s, target=0.100s.
+[rmf_traffic_schedule-1] Require negotiation for: 0 1 2
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [1] Active negotiation: 0 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 2:1 [0:0]
+[rmf_traffic_schedule-1]  -- [1:0]
+[rmf_traffic_schedule-1]  -- [0:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [1] Active negotiation: 0 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 2:1 [0:0]
+[rmf_traffic_schedule-1]  -- [1:0]
+[rmf_traffic_schedule-1]  -- 0:1 [2:0]
+[rmf_traffic_schedule-1]  -- 0:1 [1:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [1] Active negotiation: 0 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 2:1 [0:0]
+[rmf_traffic_schedule-1]  -- 1:1 [2:0]
+[rmf_traffic_schedule-1]  -- 1:1 [0:0]
+[rmf_traffic_schedule-1]  -- 0:1 [2:0]
+[rmf_traffic_schedule-1]  -- 0:1 [1:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [1] Active negotiation: 0 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 2:1 [0:0]
+[rmf_traffic_schedule-1]  -- 1:1 [2:0]
+[rmf_traffic_schedule-1]  -- 1:1 [0:0]
+[rmf_traffic_schedule-1]  -- 0:1 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 0:1 [1:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [1] Active negotiation: 0 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 2:1 0:1 [1:0]
+[rmf_traffic_schedule-1]  -- 1:1 [2:0]
+[rmf_traffic_schedule-1]  -- 1:1 [0:0]
+[rmf_traffic_schedule-1]  -- 0:1 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 0:1 [1:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [1] Active negotiation: 0 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 2:1 0:1 [1:0]
+[rmf_traffic_schedule-1]  -- 1:1 [2:0]
+[rmf_traffic_schedule-1]  -- 1:1 0:1 [2:0]
+[rmf_traffic_schedule-1]  -- 0:1 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 0:1 [1:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [1] Active negotiation: 0 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 1:1 [0:0]
+[rmf_traffic_schedule-1]  -- 2:1 0:1 [1:0]
+[rmf_traffic_schedule-1]  -- 1:1 [2:0]
+[rmf_traffic_schedule-1]  -- 1:1 0:1 [2:0]
+[rmf_traffic_schedule-1]  -- 0:1 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 0:1 [1:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [1] Active negotiation: 0 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 1:1 [0:0]
+[rmf_traffic_schedule-1]  -- 2:1 0:1 [1:0]
+[rmf_traffic_schedule-1]  -- 1:1 [2:0]
+[rmf_traffic_schedule-1]  -- 1:1 0:1 [2:0]
+[rmf_traffic_schedule-1]  -- 0:1 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 0:1 1:1 [2:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [1] Active negotiation: 0 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 1:1 [0:0]
+[rmf_traffic_schedule-1]  -- 2:1 0:1 [1:0]
+[rmf_traffic_schedule-1]  -- {1:1}
+[rmf_traffic_schedule-1]  -- 0:1 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 0:1 1:1 [2:0]
+[rmf_traffic_schedule-1] 
+[python3-13] [WARN] [1796704223.409958951] [tb3_fleet_fleet_adapter]: [rmf_traffic_ros2::schedule::Negotiation::receive_proposal] Receieved a proposal for negotiation [1] that builds on an unknown table: [ 1:1 0 ]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [1] Active negotiation: 0 1 2
+[rmf_traffic_schedule-1]     Current negotiation state
+[rmf_traffic_schedule-1]  -- 2:1 1:1 >0:1<
+[rmf_traffic_schedule-1]  -- 2:1 0:1 [1:0]
+[rmf_traffic_schedule-1]  -- {1:1}
+[rmf_traffic_schedule-1]  -- 0:1 2:1 [1:0]
+[rmf_traffic_schedule-1]  -- 0:1 1:1 [2:0]
+[rmf_traffic_schedule-1] 
+[rmf_traffic_schedule-1] [INFO] [1796704223.434196355] [rmf_traffic_schedule_primary]: Resolved negotiation [1]: 2:1 1:1 0:1
+[python3-13] [INFO] [1796704223.435605371] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_5] for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704223.436033115] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_4] for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704223.436726799] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_3] for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704223.440679667] [tb3_fleet_command_handle]: Cancel of goal [154, 73, 212, 216, 207, 167, 72, 161, 129, 234, 224, 41, 30, 214, 136, 87] on [tb3_robot1] returned [ERROR_NONE], 1 goal(s) canceling.
+[python3-13] [INFO] [1796704223.441275180] [tb3_fleet_command_handle]: command [tb3_robot1] task=[patrol.dispatch-c3a01ec798] destination=[wp_5] graph_index=2 map=[world_tb3] pose=(22.176, -8.493, -0.328) d_xy=1.736 d_yaw=3.130 previous_goal=[154, 73, 212, 216, 207, 167, 72, 161, 129, 234, 224, 41, 30, 214, 136, 87]
+[python3-13] [INFO] [1796704223.442288764] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [23.81377451 -9.07051647  2.80236365] on map [world_tb3]
+[python3-13] [INFO] [1796704223.450738664] [tb3_fleet_command_handle]: Cancel of goal [168, 57, 234, 39, 175, 214, 98, 34, 107, 110, 149, 229, 33, 174, 208, 193] on [tb3_robot2] returned [ERROR_NONE], 1 goal(s) canceling.
+[python3-13] [INFO] [1796704223.451566750] [tb3_fleet_command_handle]: command [tb3_robot2] task=[patrol.dispatch-3ab2d94de6] destination=[wp_7] graph_index=3 map=[world_tb3] pose=(23.547, -9.036, -1.725) d_xy=5.022 d_yaw=0.154 previous_goal=[168, 57, 234, 39, 175, 214, 98, 34, 107, 110, 149, 229, 33, 174, 208, 193]
+[python3-13] [INFO] [1796704223.452210282] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.002s.
+[python3-13] [INFO] [1796704223.453554078] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [28.56775935 -8.94226553 -1.57079633] on map [world_tb3]
+[python3-13] [INFO] [1796704223.454061616] [tb3_fleet_command_handle]: [tb3_robot1] command 8 accepted by Nav2 (goal [57, 37, 248, 195, 195, 99, 58, 60, 245, 152, 243, 189, 73, 154, 247, 137])
+[python3-13] [INFO] [1796704223.458526385] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.003s.
+[python3-13] [INFO] [1796704223.459053452] [tb3_fleet_command_handle]: [tb3_robot2] command 5 accepted by Nav2 (goal [130, 254, 242, 59, 127, 24, 10, 194, 11, 75, 237, 16, 221, 241, 193, 37])
+[python3-13] [INFO] [1796704223.460001075] [tb3_fleet_command_handle]: Cancel of goal [101, 185, 34, 7, 48, 99, 148, 235, 93, 86, 183, 152, 153, 231, 3, 85] on [tb3_robot3] returned [ERROR_NONE], 1 goal(s) canceling.
+[python3-13] [INFO] [1796704223.461111703] [tb3_fleet_command_handle]: command [tb3_robot3] task=[patrol.dispatch-e042fd43e6] destination=[wp_2] graph_index=0 map=[world_tb3] pose=(20.147, -5.489, -2.845) d_xy=1.594 d_yaw=1.238 previous_goal=[101, 185, 34, 7, 48, 99, 148, 235, 93, 86, 183, 152, 153, 231, 3, 85]
+[python3-13] [INFO] [1796704223.461801926] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [18.64748665 -6.0314942  -1.6071559 ] on map [world_tb3]
+[python3-13] [INFO] [1796704223.463777509] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.001s.
+[python3-13] [INFO] [1796704223.465249926] [tb3_fleet_command_handle]: [tb3_robot3] command 5 accepted by Nav2 (goal [5, 25, 240, 27, 243, 52, 229, 214, 11, 4, 212, 99, 134, 246, 45, 28])
+[python3-13] [WARN] [1796704223.489034729] [tb3_fleet_command_handle]: Nav2 ended goal [5, 25, 240, 27, 243, 52, 229, 214, 11, 4, 212, 99, 134, 246, 45, 28] for [tb3_robot3] with status [6] instead of succeeding (Nav2 aborted the goal); asking RMF to replan after 0s (replan 1 since this robot last reached a goal).
+[python3-13] [WARN] [1796704223.489691625] [tb3_fleet_command_handle]: Nav2 ended goal [130, 254, 242, 59, 127, 24, 10, 194, 11, 75, 237, 16, 221, 241, 193, 37] for [tb3_robot2] with status [6] instead of succeeding (Nav2 aborted the goal); asking RMF to replan after 0s (replan 1 since this robot last reached a goal).
+[python3-13] [INFO] [1796704223.587600720] [tb3_fleet_fleet_adapter]: Replanning requested for [tb3_fleet/tb3_robot3]
+[python3-13] [WARN] [1796704223.588824043] [tb3_fleet_command_handle]: Cancel of goal [5, 25, 240, 27, 243, 52, 229, 214, 11, 4, 212, 99, 134, 246, 45, 28] on [tb3_robot3] returned [ERROR_GOAL_TERMINATED], 0 goal(s) canceling.
+[python3-13] [INFO] [1796704223.589006617] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot3] to [wp_3] from one of these locations:
+[python3-13]  -- lane 9: { world_tb3 < 23.6479 -4.81414> [wp_4] } -> { world_tb3 < 18.6475 -6.03149> [wp_2] } | location <  20.126 -5.49504> | orientation -162.726
+[python3-13]  -- lane 8: { world_tb3 < 18.6475 -6.03149> [wp_2] } -> { world_tb3 < 23.6479 -4.81414> [wp_4] } | location <  20.126 -5.49504> | orientation -162.726
+[python3-13] [INFO] [1796704223.589282145] [tb3_fleet_fleet_adapter]: Replanning requested for [tb3_fleet/tb3_robot2]
+[python3-13] [WARN] [1796704223.590297942] [tb3_fleet_command_handle]: Cancel of goal [130, 254, 242, 59, 127, 24, 10, 194, 11, 75, 237, 16, 221, 241, 193, 37] on [tb3_robot2] returned [ERROR_GOAL_TERMINATED], 0 goal(s) canceling.
+[python3-13] [INFO] [1796704223.590386921] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot2] to [wp_4] from one of these locations:
+[python3-13]  -- lane 2: { world_tb3 < 18.5867 -7.70296> [wp_3] } -> { world_tb3 < 23.8138 -9.07052> [wp_5] } | location < 23.5449 -9.04111> | orientation -92.94
+[python3-13]  -- lane 3: { world_tb3 < 23.8138 -9.07052> [wp_5] } -> { world_tb3 < 18.5867 -7.70296> [wp_3] } | location < 23.5449 -9.04111> | orientation -92.94
+[python3-13]  -- world_tb3 < 23.8138 -9.07052> [wp_5] | location < 23.5449 -9.04111> | orientation -92.94
+[python3-13] [INFO] [1796704223.591041715] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_3] for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704223.592074740] [tb3_fleet_command_handle]: command [tb3_robot3] task=[patrol.dispatch-e042fd43e6] destination=[wp_2] graph_index=0 map=[world_tb3] pose=(20.112, -5.499, -2.837) d_xy=1.558 d_yaw=1.230 previous_goal=none
+[python3-13] [INFO] [1796704223.592617644] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [18.64748665 -6.0314942  -1.6071559 ] on map [world_tb3]
+[python3-13] [INFO] [1796704223.594998843] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.002s.
+[python3-13] [INFO] [1796704223.595305779] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_4] for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704223.595335494] [tb3_fleet_command_handle]: [tb3_robot3] command 6 accepted by Nav2 (goal [124, 247, 179, 18, 21, 116, 233, 121, 208, 7, 68, 103, 197, 122, 15, 203])
+[python3-13] [INFO] [1796704223.596696740] [tb3_fleet_command_handle]: command [tb3_robot2] task=[patrol.dispatch-3ab2d94de6] destination=[wp_5] graph_index=2 map=[world_tb3] pose=(23.545, -9.042, -1.555) d_xy=0.270 d_yaw=1.582 previous_goal=none
+[python3-13] [INFO] [1796704223.598054735] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [23.81377451 -9.07051647  0.02697102] on map [world_tb3]
+[python3-13] [INFO] [1796704223.599672053] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.001s.
+[python3-13] [INFO] [1796704223.600130862] [tb3_fleet_command_handle]: [tb3_robot2] command 6 accepted by Nav2 (goal [41, 76, 98, 245, 128, 171, 93, 73, 133, 42, 45, 0, 208, 1, 222, 216])
+[python3-13] [INFO] [1796704225.585550280] [tb3_fleet_command_handle]: Navigation goal [41, 76, 98, 245, 128, 171, 93, 73, 133, 42, 45, 0, 208, 1, 222, 216] reached
+[python3-13] [INFO] [1796704225.586171029] [tb3_fleet_command_handle]: command [tb3_robot2] task=[patrol.dispatch-3ab2d94de6] destination=[wp_7] graph_index=3 map=[world_tb3] pose=(23.571, -9.056, -0.730) d_xy=4.998 d_yaw=2.301 previous_goal=None
+[python3-13] [INFO] [1796704225.587387032] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [28.56775935 -8.94226553  1.57079633] on map [world_tb3]
+[python3-13] [INFO] [1796704225.588541420] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.001s.
+[python3-13] [INFO] [1796704225.588986613] [tb3_fleet_command_handle]: [tb3_robot2] command 7 accepted by Nav2 (goal [73, 152, 225, 91, 225, 229, 151, 195, 144, 1, 235, 100, 48, 30, 218, 143])
+[python3-13] [INFO] [1796704226.489614242] [tb3_fleet_command_handle]: Update loop: 600 cycles, avg=0.087s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704231.485558221] [tb3_fleet_command_handle]: Update loop: 650 cycles, avg=0.080s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704232.787656223] [tb3_fleet_command_handle]: Navigation goal [124, 247, 179, 18, 21, 116, 233, 121, 208, 7, 68, 103, 197, 122, 15, 203] reached
+[python3-13] [INFO] [1796704232.788197668] [tb3_fleet_command_handle]: command [tb3_robot3] task=[patrol.dispatch-e042fd43e6] destination=[wp_3] graph_index=1 map=[world_tb3] pose=(18.846, -6.018, -1.868) d_xy=1.705 d_yaw=0.260 previous_goal=None
+[python3-13] [INFO] [1796704232.788655540] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [18.58668621 -7.70295645 -1.6071559 ] on map [world_tb3]
+[python3-13] [INFO] [1796704232.790778696] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.001s.
+[python3-13] [INFO] [1796704232.791183234] [tb3_fleet_command_handle]: [tb3_robot3] command 7 accepted by Nav2 (goal [118, 75, 189, 240, 5, 76, 123, 126, 45, 144, 0, 221, 4, 91, 139, 197])
+[python3-13] [INFO] [1796704233.888299391] [tb3_fleet_fleet_adapter]: Planning for [3] robot(s) and [0] request(s)
+[python3-13] [INFO] [1796704236.488500222] [tb3_fleet_command_handle]: Update loop: 700 cycles, avg=0.074s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704237.985475517] [tb3_fleet_command_handle]: Navigation goal [57, 37, 248, 195, 195, 99, 58, 60, 245, 152, 243, 189, 73, 154, 247, 137] reached
+[python3-13] [INFO] [1796704237.985997841] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704237.986026798] [tb3_fleet_fleet_adapter]: Got distance from [2] as 1.306960
+[python3-13] [INFO] [1796704237.986069979] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot1] to [wp_5] from one of these locations:
+[python3-13]  -- lane 2: { world_tb3 < 18.5867 -7.70296> [wp_3] } -> { world_tb3 < 23.8138 -9.07052> [wp_5] } | location < 23.5267 -9.08756> | orientation -166.989
+[python3-13]  -- lane 3: { world_tb3 < 23.8138 -9.07052> [wp_5] } -> { world_tb3 < 18.5867 -7.70296> [wp_3] } | location < 23.5267 -9.08756> | orientation -166.989
+[python3-13]  -- world_tb3 < 23.8138 -9.07052> [wp_5] | location < 23.5267 -9.08756> | orientation -166.989
+[python3-13] [INFO] [1796704237.989661653] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_5] for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704237.989810661] [tb3_fleet_fleet_adapter]: [tb3_fleet/tb3_robot1] waiting for traffic
+[python3-13] [INFO] [1796704240.186213232] [tb3_fleet_command_handle]: Navigation goal [118, 75, 189, 240, 5, 76, 123, 126, 45, 144, 0, 221, 4, 91, 139, 197] reached
+[python3-13] [INFO] [1796704240.187394131] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704240.187429664] [tb3_fleet_fleet_adapter]: Got distance from [1] as 0.000000
+[python3-13] [INFO] [1796704240.187459564] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot3] to [wp_3] from one of these locations:
+[python3-13]  -- world_tb3 < 18.5867 -7.70296> [wp_3] | on waypoint | orientation -105.272
+[python3-13] [INFO] [1796704240.188601798] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_3] for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704240.189926816] [tb3_fleet_command_handle]: command [tb3_robot3] task=[wait.tb3_robot3.tb3_fleet-1] destination=[wp_3] graph_index=1 map=[world_tb3] pose=(18.714, -7.501, -1.837) d_xy=0.239 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704240.190391352] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [18.58668621 -7.70295645 -1.83734174] on map [world_tb3]
+[python3-13] [INFO] [1796704240.191811438] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.001s.
+[python3-13] [INFO] [1796704240.192109224] [tb3_fleet_command_handle]: [tb3_robot3] command 8 accepted by Nav2 (goal [29, 73, 105, 234, 22, 205, 76, 132, 66, 3, 139, 229, 132, 117, 87, 229])
+[python3-13] [INFO] [1796704240.285158985] [tb3_fleet_command_handle]: Navigation goal [29, 73, 105, 234, 22, 205, 76, 132, 66, 3, 139, 229, 132, 117, 87, 229] reached
+[python3-13] [INFO] [1796704241.488195490] [tb3_fleet_command_handle]: Update loop: 750 cycles, avg=0.069s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704246.489206893] [tb3_fleet_command_handle]: Update loop: 800 cycles, avg=0.065s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704251.486559414] [tb3_fleet_command_handle]: Update loop: 850 cycles, avg=0.061s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704252.291438886] [tb3_fleet_fleet_adapter]: [tb3_fleet/tb3_robot1] done waiting for traffic
+[python3-13] [INFO] [1796704252.292249729] [tb3_fleet_command_handle]: command [tb3_robot1] task=[wait.tb3_robot1.tb3_fleet-1] destination=[wp_5] graph_index=2 map=[world_tb3] pose=(23.475, -9.076, -2.503) d_xy=0.339 d_yaw=2.562 previous_goal=None
+[python3-13] [INFO] [1796704252.292714101] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [23.81377451 -9.07051647  0.0593227 ] on map [world_tb3]
+[python3-13] [INFO] [1796704252.295285835] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.002s.
+[python3-13] [INFO] [1796704252.295608114] [tb3_fleet_command_handle]: [tb3_robot1] command 9 accepted by Nav2 (goal [78, 191, 231, 66, 252, 31, 194, 29, 123, 231, 24, 227, 22, 163, 165, 223])
+[python3-13] [INFO] [1796704255.687755417] [tb3_fleet_command_handle]: Navigation goal [78, 191, 231, 66, 252, 31, 194, 29, 123, 231, 24, 227, 22, 163, 165, 223] reached
+[python3-13] [INFO] [1796704256.385604573] [tb3_fleet_command_handle]: Navigation goal [73, 152, 225, 91, 225, 229, 151, 195, 144, 1, 235, 100, 48, 30, 218, 143] reached
+[python3-13] [INFO] [1796704256.386236306] [tb3_fleet_command_handle]: command [tb3_robot2] task=[patrol.dispatch-3ab2d94de6] destination=[wp_6] graph_index=6 map=[world_tb3] pose=(28.383, -8.948, 1.247) d_xy=3.941 d_yaw=1.855 previous_goal=None
+[python3-13] [INFO] [1796704256.386976397] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [28.56775935 -5.01203673  3.10138912] on map [world_tb3]
+[python3-13] [INFO] [1796704256.389811189] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.002s.
+[python3-13] [INFO] [1796704256.390130746] [tb3_fleet_command_handle]: [tb3_robot2] command 8 accepted by Nav2 (goal [36, 150, 193, 114, 176, 187, 6, 243, 43, 108, 69, 65, 31, 245, 237, 29])
+[python3-13] [INFO] [1796704256.489039473] [tb3_fleet_command_handle]: Update loop: 900 cycles, avg=0.058s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704261.487673417] [tb3_fleet_command_handle]: Update loop: 950 cycles, avg=0.055s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704266.485823237] [tb3_fleet_command_handle]: Update loop: 1000 cycles, avg=0.052s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704268.088223785] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704268.088265901] [tb3_fleet_fleet_adapter]: Got distance from [2] as 0.000000
+[python3-13] [INFO] [1796704268.088301724] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot1] to [wp_5] from one of these locations:
+[python3-13]  -- world_tb3 < 23.8138 -9.07052> [wp_5] | on waypoint | orientation -5.23551
+[python3-13] [INFO] [1796704268.089485130] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_5] for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704268.090168533] [tb3_fleet_command_handle]: command [tb3_robot1] task=[wait.tb3_robot1.tb3_fleet-1] destination=[wp_5] graph_index=2 map=[world_tb3] pose=(23.596, -9.168, -0.091) d_xy=0.239 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704268.090638956] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [23.81377451 -9.07051647 -0.09137687] on map [world_tb3]
+[python3-13] [INFO] [1796704268.092032085] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.001s.
+[python3-13] [INFO] [1796704268.092354988] [tb3_fleet_command_handle]: [tb3_robot1] command 10 accepted by Nav2 (goal [214, 184, 111, 232, 35, 211, 110, 31, 138, 243, 226, 112, 129, 19, 178, 12])
+[python3-13] [INFO] [1796704268.187894800] [tb3_fleet_command_handle]: Navigation goal [214, 184, 111, 232, 35, 211, 110, 31, 138, 243, 226, 112, 129, 19, 178, 12] reached
+[python3-13] [INFO] [1796704270.285924978] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704270.285991377] [tb3_fleet_fleet_adapter]: Got distance from [1] as 0.000000
+[python3-13] [INFO] [1796704270.286040613] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot3] to [wp_3] from one of these locations:
+[python3-13]  -- world_tb3 < 18.5867 -7.70296> [wp_3] | on waypoint | orientation -105.272
+[python3-13] [INFO] [1796704270.287462560] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_3] for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704270.288509425] [tb3_fleet_command_handle]: command [tb3_robot3] task=[wait.tb3_robot3.tb3_fleet-1] destination=[wp_3] graph_index=1 map=[world_tb3] pose=(18.714, -7.501, -1.837) d_xy=0.239 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704270.289247216] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [18.58668621 -7.70295645 -1.83734174] on map [world_tb3]
+[python3-13] [INFO] [1796704270.290493380] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.001s.
+[python3-13] [INFO] [1796704270.290919031] [tb3_fleet_command_handle]: [tb3_robot3] command 9 accepted by Nav2 (goal [12, 136, 84, 6, 158, 62, 107, 111, 186, 84, 148, 147, 67, 16, 1, 132])
+[python3-13] [INFO] [1796704270.392350316] [tb3_fleet_command_handle]: Navigation goal [12, 136, 84, 6, 158, 62, 107, 111, 186, 84, 148, 147, 67, 16, 1, 132] reached
+[python3-13] [INFO] [1796704271.485292069] [tb3_fleet_command_handle]: Update loop: 1050 cycles, avg=0.050s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704276.288419924] [tb3_fleet_command_handle]: Navigation goal [36, 150, 193, 114, 176, 187, 6, 243, 43, 108, 69, 65, 31, 245, 237, 29] reached
+[python3-13] [INFO] [1796704276.289212015] [tb3_fleet_command_handle]: command [tb3_robot2] task=[patrol.dispatch-3ab2d94de6] destination=[wp_4] graph_index=5 map=[world_tb3] pose=(28.426, -5.206, 2.866) d_xy=4.795 d_yaw=0.235 previous_goal=None
+[python3-13] [INFO] [1796704276.289708849] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [23.6479233  -4.81413528  3.10138912] on map [world_tb3]
+[python3-13] [INFO] [1796704276.292193939] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.002s.
+[python3-13] [INFO] [1796704276.292706931] [tb3_fleet_command_handle]: [tb3_robot2] command 9 accepted by Nav2 (goal [199, 176, 135, 68, 217, 71, 175, 119, 248, 14, 132, 172, 187, 24, 0, 7])
+[python3-13] [INFO] [1796704276.485685892] [tb3_fleet_command_handle]: Update loop: 1100 cycles, avg=0.047s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704281.486769723] [tb3_fleet_command_handle]: Update loop: 1150 cycles, avg=0.045s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704286.486230019] [tb3_fleet_command_handle]: Update loop: 1200 cycles, avg=0.043s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704291.489222979] [tb3_fleet_command_handle]: Update loop: 1250 cycles, avg=0.042s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704293.985567243] [tb3_fleet_fleet_adapter]: Planning for [3] robot(s) and [0] request(s)
+[python3-13] [INFO] [1796704296.486564739] [tb3_fleet_command_handle]: Update loop: 1300 cycles, avg=0.040s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704297.987326911] [tb3_fleet_command_handle]: Navigation goal [199, 176, 135, 68, 217, 71, 175, 119, 248, 14, 132, 172, 187, 24, 0, 7] reached
+[python3-13] [INFO] [1796704297.988306740] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704297.988346635] [tb3_fleet_fleet_adapter]: Got distance from [5] as 0.000000
+[python3-13] [INFO] [1796704297.988374120] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot2] to [wp_4] from one of these locations:
+[python3-13]  -- world_tb3 < 23.6479 -4.81414> [wp_4] | on waypoint | orientation 169.346
+[python3-13] [INFO] [1796704297.989188629] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_4] for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704297.990102936] [tb3_fleet_command_handle]: command [tb3_robot2] task=[wait.tb3_robot2.tb3_fleet-1] destination=[wp_4] graph_index=5 map=[world_tb3] pose=(23.559, -4.919, 2.956) d_xy=0.138 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704297.990562086] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [23.6479233  -4.81413528  2.95565302] on map [world_tb3]
+[python3-13] [INFO] [1796704297.992138353] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.001s.
+[python3-13] [INFO] [1796704297.992460848] [tb3_fleet_command_handle]: [tb3_robot2] command 10 accepted by Nav2 (goal [39, 49, 146, 235, 60, 200, 129, 165, 132, 210, 44, 224, 188, 236, 100, 136])
+[python3-13] [INFO] [1796704298.089000233] [tb3_fleet_command_handle]: Navigation goal [39, 49, 146, 235, 60, 200, 129, 165, 132, 210, 44, 224, 188, 236, 100, 136] reached
+[python3-13] [INFO] [1796704298.188497377] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704298.188545010] [tb3_fleet_fleet_adapter]: Got distance from [2] as 0.000000
+[python3-13] [INFO] [1796704298.188591061] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot1] to [wp_5] from one of these locations:
+[python3-13]  -- world_tb3 < 23.8138 -9.07052> [wp_5] | on waypoint | orientation -5.23551
+[python3-13] [INFO] [1796704298.189776814] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_5] for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704298.190495955] [tb3_fleet_command_handle]: command [tb3_robot1] task=[wait.tb3_robot1.tb3_fleet-1] destination=[wp_5] graph_index=2 map=[world_tb3] pose=(23.596, -9.168, -0.091) d_xy=0.239 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704298.191100067] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [23.81377451 -9.07051647 -0.09137687] on map [world_tb3]
+[python3-13] [INFO] [1796704298.192347767] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.001s.
+[python3-13] [INFO] [1796704298.192702161] [tb3_fleet_command_handle]: [tb3_robot1] command 11 accepted by Nav2 (goal [28, 207, 76, 113, 52, 109, 10, 157, 5, 104, 73, 171, 168, 121, 219, 103])
+[python3-13] [INFO] [1796704298.287845385] [tb3_fleet_command_handle]: Navigation goal [28, 207, 76, 113, 52, 109, 10, 157, 5, 104, 73, 171, 168, 121, 219, 103] reached
+[python3-13] [INFO] [1796704300.393212805] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704300.393284479] [tb3_fleet_fleet_adapter]: Got distance from [1] as 0.000000
+[python3-13] [INFO] [1796704300.393351845] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot3] to [wp_3] from one of these locations:
+[python3-13]  -- world_tb3 < 18.5867 -7.70296> [wp_3] | on waypoint | orientation -105.272
+[python3-13] [INFO] [1796704300.394764494] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_3] for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704300.395707462] [tb3_fleet_command_handle]: command [tb3_robot3] task=[wait.tb3_robot3.tb3_fleet-1] destination=[wp_3] graph_index=1 map=[world_tb3] pose=(18.714, -7.501, -1.837) d_xy=0.239 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704300.396506564] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [18.58668621 -7.70295645 -1.83734174] on map [world_tb3]
+[python3-13] [INFO] [1796704300.398063656] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.001s.
+[python3-13] [INFO] [1796704300.398465834] [tb3_fleet_command_handle]: [tb3_robot3] command 10 accepted by Nav2 (goal [198, 222, 28, 16, 40, 91, 11, 231, 6, 197, 22, 77, 227, 86, 210, 181])
+[python3-13] [INFO] [1796704300.486086797] [tb3_fleet_command_handle]: Navigation goal [198, 222, 28, 16, 40, 91, 11, 231, 6, 197, 22, 77, 227, 86, 210, 181] reached
+[python3-13] [INFO] [1796704301.511498849] [tb3_fleet_command_handle]: Update loop: 1350 cycles, avg=0.039s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704306.512991935] [tb3_fleet_command_handle]: Update loop: 1400 cycles, avg=0.037s, max=52.110s, target=0.100s.
+[rmf_task_dispatcher-7] [DEBUG] [1796704308.154093524] [rclcpp]: executor taking a message from topic '/task_api_requests' failed to take anything
+[python3-13] [INFO] [1796704311.511784714] [tb3_fleet_command_handle]: Update loop: 1450 cycles, avg=0.036s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704316.513376627] [tb3_fleet_command_handle]: Update loop: 1500 cycles, avg=0.035s, max=52.110s, target=0.100s.
+[schedule_visualizer_node-11] [INFO] [1796704320.491477725] [schedule_data_node]: Requesting new schedule update because update timed out
+[schedule_visualizer_node-11] [INFO] [1796704320.491516205] [schedule_data_node]: [rmf_traffic_ros2::MirrorManager::request_update] Requesting changes for query ID [1] since version [485]
+[python3-13] [INFO] [1796704320.491600365] [tb3_fleet_fleet_adapter]: Requesting new schedule update because update timed out
+[python3-13] [INFO] [1796704320.491637824] [tb3_fleet_fleet_adapter]: [rmf_traffic_ros2::MirrorManager::request_update] Requesting changes for query ID [1] since version [485]
+[python3-13] [INFO] [1796704321.519862213] [tb3_fleet_command_handle]: Update loop: 1550 cycles, avg=0.034s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704326.521444616] [tb3_fleet_command_handle]: Update loop: 1600 cycles, avg=0.033s, max=52.110s, target=0.100s.
+[python3-13] [INFO] [1796704328.090542038] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704328.090585400] [tb3_fleet_fleet_adapter]: Got distance from [5] as 0.000000
+[python3-13] [INFO] [1796704328.090618095] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot2] to [wp_4] from one of these locations:
+[python3-13]  -- world_tb3 < 23.6479 -4.81414> [wp_4] | on waypoint | orientation 169.346
+[python3-13] [INFO] [1796704328.091016003] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_4] for robot [tb3_fleet/tb3_robot2]
+[python3-13] [INFO] [1796704328.091916779] [tb3_fleet_command_handle]: command [tb3_robot2] task=[wait.tb3_robot2.tb3_fleet-1] destination=[wp_4] graph_index=5 map=[world_tb3] pose=(23.559, -4.919, 2.956) d_xy=0.138 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704328.092371613] [tb3_fleet_command_handle]: Commanding [tb3_robot2] to navigate to [23.6479233  -4.81413528  2.95565302] on map [world_tb3]
+[python3-13] [INFO] [1796704328.093891066] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot2]: 0.001s.
+[python3-13] [INFO] [1796704328.094204875] [tb3_fleet_command_handle]: [tb3_robot2] command 11 accepted by Nav2 (goal [53, 42, 85, 112, 173, 77, 109, 217, 20, 29, 106, 38, 23, 89, 235, 120])
+[schedule_visualizer_node-11] [WARN] [1796704328.101458979] [schedule_data_node]: Failed to update using patch for DB version 486 (mirror version: none, patch base: 485); requesting new update
+[schedule_visualizer_node-11] [INFO] [1796704328.101501591] [schedule_data_node]: [rmf_traffic_ros2::MirrorManager::request_update] Requesting changes for query ID [1] since beginning of recorded history
+[python3-13] [WARN] [1796704328.101576869] [tb3_fleet_fleet_adapter]: Failed to update using patch for DB version 486 (mirror version: none, patch base: 485); requesting new update
+[python3-13] [INFO] [1796704328.101606712] [tb3_fleet_fleet_adapter]: [rmf_traffic_ros2::MirrorManager::request_update] Requesting changes for query ID [1] since beginning of recorded history
+[rmf_traffic_schedule-1] [INFO] [1796704328.111747694] [rmf_traffic_schedule_primary]: [ScheduleNode::update_mirrors] Sending remedial update starting from the beginning going to 486 for query 1
+[python3-13] [INFO] [1796704328.222863648] [tb3_fleet_command_handle]: Navigation goal [53, 42, 85, 112, 173, 77, 109, 217, 20, 29, 106, 38, 23, 89, 235, 120] reached
+[python3-13] [INFO] [1796704328.288423686] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704328.288461545] [tb3_fleet_fleet_adapter]: Got distance from [2] as 0.000000
+[python3-13] [INFO] [1796704328.288492849] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot1] to [wp_5] from one of these locations:
+[python3-13]  -- world_tb3 < 23.8138 -9.07052> [wp_5] | on waypoint | orientation -5.23551
+[python3-13] [INFO] [1796704328.289519577] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_5] for robot [tb3_fleet/tb3_robot1]
+[python3-13] [INFO] [1796704328.290267325] [tb3_fleet_command_handle]: command [tb3_robot1] task=[wait.tb3_robot1.tb3_fleet-1] destination=[wp_5] graph_index=2 map=[world_tb3] pose=(23.596, -9.168, -0.091) d_xy=0.239 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704328.290917951] [tb3_fleet_command_handle]: Commanding [tb3_robot1] to navigate to [23.81377451 -9.07051647 -0.09137687] on map [world_tb3]
+[python3-13] [INFO] [1796704328.292151966] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot1]: 0.001s.
+[python3-13] [INFO] [1796704328.292601883] [tb3_fleet_command_handle]: [tb3_robot1] command 12 accepted by Nav2 (goal [65, 201, 168, 225, 254, 183, 101, 50, 118, 251, 62, 5, 221, 0, 14, 162])
+[python3-13] [INFO] [1796704328.420080992] [tb3_fleet_command_handle]: Navigation goal [65, 201, 168, 225, 254, 183, 101, 50, 118, 251, 62, 5, 221, 0, 14, 162] reached
+[python3-13] [INFO] [1796704330.487038025] [tb3_fleet_fleet_adapter]: Selecting a new go_to_place location from [1] choices for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704330.487511659] [tb3_fleet_fleet_adapter]: Got distance from [1] as 0.000000
+[python3-13] [INFO] [1796704330.487577378] [tb3_fleet_fleet_adapter]: Planning for [tb3_fleet/tb3_robot3] to [wp_3] from one of these locations:
+[python3-13]  -- world_tb3 < 18.5867 -7.70296> [wp_3] | on waypoint | orientation -105.272
+[python3-13] [INFO] [1796704330.488894674] [tb3_fleet_fleet_adapter]: Executing go_to_place [wp_3] for robot [tb3_fleet/tb3_robot3]
+[python3-13] [INFO] [1796704330.490634152] [tb3_fleet_command_handle]: command [tb3_robot3] task=[wait.tb3_robot3.tb3_fleet-1] destination=[wp_3] graph_index=1 map=[world_tb3] pose=(18.714, -7.501, -1.837) d_xy=0.239 d_yaw=0.000 previous_goal=None
+[python3-13] [INFO] [1796704330.491505449] [tb3_fleet_command_handle]: Commanding [tb3_robot3] to navigate to [18.58668621 -7.70295645 -1.83734174] on map [world_tb3]
+[python3-13] [INFO] [1796704330.494517055] [tb3_fleet_command_handle]: send_goal round-trip for [tb3_robot3]: 0.002s.
+[python3-13] [INFO] [1796704330.495082175] [tb3_fleet_command_handle]: [tb3_robot3] command 11 accepted by Nav2 (goal [183, 109, 75, 167, 195, 95, 110, 90, 250, 248, 73, 26, 64, 139, 91, 232])
+[python3-13] [INFO] [1796704330.622045741] [tb3_fleet_command_handle]: Navigation goal [183, 109, 75, 167, 195, 95, 110, 90, 250, 248, 73, 26, 64, 139, 91, 232] reached
+[python3-13] [INFO] [1796704331.522164803] [tb3_fleet_command_handle]: Update loop: 1650 cycles, avg=0.032s, max=52.110s, target=0.100s.

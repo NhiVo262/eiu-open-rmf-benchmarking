@@ -344,8 +344,11 @@ run_baseline_route() {
         if ! python3 $COLLECT_SIM/check_physics_glitch.py \
                 --bag "$ATTEMPT_DIR/bag" \
                 --robots $ROBOT \
+                --nav-graph "$NAV_GRAPH" \
+                --destination "$ROBOT=$ROUTE_END" \
+                --window-start "$window_start" --window-end "$window_end" \
                 > "$ATTEMPT_DIR/physics_check.log" 2>&1; then
-            log "[$SCEN_LABEL] repeat $i/$TARGET_REPEATS (attempt $attempt): PHYSICS GLITCH -- discarding, retry as repeat $i"
+            log "[$SCEN_LABEL] repeat $i/$TARGET_REPEATS (attempt $attempt): ground-truth check failed (physics glitch or the robot did not finish on its destination; see $ATTEMPT_DIR/physics_check.log) -- discarding, retry as repeat $i"
             mv "$ATTEMPT_DIR" "$RUN_DIR/discarded_physics_glitch_attempt${attempt}"
             continue
         fi

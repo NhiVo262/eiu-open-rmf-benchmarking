@@ -621,8 +621,13 @@ run_scenario_repeat_loop() {
         if ! python3 $COLLECT_SIM/check_physics_glitch.py \
                 --bag "$ATTEMPT_DIR/bag" \
                 --robots tb3_robot1 tb3_robot2 tb3_robot3 \
+                --nav-graph "$NAV_GRAPH" \
+                --destination "tb3_robot1=${R1##*,}" \
+                --destination "tb3_robot2=${R2##*,}" \
+                --destination "tb3_robot3=${R3##*,}" \
+                --window-start "$window_start" --window-end "$window_end" \
                 > "$ATTEMPT_DIR/physics_check.log" 2>&1; then
-            log "[$NAME] repeat $i/$TARGET_REPEATS (attempt $attempt): PHYSICS GLITCH detected (see $ATTEMPT_DIR/physics_check.log) -- discarding this attempt, will retry as repeat $i"
+            log "[$NAME] repeat $i/$TARGET_REPEATS (attempt $attempt): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see $ATTEMPT_DIR/physics_check.log) -- discarding this attempt, will retry as repeat $i"
             mv "$ATTEMPT_DIR" "$RUN_DIR/discarded_physics_glitch_attempt${attempt}"
             continue
         fi

@@ -5,7 +5,7 @@ Definitions, calculation rules, and data sources for the Open-RMF benchmark. See
 ## 1. Measurement Conventions
 
 - Platforms and fleet sizes: Simulation and hardware; N=1 and N=3.
-- Repeats: Five per scenario or matched baseline route on each platform. Robot-tasks within an N=3 repeat are dependent observations.
+- Repeats: Five targeted per scenario or matched baseline route on each platform. Retained counts differ where the retention criteria were not met; see [SYSTEM_UNDER_TEST.md](SYSTEM_UNDER_TEST.md), Section 4. Robot-tasks within an N=3 repeat are dependent observations.
 - Timestamps: t_submit from /task_api_requests; t_award from /rmf_task/dispatch_request; t_completed from the RMF WebSocket task state completed. Planning and traffic latencies use recorded message receive timestamps unless noted.
 - Missing data: Missing terminal states or required signals are not treated as zero duration. Aggregates report valid observation counts.
 - Statistics: Mean, standard deviation (SD), minimum and maximum for durations; counts and medians where specified. Observation units are listed per metric.
@@ -60,7 +60,7 @@ F2b matches participant and itinerary version. Its reference budget is 0.628 / 0
 | F3a — Negotiation notices | count(negotiation_notice) | Repeat | /rmf_traffic/negotiation_notice |
 | F3b — Negotiation latency | t(negotiation_conclusion) − t(first notice for conflict_version) | Concluded conflict | Negotiation notices and conclusions |
 
-F3a reports repeat counts and their median. F3b classifies outcomes as resolved, refused (resolved=false with matching refusal), or search-failed (resolved=false without matching refusal). Resolution-time mean uses resolved negotiations only. Configured negotiation timeout: 15 s.
+F3a reports repeat counts and their median. F3b classifies outcomes as resolved, refused (resolved=false with matching refusal), or search-failed (resolved=false without matching refusal). Resolution-time mean uses resolved negotiations only. For each outcome, counts and extrema are conflict-level across all classified negotiations, while the reported mean and SD are unweighted across the repeats containing that outcome. Configured negotiation timeout: 15 s.
 
 ## 5. F4 — Fleet Throughput and Utilisation
 

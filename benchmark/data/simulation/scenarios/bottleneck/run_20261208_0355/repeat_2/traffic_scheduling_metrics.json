@@ -1,0 +1,88 @@
+{
+  "scenario": "Bottleneck, N=3, CONFIG_01, repeat 2",
+  "bag_path": "/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_5/bag",
+  "robots": [
+    "tb3_robot1",
+    "tb3_robot2",
+    "tb3_robot3"
+  ],
+  "n_submit": 3,
+  "n_conflicts_detected": 1,
+  "2a_method": "schedule feasibility = (resolved + recovered) / classified conflicts; a conflict is recovered when, after an unresolved negotiation, a participant established a new itinerary within 5.0s (replan recovery). Null where no conflict was classified",
+  "2a_method_conflict_free": "conflict-free scheduling rate = itineraries that did not trigger a negotiation / all itineraries; an itinerary triggered one when its participant is in a negotiation_notice and it is that participant's most recent itinerary at or before the notice",
+  "2a_conflict_free_scheduling_pct": 92.3076923076923,
+  "2a_n_itineraries": 26,
+  "2a_n_itineraries_triggering_negotiation": 2,
+  "2a_n_conflicts_classified": 1,
+  "2a_n_task_infeasible": 0,
+  "2a_schedule_feasibility_pct": 100.0,
+  "2a_conflict_outcome_counts": {
+    "resolved_by_negotiation": 1
+  },
+  "2b_method": "planner compute = bid_response - bid_notice (one per task, bounds rmf_task::TaskPlanner); schedule confirm = query_update_1 - itinerary_set (one per itinerary, contains no planning). 2b_scheduling_time_s is the schedule-confirm figure under its original key, kept so metrics files already written stay readable",
+  "2b_planner_compute_s": {
+    "n": 3,
+    "mean": 0.0014212926228841145,
+    "stdev": 0.0004068008112519246,
+    "min": 0.0010602474212646484,
+    "max": 0.0018620491027832031
+  },
+  "raw_planner_compute_s": [
+    0.0018620491027832031,
+    0.0013415813446044922,
+    0.0010602474212646484
+  ],
+  "2b_schedule_confirm_s": {
+    "n": 26,
+    "mean": 0.0055992419903094955,
+    "stdev": 0.002816643161678337,
+    "min": 0.0005633831024169922,
+    "max": 0.00968313217163086
+  },
+  "2b_scheduling_time_s": {
+    "n": 26,
+    "mean": 0.0055992419903094955,
+    "stdev": 0.002816643161678337,
+    "min": 0.0005633831024169922,
+    "max": 0.00968313217163086
+  },
+  "raw_scheduling_times_s": [
+    0.0070879459381103516,
+    0.002135038375854492,
+    0.0025093555450439453,
+    0.004800319671630859,
+    0.0008282661437988281,
+    0.0005633831024169922,
+    0.002352476119995117,
+    0.007275104522705078,
+    0.00070953369140625,
+    0.007863521575927734,
+    0.004929065704345703,
+    0.003488779067993164,
+    0.006007671356201172,
+    0.0085601806640625,
+    0.006760120391845703,
+    0.008405923843383789,
+    0.004610538482666016,
+    0.0054666996002197266,
+    0.0070285797119140625,
+    0.008886337280273438,
+    0.00347900390625,
+    0.008808135986328125,
+    0.007191896438598633,
+    0.00968313217163086,
+    0.0077152252197265625,
+    0.008434057235717773
+  ],
+  "per_conflict": [
+    {
+      "conflict_version": 0,
+      "resolved": true,
+      "participants": [
+        "tb3_robot2",
+        "tb3_robot1"
+      ],
+      "outcome": "resolved_by_negotiation"
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+[03:55:51] ########## SIMULATION N=3 COLLECTION: scenarios=[Bottleneck,Head-on] ##########
+[03:55:51] Fleet config [/home/eiu/rmf_ws/install/tb3_fleet/share/tb3_fleet/config/simulation/fleet/multi_robot_config_sim.yaml].
+[03:55:51] Navigation graph [/home/eiu/rmf_ws/install/tb3_fleet/share/tb3_fleet/maps/world_tb3/nav_graphs/0.yaml].
+[03:55:51] === [Bottleneck] -> /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355 with 0 repeat(s) present ===
+[03:55:51] [Bottleneck] repeat 1/5 (attempt 1): full teardown + bring-up
+[03:55:51] Tearing down
+[03:55:52] WARNING: navigation not confirmed stopped; see /home/eiu/rmf_ws/src/benchmark/.session/simulation/stop_robot_navigation.log
+[03:56:03] Teardown complete
+[03:56:06] waiting for /tb3_robot1/tf...
+[03:56:21] All 3 robots publish scan and tf.
+[03:56:27] Placed 3 robots on their route starts.
+[03:56:30] Seeded the initial pose of 3 robots from the navigation graph.
+[03:56:34] All 3 robots publish map -> odom.
+[03:56:36] Seed check for [tb3_robot1]: off by 0.234 m and 0.031 rad.
+[03:56:37] Seed check for [tb3_robot2]: off by 0.167 m and 0.081 rad.
+[03:56:39] Seed check for [tb3_robot3]: off by 0.205 m and 0.046 rad.
+[03:56:56] all 3 robots registered after 8x2s (fleet_adapter_attempt1.log)
+[03:57:12] Lane wp_6,wp_7 closed for this scenario.
+[03:57:15] [Bottleneck] repeat 1/5 (attempt 1): submitting
+[04:02:22] [Bottleneck] repeat 1/5 (attempt 1): run_benchmark_concurrent.py exited with code 0
+[04:02:39] [Bottleneck] repeat 1/5 (attempt 1): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_1/physics_check.log) -- discarding this attempt, will retry as repeat 1
+[04:02:39] [Bottleneck] attempt id 1 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:02:39] [Bottleneck] repeat 1/5 (attempt 2): full teardown + bring-up
+[04:02:39] Tearing down
+[04:02:40] Navigation stopped on 3 robots.
+[04:02:51] Teardown complete
+[04:02:54] waiting for /tb3_robot1/tf...
+[04:03:09] All 3 robots publish scan and tf.
+[04:03:14] Placed 3 robots on their route starts.
+[04:03:17] Seeded the initial pose of 3 robots from the navigation graph.
+[04:03:22] All 3 robots publish map -> odom.
+[04:03:23] Seed check for [tb3_robot1]: off by 0.230 m and 0.032 rad.
+[04:03:25] Seed check for [tb3_robot2]: off by 0.190 m and 0.076 rad.
+[04:03:27] Seed check for [tb3_robot3]: off by 0.229 m and 0.044 rad.
+[04:03:44] all 3 robots registered after 8x2s (fleet_adapter_attempt2.log)
+[04:04:00] Lane wp_6,wp_7 closed for this scenario.
+[04:04:03] [Bottleneck] repeat 1/5 (attempt 2): submitting
+[04:06:21] [Bottleneck] repeat 1/5 (attempt 2): run_benchmark_concurrent.py exited with code 0
+[04:06:43] [Bottleneck] repeat 1/5 (attempt 2): traffic-scheduling analyze exited 0
+[04:06:48] [Bottleneck] repeat 1/5 (attempt 2): task-planning analyze exited 0
+[04:06:48] [Bottleneck] repeat 1/5 (attempt 2): outcome annotation exited 0
+tasks per robot: tb3_robot1 1, tb3_robot2 1, tb3_robot3 1
+robots the fleet used: 3 of 3
+path per robot: tb3_robot1 6.54 m, tb3_robot2 17.73 m, tb3_robot3 5.84 m
+tasks completed: 3 of 3
+resolved conflicts: 1
+furthest from any lane: tb3_robot1 0.42 m, tb3_robot2 0.35 m, tb3_robot3 0.27 m
+fleet state for tb3_robot1: 151 sample(s), gaps head 0.8 s, max 1.0 s, tail 0.2 s
+fleet state for tb3_robot2: 151 sample(s), gaps head 0.8 s, max 1.0 s, tail 0.2 s
+fleet state for tb3_robot3: 151 sample(s), gaps head 0.8 s, max 1.0 s, tail 0.2 s
+robot issues: none
+
+VALID N=3 SAMPLE: 3 robot(s) carried a task, each of them moved, and every dispatched task completed.
+[04:06:49] [Bottleneck] attempt id 2 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:06:49] [Bottleneck] repeat 2/5 (attempt 3): full teardown + bring-up
+[04:06:49] Tearing down
+[04:06:49] Navigation stopped on 3 robots.
+[04:07:00] Teardown complete
+[04:07:03] waiting for /tb3_robot1/tf...
+[04:07:19] All 3 robots publish scan and tf.
+[04:07:25] Placed 3 robots on their route starts.
+[04:07:28] Seeded the initial pose of 3 robots from the navigation graph.
+[04:07:32] All 3 robots publish map -> odom.
+[04:07:34] Seed check for [tb3_robot1]: off by 0.239 m and 0.028 rad.
+[04:07:36] Seed check for [tb3_robot2]: off by 0.187 m and 0.068 rad.
+[04:07:38] Seed check for [tb3_robot3]: off by 0.213 m and 0.050 rad.
+[04:07:55] all 3 robots registered after 8x2s (fleet_adapter_attempt3.log)
+[04:08:10] Lane wp_6,wp_7 closed for this scenario.
+[04:08:13] [Bottleneck] repeat 2/5 (attempt 3): submitting
+[04:13:19] [Bottleneck] repeat 2/5 (attempt 3): run_benchmark_concurrent.py exited with code 0
+[04:13:37] [Bottleneck] repeat 2/5 (attempt 3): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_3/physics_check.log) -- discarding this attempt, will retry as repeat 2
+[04:13:37] [Bottleneck] attempt id 3 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:13:37] [Bottleneck] repeat 2/5 (attempt 4): full teardown + bring-up
+[04:13:37] Tearing down
+[04:13:38] Navigation stopped on 3 robots.
+[04:13:49] Teardown complete
+[04:13:52] waiting for /tb3_robot1/tf...
+[04:14:07] All 3 robots publish scan and tf.
+[04:14:12] Placed 3 robots on their route starts.
+[04:14:16] Seeded the initial pose of 3 robots from the navigation graph.
+[04:14:20] All 3 robots publish map -> odom.
+[04:14:22] Seed check for [tb3_robot1]: off by 0.232 m and 0.033 rad.
+[04:14:24] Seed check for [tb3_robot2]: off by 0.181 m and 0.087 rad.
+[04:14:26] Seed check for [tb3_robot3]: off by 0.203 m and 0.046 rad.
+[04:14:43] all 3 robots registered after 8x2s (fleet_adapter_attempt4.log)
+[04:14:58] Lane wp_6,wp_7 closed for this scenario.
+[04:15:01] [Bottleneck] repeat 2/5 (attempt 4): submitting
+[04:19:37] [Bottleneck] repeat 2/5 (attempt 4): run_benchmark_concurrent.py exited with code 0
+[04:19:55] [Bottleneck] repeat 2/5 (attempt 4): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_4/physics_check.log) -- discarding this attempt, will retry as repeat 2
+[04:19:55] [Bottleneck] attempt id 4 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:19:55] [Bottleneck] repeat 2/5 (attempt 5): full teardown + bring-up
+[04:19:55] Tearing down
+[04:19:55] Navigation stopped on 3 robots.
+[04:20:06] Teardown complete
+[04:20:09] waiting for /tb3_robot1/tf...
+[04:20:25] All 3 robots publish scan and tf.
+[04:20:30] Placed 3 robots on their route starts.
+[04:20:33] Seeded the initial pose of 3 robots from the navigation graph.
+[04:20:38] All 3 robots publish map -> odom.
+[04:20:39] Seed check for [tb3_robot1]: off by 0.225 m and 0.028 rad.
+[04:20:41] Seed check for [tb3_robot2]: off by 0.169 m and 0.078 rad.
+[04:20:43] Seed check for [tb3_robot3]: off by 0.224 m and 0.040 rad.
+[04:21:00] all 3 robots registered after 8x2s (fleet_adapter_attempt5.log)
+[04:21:16] Lane wp_6,wp_7 closed for this scenario.
+[04:21:19] [Bottleneck] repeat 2/5 (attempt 5): submitting
+[04:23:37] [Bottleneck] repeat 2/5 (attempt 5): run_benchmark_concurrent.py exited with code 0
+[04:23:59] [Bottleneck] repeat 2/5 (attempt 5): traffic-scheduling analyze exited 0
+[04:24:04] [Bottleneck] repeat 2/5 (attempt 5): task-planning analyze exited 0
+[04:24:04] [Bottleneck] repeat 2/5 (attempt 5): outcome annotation exited 0
+tasks per robot: tb3_robot1 1, tb3_robot2 1, tb3_robot3 1
+robots the fleet used: 3 of 3
+path per robot: tb3_robot1 7.16 m, tb3_robot2 17.33 m, tb3_robot3 5.83 m
+tasks completed: 3 of 3
+resolved conflicts: 1
+furthest from any lane: tb3_robot1 0.54 m, tb3_robot2 0.41 m, tb3_robot3 0.25 m
+fleet state for tb3_robot1: 151 sample(s), gaps head 1.0 s, max 1.0 s, tail 0.0 s
+fleet state for tb3_robot2: 151 sample(s), gaps head 1.0 s, max 1.0 s, tail 0.0 s
+fleet state for tb3_robot3: 151 sample(s), gaps head 1.0 s, max 1.0 s, tail 0.0 s
+robot issues: none
+
+VALID N=3 SAMPLE: 3 robot(s) carried a task, each of them moved, and every dispatched task completed.
+[04:24:04] [Bottleneck] attempt id 5 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:24:04] [Bottleneck] repeat 3/5 (attempt 6): full teardown + bring-up
+[04:24:04] Tearing down
+[04:24:05] Navigation stopped on 3 robots.
+[04:24:16] Teardown complete
+[04:24:19] waiting for /tb3_robot1/tf...
+[04:24:34] All 3 robots publish scan and tf.
+[04:24:39] Placed 3 robots on their route starts.
+[04:24:43] Seeded the initial pose of 3 robots from the navigation graph.
+[04:24:47] All 3 robots publish map -> odom.
+[04:24:49] Seed check for [tb3_robot1]: off by 0.227 m and 0.034 rad.
+[04:24:51] Seed check for [tb3_robot2]: off by 0.180 m and 0.081 rad.
+[04:24:52] Seed check for [tb3_robot3]: off by 0.226 m and 0.040 rad.
+[04:25:09] all 3 robots registered after 8x2s (fleet_adapter_attempt6.log)
+[04:25:25] Lane wp_6,wp_7 closed for this scenario.
+[04:25:28] [Bottleneck] repeat 3/5 (attempt 6): submitting
+[04:27:53] [Bottleneck] repeat 3/5 (attempt 6): run_benchmark_concurrent.py exited with code 0
+[04:28:10] [Bottleneck] repeat 3/5 (attempt 6): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_6/physics_check.log) -- discarding this attempt, will retry as repeat 3
+[04:28:10] [Bottleneck] attempt id 6 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:28:10] [Bottleneck] repeat 3/5 (attempt 7): full teardown + bring-up
+[04:28:10] Tearing down
+[04:28:10] Navigation stopped on 3 robots.
+[04:28:21] Teardown complete
+[04:28:24] waiting for /tb3_robot1/tf...
+[04:28:52] All 3 robots publish scan and tf.
+[04:28:57] Placed 3 robots on their route starts.
+[04:29:00] Seeded the initial pose of 3 robots from the navigation graph.
+[04:29:04] All 3 robots publish map -> odom.
+[04:29:06] Seed check for [tb3_robot1]: off by 0.225 m and 0.028 rad.
+[04:29:08] Seed check for [tb3_robot2]: off by 0.182 m and 0.086 rad.
+[04:29:10] Seed check for [tb3_robot3]: off by 0.226 m and 0.045 rad.
+[04:29:27] all 3 robots registered after 8x2s (fleet_adapter_attempt7.log)
+[04:29:43] Lane wp_6,wp_7 closed for this scenario.
+[04:29:46] [Bottleneck] repeat 3/5 (attempt 7): submitting
+[04:31:48] [Bottleneck] repeat 3/5 (attempt 7): run_benchmark_concurrent.py exited with code 0
+[04:32:09] [Bottleneck] repeat 3/5 (attempt 7): traffic-scheduling analyze exited 0
+[04:32:14] [Bottleneck] repeat 3/5 (attempt 7): task-planning analyze exited 0
+[04:32:14] [Bottleneck] repeat 3/5 (attempt 7): outcome annotation exited 0
+tasks per robot: tb3_robot1 1, tb3_robot2 1, tb3_robot3 1
+robots the fleet used: 3 of 3
+path per robot: tb3_robot1 5.81 m, tb3_robot2 16.75 m, tb3_robot3 6.51 m
+tasks completed: 3 of 3
+resolved conflicts: 2
+furthest from any lane: tb3_robot1 0.20 m, tb3_robot2 0.25 m, tb3_robot3 0.27 m
+fleet state for tb3_robot1: 135 sample(s), gaps head 0.8 s, max 1.0 s, tail 0.2 s
+fleet state for tb3_robot2: 135 sample(s), gaps head 0.8 s, max 1.0 s, tail 0.2 s
+fleet state for tb3_robot3: 135 sample(s), gaps head 0.8 s, max 1.0 s, tail 0.2 s
+robot issues: tb3_robot2 {'navigation': 2}, tb3_robot3 {'navigation': 9}
+
+VALID N=3 SAMPLE: 3 robot(s) carried a task, each of them moved, and every dispatched task completed.
+[04:32:14] [Bottleneck] attempt id 7 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:32:14] [Bottleneck] repeat 4/5 (attempt 8): full teardown + bring-up
+[04:32:14] Tearing down
+[04:32:15] Navigation stopped on 3 robots.
+[04:32:26] Teardown complete
+[04:32:29] waiting for /tb3_robot1/tf...
+[04:32:44] All 3 robots publish scan and tf.
+[04:32:50] Placed 3 robots on their route starts.
+[04:32:53] Seeded the initial pose of 3 robots from the navigation graph.
+[04:32:57] All 3 robots publish map -> odom.
+[04:32:59] Seed check for [tb3_robot1]: off by 0.240 m and 0.026 rad.
+[04:33:01] Seed check for [tb3_robot2]: off by 0.172 m and 0.090 rad.
+[04:33:03] Seed check for [tb3_robot3]: off by 0.196 m and 0.043 rad.
+[04:33:20] all 3 robots registered after 8x2s (fleet_adapter_attempt8.log)
+[04:33:35] Lane wp_6,wp_7 closed for this scenario.
+[04:33:38] [Bottleneck] repeat 4/5 (attempt 8): submitting
+[04:38:44] [Bottleneck] repeat 4/5 (attempt 8): run_benchmark_concurrent.py exited with code 0
+[04:39:13] [Bottleneck] repeat 4/5 (attempt 8): traffic-scheduling analyze exited 0
+[04:39:24] [Bottleneck] repeat 4/5 (attempt 8): task-planning analyze exited 0
+[04:39:24] [Bottleneck] repeat 4/5 (attempt 8): outcome annotation exited 0
+tasks per robot: tb3_robot1 1, tb3_robot2 1, tb3_robot3 1
+robots the fleet used: 3 of 3
+path per robot: tb3_robot1 21.03 m, tb3_robot2 5.26 m, tb3_robot3 19.89 m
+tasks completed: 2 of 3
+resolved conflicts: 4
+furthest from any lane: tb3_robot1 0.73 m, tb3_robot2 0.60 m, tb3_robot3 0.59 m
+fleet state for tb3_robot1: 319 sample(s), gaps head 0.6 s, max 1.0 s, tail 0.4 s
+fleet state for tb3_robot2: 319 sample(s), gaps head 0.6 s, max 1.0 s, tail 0.4 s
+fleet state for tb3_robot3: 319 sample(s), gaps head 0.6 s, max 1.0 s, tail 0.4 s
+robot issues: tb3_robot1 {'navigation': 44}
+
+NOT A VALID N=3 SAMPLE: 2 of 3 tasks completed, so the repeat has a makespan for some routes and none for others
+[04:39:24] [Bottleneck] repeat 4 (attempt 8): recorded but not an N=3 sample; kept as [not_n3_attempt_8] and not counted.
+[04:39:24] [Bottleneck] attempt id 8 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:39:24] [Bottleneck] repeat 4/5 (attempt 9): full teardown + bring-up
+[04:39:24] Tearing down
+[04:39:25] Navigation stopped on 3 robots.
+[04:39:36] Teardown complete
+[04:39:39] waiting for /tb3_robot1/tf...
+[04:39:55] All 3 robots publish scan and tf.
+[04:40:00] Placed 3 robots on their route starts.
+[04:40:04] Seeded the initial pose of 3 robots from the navigation graph.
+[04:40:08] All 3 robots publish map -> odom.
+[04:40:10] Seed check for [tb3_robot1]: off by 0.228 m and 0.026 rad.
+[04:40:12] Seed check for [tb3_robot2]: off by 0.170 m and 0.076 rad.
+[04:40:14] Seed check for [tb3_robot3]: off by 0.206 m and 0.049 rad.
+[04:40:31] all 3 robots registered after 8x2s (fleet_adapter_attempt9.log)
+[04:40:47] Lane wp_6,wp_7 closed for this scenario.
+[04:40:50] [Bottleneck] repeat 4/5 (attempt 9): submitting
+[04:45:56] [Bottleneck] repeat 4/5 (attempt 9): run_benchmark_concurrent.py exited with code 0
+[04:46:13] [Bottleneck] repeat 4 (attempt 9): preflight failed, see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_9/preflight.log -- discarding.
+[04:46:13] [Bottleneck] attempt id 9 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:46:13] [Bottleneck] repeat 4/5 (attempt 10): full teardown + bring-up
+[04:46:13] Tearing down
+[04:46:14] Navigation stopped on 3 robots.
+[04:46:25] Teardown complete
+[04:46:28] waiting for /tb3_robot1/tf...
+[04:46:43] All 3 robots publish scan and tf.
+[04:46:48] Placed 3 robots on their route starts.
+[04:46:51] Seeded the initial pose of 3 robots from the navigation graph.
+[04:46:56] All 3 robots publish map -> odom.
+[04:46:57] Seed check for [tb3_robot1]: off by 0.231 m and 0.027 rad.
+[04:46:59] Seed check for [tb3_robot2]: off by 0.170 m and 0.087 rad.
+[04:47:01] Seed check for [tb3_robot3]: off by 0.210 m and 0.051 rad.
+[04:47:18] all 3 robots registered after 8x2s (fleet_adapter_attempt10.log)
+[04:47:34] Lane wp_6,wp_7 closed for this scenario.
+[04:47:37] [Bottleneck] repeat 4/5 (attempt 10): submitting
+[04:50:27] [Bottleneck] repeat 4/5 (attempt 10): run_benchmark_concurrent.py exited with code 0
+[04:50:44] [Bottleneck] repeat 4/5 (attempt 10): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_10/physics_check.log) -- discarding this attempt, will retry as repeat 4
+[04:50:44] [Bottleneck] attempt id 10 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:50:44] [Bottleneck] repeat 4/5 (attempt 11): full teardown + bring-up
+[04:50:44] Tearing down
+[04:50:44] Navigation stopped on 3 robots.
+[04:50:55] Teardown complete
+[04:50:58] waiting for /tb3_robot1/tf...
+[04:51:13] All 3 robots publish scan and tf.
+[04:51:18] Placed 3 robots on their route starts.
+[04:51:22] Seeded the initial pose of 3 robots from the navigation graph.
+[04:51:26] All 3 robots publish map -> odom.
+[04:51:28] Seed check for [tb3_robot1]: off by 0.222 m and 0.030 rad.
+[04:51:30] Seed check for [tb3_robot2]: off by 0.188 m and 0.075 rad.
+[04:51:32] Seed check for [tb3_robot3]: off by 0.234 m and 0.042 rad.
+[04:51:49] all 3 robots registered after 8x2s (fleet_adapter_attempt11.log)
+[04:52:05] Lane wp_6,wp_7 closed for this scenario.
+[04:52:08] [Bottleneck] repeat 4/5 (attempt 11): submitting
+[04:57:13] [Bottleneck] repeat 4/5 (attempt 11): run_benchmark_concurrent.py exited with code 0
+[04:57:31] [Bottleneck] repeat 4/5 (attempt 11): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_11/physics_check.log) -- discarding this attempt, will retry as repeat 4
+[04:57:31] [Bottleneck] attempt id 11 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[04:57:31] [Bottleneck] repeat 4/5 (attempt 12): full teardown + bring-up
+[04:57:31] Tearing down
+[04:57:31] Navigation stopped on 3 robots.
+[04:57:42] Teardown complete
+[04:57:45] waiting for /tb3_robot1/tf...
+[04:58:01] All 3 robots publish scan and tf.
+[04:58:06] Placed 3 robots on their route starts.
+[04:58:09] Seeded the initial pose of 3 robots from the navigation graph.
+[04:58:13] All 3 robots publish map -> odom.
+[04:58:15] Seed check for [tb3_robot1]: off by 0.224 m and 0.039 rad.
+[04:58:17] Seed check for [tb3_robot2]: off by 0.181 m and 0.081 rad.
+[04:58:19] Seed check for [tb3_robot3]: off by 0.216 m and 0.046 rad.
+[04:58:36] all 3 robots registered after 8x2s (fleet_adapter_attempt12.log)
+[04:58:51] Lane wp_6,wp_7 closed for this scenario.
+[04:58:54] [Bottleneck] repeat 4/5 (attempt 12): submitting
+[05:04:00] [Bottleneck] repeat 4/5 (attempt 12): run_benchmark_concurrent.py exited with code 0
+[05:04:17] [Bottleneck] repeat 4/5 (attempt 12): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_12/physics_check.log) -- discarding this attempt, will retry as repeat 4
+[05:04:17] [Bottleneck] attempt id 12 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[05:04:17] [Bottleneck] repeat 4/5 (attempt 13): full teardown + bring-up
+[05:04:17] Tearing down
+[05:04:18] Navigation stopped on 3 robots.
+[05:04:29] Teardown complete
+[05:04:32] waiting for /tb3_robot1/tf...
+[05:04:47] All 3 robots publish scan and tf.
+[05:04:52] Placed 3 robots on their route starts.
+[05:04:55] Seeded the initial pose of 3 robots from the navigation graph.
+[05:04:59] All 3 robots publish map -> odom.
+[05:05:01] Seed check for [tb3_robot1]: off by 0.210 m and 0.037 rad.
+[05:05:03] Seed check for [tb3_robot2]: off by 0.183 m and 0.086 rad.
+[05:05:04] Seed check for [tb3_robot3]: off by 0.196 m and 0.047 rad.
+[05:05:22] all 3 robots registered after 8x2s (fleet_adapter_attempt13.log)
+[05:05:37] Lane wp_6,wp_7 closed for this scenario.
+[05:05:40] [Bottleneck] repeat 4/5 (attempt 13): submitting
+[05:10:14] [Bottleneck] repeat 4/5 (attempt 13): run_benchmark_concurrent.py exited with code 0
+[05:10:32] [Bottleneck] repeat 4/5 (attempt 13): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_13/physics_check.log) -- discarding this attempt, will retry as repeat 4
+[05:10:32] [Bottleneck] attempt id 13 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[05:10:32] [Bottleneck] repeat 4/5 (attempt 14): full teardown + bring-up
+[05:10:32] Tearing down
+[05:10:32] Navigation stopped on 3 robots.
+[05:10:44] Teardown complete
+[05:10:47] waiting for /tb3_robot1/tf...
+[05:11:02] All 3 robots publish scan and tf.
+[05:11:07] Placed 3 robots on their route starts.
+[05:11:10] Seeded the initial pose of 3 robots from the navigation graph.
+[05:11:14] All 3 robots publish map -> odom.
+[05:11:16] Seed check for [tb3_robot1]: off by 0.240 m and 0.030 rad.
+[05:11:18] Seed check for [tb3_robot2]: off by 0.173 m and 0.080 rad.
+[05:11:20] Seed check for [tb3_robot3]: off by 0.239 m and 0.047 rad.
+[05:11:37] all 3 robots registered after 8x2s (fleet_adapter_attempt14.log)
+[05:11:52] Lane wp_6,wp_7 closed for this scenario.
+[05:11:55] [Bottleneck] repeat 4/5 (attempt 14): submitting
+[05:15:01] [Bottleneck] repeat 4/5 (attempt 14): run_benchmark_concurrent.py exited with code 0
+[05:15:18] [Bottleneck] repeat 4/5 (attempt 14): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_14/physics_check.log) -- discarding this attempt, will retry as repeat 4
+[05:15:18] [Bottleneck] attempt id 14 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355, taking the next.
+[05:15:18] [Bottleneck] repeat 4/5 (attempt 15): full teardown + bring-up
+[05:15:18] Tearing down
+[05:15:18] Navigation stopped on 3 robots.
+[05:15:30] Teardown complete
+[05:15:33] waiting for /tb3_robot1/tf...
+[05:15:47] All 3 robots publish scan and tf.
+[05:15:52] Placed 3 robots on their route starts.
+[05:15:56] Seeded the initial pose of 3 robots from the navigation graph.
+[05:16:00] All 3 robots publish map -> odom.
+[05:16:02] Seed check for [tb3_robot1]: off by 0.233 m and 0.032 rad.
+[05:16:03] Seed check for [tb3_robot2]: off by 0.170 m and 0.085 rad.
+[05:16:05] Seed check for [tb3_robot3]: off by 0.224 m and 0.040 rad.
+[05:16:22] all 3 robots registered after 8x2s (fleet_adapter_attempt15.log)
+[05:16:38] Lane wp_6,wp_7 closed for this scenario.
+[05:16:41] [Bottleneck] repeat 4/5 (attempt 15): submitting
+[05:21:47] [Bottleneck] repeat 4/5 (attempt 15): run_benchmark_concurrent.py exited with code 0
+[05:22:04] [Bottleneck] repeat 4/5 (attempt 15): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_15/physics_check.log) -- discarding this attempt, will retry as repeat 4
+[05:22:04] [Bottleneck] 3/5 repeats completed after 15 attempt(s)
+merged 3 repeat dir(s) into 3 task entries -> /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/repeats_summary.json
+[05:22:04] [Bottleneck] merge_repeat_metrics exited with code 0
+[05:22:04] Tearing down
+[05:22:05] Navigation stopped on 3 robots.
+[05:22:16] Teardown complete
+[05:22:16] === [Bottleneck] DONE: /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355 ===
+[05:22:16] === [Head-on] -> /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522 with 0 repeat(s) present ===
+[05:22:16] [Head-on] repeat 1/5 (attempt 1): full teardown + bring-up
+[05:22:16] Tearing down
+[05:22:16] WARNING: navigation not confirmed stopped; see /home/eiu/rmf_ws/src/benchmark/.session/simulation/stop_robot_navigation.log
+[05:22:27] Teardown complete
+[05:22:30] waiting for /tb3_robot1/tf...
+[05:22:45] All 3 robots publish scan and tf.
+[05:22:50] Placed 3 robots on their route starts.
+[05:22:53] Seeded the initial pose of 3 robots from the navigation graph.
+[05:22:57] All 3 robots publish map -> odom.
+[05:22:59] Seed check for [tb3_robot1]: off by 0.209 m and 0.034 rad.
+[05:23:00] Seed check for [tb3_robot2]: off by 0.074 m and 0.002 rad.
+[05:23:02] Seed check for [tb3_robot3]: off by 0.306 m and 0.011 rad.
+[05:23:19] all 3 robots registered after 8x2s (fleet_adapter_attempt1.log)
+[05:23:32] [Head-on] repeat 1/5 (attempt 1): submitting
+[05:25:48] [Head-on] repeat 1/5 (attempt 1): run_benchmark_concurrent.py exited with code 0
+[05:26:05] [Head-on] repeat 1/5 (attempt 1): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_1/physics_check.log) -- discarding this attempt, will retry as repeat 1
+[05:26:05] [Head-on] attempt id 1 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[05:26:05] [Head-on] repeat 1/5 (attempt 2): full teardown + bring-up
+[05:26:05] Tearing down
+[05:26:05] Navigation stopped on 3 robots.
+[05:26:16] Teardown complete
+[05:26:19] waiting for /tb3_robot1/tf...
+[05:26:34] All 3 robots publish scan and tf.
+[05:26:39] Placed 3 robots on their route starts.
+[05:26:42] Seeded the initial pose of 3 robots from the navigation graph.
+[05:26:46] All 3 robots publish map -> odom.
+[05:26:48] Seed check for [tb3_robot1]: off by 0.243 m and 0.034 rad.
+[05:26:50] Seed check for [tb3_robot2]: off by 0.093 m and 0.003 rad.
+[05:26:52] Seed check for [tb3_robot3]: off by 0.307 m and 0.005 rad.
+[05:27:09] all 3 robots registered after 8x2s (fleet_adapter_attempt2.log)
+[05:27:22] [Head-on] repeat 1/5 (attempt 2): submitting
+[05:32:27] [Head-on] repeat 1/5 (attempt 2): run_benchmark_concurrent.py exited with code 0
+[05:32:45] [Head-on] repeat 1/5 (attempt 2): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_2/physics_check.log) -- discarding this attempt, will retry as repeat 1
+[05:32:45] [Head-on] attempt id 2 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[05:32:45] [Head-on] repeat 1/5 (attempt 3): full teardown + bring-up
+[05:32:45] Tearing down
+[05:32:46] Navigation stopped on 3 robots.
+[05:32:57] Teardown complete
+[05:33:00] waiting for /tb3_robot1/tf...
+[05:33:46] All 3 robots publish scan and tf.
+[05:33:51] Placed 3 robots on their route starts.
+[05:33:54] Seeded the initial pose of 3 robots from the navigation graph.
+[05:33:58] All 3 robots publish map -> odom.
+[05:34:00] Seed check for [tb3_robot1]: off by 0.220 m and 0.036 rad.
+[05:34:02] Seed check for [tb3_robot2]: off by 0.085 m and 0.004 rad.
+[05:34:04] Seed check for [tb3_robot3]: off by 0.312 m and 0.004 rad.
+[05:34:21] all 3 robots registered after 8x2s (fleet_adapter_attempt3.log)
+[05:34:34] [Head-on] repeat 1/5 (attempt 3): submitting
+[05:39:39] [Head-on] repeat 1/5 (attempt 3): run_benchmark_concurrent.py exited with code 0
+[05:39:57] [Head-on] repeat 1/5 (attempt 3): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_3/physics_check.log) -- discarding this attempt, will retry as repeat 1
+[05:39:57] [Head-on] attempt id 3 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[05:39:57] [Head-on] repeat 1/5 (attempt 4): full teardown + bring-up
+[05:39:57] Tearing down
+[05:39:57] Navigation stopped on 3 robots.
+[05:40:08] Teardown complete
+[05:40:11] waiting for /tb3_robot1/tf...
+[05:40:27] All 3 robots publish scan and tf.
+[05:40:32] Placed 3 robots on their route starts.
+[05:40:35] Seeded the initial pose of 3 robots from the navigation graph.
+[05:40:39] All 3 robots publish map -> odom.
+[05:40:41] Seed check for [tb3_robot1]: off by 0.245 m and 0.024 rad.
+[05:40:43] Seed check for [tb3_robot2]: off by 0.079 m and 0.002 rad.
+[05:40:44] Seed check for [tb3_robot3]: off by 0.291 m and 0.008 rad.
+[05:42:48] TIMEOUT waiting for registration (fleet_adapter_attempt4.log)
+[05:42:48] [Head-on] repeat 1/5 (attempt 4): fleet bundle failed to come up -- discarding this attempt and retrying (full teardown + rebuild). 0/5 repeats done so far.
+[05:42:48] [Head-on] attempt id 4 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[05:42:48] [Head-on] repeat 1/5 (attempt 5): full teardown + bring-up
+[05:42:48] Tearing down
+[05:43:03] WARNING: navigation not confirmed stopped; see /home/eiu/rmf_ws/src/benchmark/.session/simulation/stop_robot_navigation.log
+[05:43:14] Teardown complete
+[05:43:17] waiting for /tb3_robot1/tf...
+[05:43:32] All 3 robots publish scan and tf.
+[05:43:37] Placed 3 robots on their route starts.
+[05:43:41] Seeded the initial pose of 3 robots from the navigation graph.
+[05:43:45] All 3 robots publish map -> odom.
+[05:43:47] Seed check for [tb3_robot1]: off by 0.228 m and 0.028 rad.
+[05:43:49] Seed check for [tb3_robot2]: off by 0.068 m and 0.002 rad.
+[05:43:51] Seed check for [tb3_robot3]: off by 0.291 m and 0.011 rad.
+[05:44:08] all 3 robots registered after 8x2s (fleet_adapter_attempt5.log)
+[05:44:21] [Head-on] repeat 1/5 (attempt 5): submitting
+[05:49:27] [Head-on] repeat 1/5 (attempt 5): run_benchmark_concurrent.py exited with code 0
+[05:49:44] [Head-on] repeat 1/5 (attempt 5): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_5/physics_check.log) -- discarding this attempt, will retry as repeat 1
+[05:49:44] [Head-on] attempt id 5 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[05:49:44] [Head-on] repeat 1/5 (attempt 6): full teardown + bring-up
+[05:49:44] Tearing down
+[05:49:44] Navigation stopped on 3 robots.
+[05:49:56] Teardown complete
+[05:49:59] waiting for /tb3_robot1/tf...
+[05:50:14] All 3 robots publish scan and tf.
+[05:50:19] Placed 3 robots on their route starts.
+[05:50:22] Seeded the initial pose of 3 robots from the navigation graph.
+[05:50:26] All 3 robots publish map -> odom.
+[05:50:28] Seed check for [tb3_robot1]: off by 0.223 m and 0.023 rad.
+[05:50:30] Seed check for [tb3_robot2]: off by 0.084 m and 0.000 rad.
+[05:50:31] Seed check for [tb3_robot3]: off by 0.316 m and 0.004 rad.
+[05:50:49] all 3 robots registered after 8x2s (fleet_adapter_attempt6.log)
+[05:51:02] [Head-on] repeat 1/5 (attempt 6): submitting
+[05:53:20] [Head-on] repeat 1/5 (attempt 6): run_benchmark_concurrent.py exited with code 0
+[05:53:37] [Head-on] repeat 1/5 (attempt 6): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_6/physics_check.log) -- discarding this attempt, will retry as repeat 1
+[05:53:37] [Head-on] attempt id 6 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[05:53:37] [Head-on] repeat 1/5 (attempt 7): full teardown + bring-up
+[05:53:37] Tearing down
+[05:53:37] Navigation stopped on 3 robots.
+[05:53:48] Teardown complete
+[05:53:51] waiting for /tb3_robot1/tf...
+[05:54:06] All 3 robots publish scan and tf.
+[05:54:11] Placed 3 robots on their route starts.
+[05:54:14] Seeded the initial pose of 3 robots from the navigation graph.
+[05:54:18] All 3 robots publish map -> odom.
+[05:54:20] Seed check for [tb3_robot1]: off by 0.237 m and 0.035 rad.
+[05:54:22] Seed check for [tb3_robot2]: off by 0.077 m and 0.002 rad.
+[05:54:23] Seed check for [tb3_robot3]: off by 0.294 m and 0.001 rad.
+[05:54:40] all 3 robots registered after 8x2s (fleet_adapter_attempt7.log)
+[05:54:53] [Head-on] repeat 1/5 (attempt 7): submitting
+[05:57:43] [Head-on] repeat 1/5 (attempt 7): run_benchmark_concurrent.py exited with code 0
+[05:58:00] [Head-on] repeat 1/5 (attempt 7): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_7/physics_check.log) -- discarding this attempt, will retry as repeat 1
+[05:58:00] [Head-on] attempt id 7 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[05:58:00] [Head-on] repeat 1/5 (attempt 8): full teardown + bring-up
+[05:58:00] Tearing down
+[05:58:01] Navigation stopped on 3 robots.
+[05:58:12] Teardown complete
+[05:58:15] waiting for /tb3_robot1/tf...
+[05:58:30] All 3 robots publish scan and tf.
+[05:58:35] Placed 3 robots on their route starts.
+[05:58:39] Seeded the initial pose of 3 robots from the navigation graph.
+[05:58:43] All 3 robots publish map -> odom.
+[05:58:45] Seed check for [tb3_robot1]: off by 0.247 m and 0.022 rad.
+[05:58:46] Seed check for [tb3_robot2]: off by 0.069 m and 0.004 rad.
+[05:58:48] Seed check for [tb3_robot3]: off by 0.296 m and 0.011 rad.
+[05:59:05] all 3 robots registered after 8x2s (fleet_adapter_attempt8.log)
+[05:59:18] [Head-on] repeat 1/5 (attempt 8): submitting
+[06:04:24] [Head-on] repeat 1/5 (attempt 8): run_benchmark_concurrent.py exited with code 0
+[06:04:41] [Head-on] repeat 1/5 (attempt 8): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_8/physics_check.log) -- discarding this attempt, will retry as repeat 1
+[06:04:41] [Head-on] attempt id 8 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[06:04:41] [Head-on] repeat 1/5 (attempt 9): full teardown + bring-up
+[06:04:41] Tearing down
+[06:04:42] Navigation stopped on 3 robots.
+[06:04:53] Teardown complete
+[06:04:56] waiting for /tb3_robot1/tf...
+[06:05:20] All 3 robots publish scan and tf.
+[06:05:25] Placed 3 robots on their route starts.
+[06:05:29] Seeded the initial pose of 3 robots from the navigation graph.
+[06:05:33] All 3 robots publish map -> odom.
+[06:05:35] Seed check for [tb3_robot1]: off by 0.237 m and 0.032 rad.
+[06:05:36] Seed check for [tb3_robot2]: off by 0.090 m and 0.004 rad.
+[06:05:38] Seed check for [tb3_robot3]: off by 0.328 m and 0.007 rad.
+[06:05:55] all 3 robots registered after 8x2s (fleet_adapter_attempt9.log)
+[06:06:08] [Head-on] repeat 1/5 (attempt 9): submitting
+[06:11:14] [Head-on] repeat 1/5 (attempt 9): run_benchmark_concurrent.py exited with code 0
+[06:11:31] [Head-on] repeat 1/5 (attempt 9): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_9/physics_check.log) -- discarding this attempt, will retry as repeat 1
+[06:11:31] [Head-on] attempt id 9 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[06:11:31] [Head-on] repeat 1/5 (attempt 10): full teardown + bring-up
+[06:11:31] Tearing down
+[06:11:32] Navigation stopped on 3 robots.
+[06:11:43] Teardown complete
+[06:11:46] waiting for /tb3_robot1/tf...
+[06:12:11] All 3 robots publish scan and tf.
+[06:12:16] Placed 3 robots on their route starts.
+[06:12:19] Seeded the initial pose of 3 robots from the navigation graph.
+[06:12:23] All 3 robots publish map -> odom.
+[06:12:25] Seed check for [tb3_robot1]: off by 0.246 m and 0.032 rad.
+[06:12:27] Seed check for [tb3_robot2]: off by 0.074 m and 0.001 rad.
+[06:12:29] Seed check for [tb3_robot3]: off by 0.327 m and 0.003 rad.
+[06:12:46] all 3 robots registered after 8x2s (fleet_adapter_attempt10.log)
+[06:12:59] [Head-on] repeat 1/5 (attempt 10): submitting
+[06:15:20] [Head-on] repeat 1/5 (attempt 10): run_benchmark_concurrent.py exited with code 0
+[06:15:43] [Head-on] repeat 1/5 (attempt 10): traffic-scheduling analyze exited 0
+[06:15:48] [Head-on] repeat 1/5 (attempt 10): task-planning analyze exited 0
+[06:15:48] [Head-on] repeat 1/5 (attempt 10): outcome annotation exited 0
+tasks per robot: tb3_robot1 1, tb3_robot2 1, tb3_robot3 1
+robots the fleet used: 3 of 3
+path per robot: tb3_robot1 19.87 m, tb3_robot2 17.36 m, tb3_robot3 12.36 m
+tasks completed: 3 of 3
+resolved conflicts: 2
+furthest from any lane: tb3_robot1 1.25 m, tb3_robot2 0.43 m, tb3_robot3 0.41 m
+fleet state for tb3_robot1: 154 sample(s), gaps head 0.6 s, max 1.0 s, tail 0.4 s
+fleet state for tb3_robot2: 154 sample(s), gaps head 0.6 s, max 1.0 s, tail 0.4 s
+fleet state for tb3_robot3: 154 sample(s), gaps head 0.6 s, max 1.0 s, tail 0.4 s
+robot issues: tb3_robot1 {'navigation': 24}, tb3_robot2 {'navigation': 30}
+
+VALID N=3 SAMPLE: 3 robot(s) carried a task, each of them moved, and every dispatched task completed.
+[06:15:48] [Head-on] attempt id 10 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[06:15:48] [Head-on] repeat 2/5 (attempt 11): full teardown + bring-up
+[06:15:48] Tearing down
+[06:15:49] Navigation stopped on 3 robots.
+[06:16:00] Teardown complete
+[06:16:03] waiting for /tb3_robot1/tf...
+[06:16:18] All 3 robots publish scan and tf.
+[06:16:23] Placed 3 robots on their route starts.
+[06:16:26] Seeded the initial pose of 3 robots from the navigation graph.
+[06:16:30] All 3 robots publish map -> odom.
+[06:16:32] Seed check for [tb3_robot1]: off by 0.225 m and 0.036 rad.
+[06:16:34] Seed check for [tb3_robot2]: off by 0.089 m and 0.002 rad.
+[06:16:35] Seed check for [tb3_robot3]: off by 0.313 m and 0.009 rad.
+[06:16:52] all 3 robots registered after 8x2s (fleet_adapter_attempt11.log)
+[06:17:05] [Head-on] repeat 2/5 (attempt 11): submitting
+[06:22:11] [Head-on] repeat 2/5 (attempt 11): run_benchmark_concurrent.py exited with code 0
+[06:22:29] [Head-on] repeat 2/5 (attempt 11): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_11/physics_check.log) -- discarding this attempt, will retry as repeat 2
+[06:22:29] [Head-on] attempt id 11 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[06:22:29] [Head-on] repeat 2/5 (attempt 12): full teardown + bring-up
+[06:22:29] Tearing down
+[06:22:29] Navigation stopped on 3 robots.
+[06:22:40] Teardown complete
+[06:22:43] waiting for /tb3_robot1/tf...
+[06:22:58] All 3 robots publish scan and tf.
+[06:23:03] Placed 3 robots on their route starts.
+[06:23:07] Seeded the initial pose of 3 robots from the navigation graph.
+[06:23:11] All 3 robots publish map -> odom.
+[06:23:13] Seed check for [tb3_robot1]: off by 0.233 m and 0.031 rad.
+[06:23:15] Seed check for [tb3_robot2]: off by 0.088 m and 0.002 rad.
+[06:23:17] Seed check for [tb3_robot3]: off by 0.306 m and 0.002 rad.
+[06:23:35] all 3 robots registered after 8x2s (fleet_adapter_attempt12.log)
+[06:23:48] [Head-on] repeat 2/5 (attempt 12): submitting
+[06:28:53] [Head-on] repeat 2/5 (attempt 12): run_benchmark_concurrent.py exited with code 0
+[06:29:11] [Head-on] repeat 2/5 (attempt 12): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_12/physics_check.log) -- discarding this attempt, will retry as repeat 2
+[06:29:11] [Head-on] attempt id 12 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[06:29:11] [Head-on] repeat 2/5 (attempt 13): full teardown + bring-up
+[06:29:11] Tearing down
+[06:29:11] Navigation stopped on 3 robots.
+[06:29:23] Teardown complete
+[06:29:26] waiting for /tb3_robot1/tf...
+[06:29:43] All 3 robots publish scan and tf.
+[06:29:48] Placed 3 robots on their route starts.
+[06:29:51] Seeded the initial pose of 3 robots from the navigation graph.
+[06:29:56] All 3 robots publish map -> odom.
+[06:29:58] Seed check for [tb3_robot1]: off by 0.235 m and 0.032 rad.
+[06:29:59] Seed check for [tb3_robot2]: off by 0.064 m and 0.001 rad.
+[06:30:01] Seed check for [tb3_robot3]: off by 0.310 m and 0.009 rad.
+[06:32:05] TIMEOUT waiting for registration (fleet_adapter_attempt13.log)
+[06:32:05] [Head-on] repeat 2/5 (attempt 13): fleet bundle failed to come up -- discarding this attempt and retrying (full teardown + rebuild). 1/5 repeats done so far.
+[06:32:05] [Head-on] attempt id 13 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[06:32:05] [Head-on] repeat 2/5 (attempt 14): full teardown + bring-up
+[06:32:05] Tearing down
+[06:32:05] Navigation stopped on 3 robots.
+[06:32:16] Teardown complete
+[06:32:19] waiting for /tb3_robot1/tf...
+[06:32:49] All 3 robots publish scan and tf.
+[06:32:54] Placed 3 robots on their route starts.
+[06:32:57] Seeded the initial pose of 3 robots from the navigation graph.
+[06:33:02] All 3 robots publish map -> odom.
+[06:33:03] Seed check for [tb3_robot1]: off by 0.221 m and 0.034 rad.
+[06:33:05] Seed check for [tb3_robot2]: off by 0.066 m and 0.005 rad.
+[06:33:07] Seed check for [tb3_robot3]: off by 0.313 m and 0.002 rad.
+[06:33:24] all 3 robots registered after 8x2s (fleet_adapter_attempt14.log)
+[06:33:37] [Head-on] repeat 2/5 (attempt 14): submitting
+[06:36:25] [Head-on] repeat 2/5 (attempt 14): run_benchmark_concurrent.py exited with code 0
+[06:36:42] [Head-on] repeat 2/5 (attempt 14): ground-truth check failed (physics glitch or a robot that did not finish on its destination; see /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_14/physics_check.log) -- discarding this attempt, will retry as repeat 2
+[06:36:42] [Head-on] attempt id 14 is already used in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522, taking the next.
+[06:36:42] [Head-on] repeat 2/5 (attempt 15): full teardown + bring-up
+[06:36:42] Tearing down
+[06:36:43] Navigation stopped on 3 robots.
+[06:36:54] Teardown complete
+[06:36:57] waiting for /tb3_robot1/tf...
+[06:37:12] All 3 robots publish scan and tf.
+[06:37:17] Placed 3 robots on their route starts.
+[06:37:20] Seeded the initial pose of 3 robots from the navigation graph.
+[06:37:24] All 3 robots publish map -> odom.
+[06:37:25] Seed check for [tb3_robot1]: off by 0.232 m and 0.028 rad.
+[06:37:27] Seed check for [tb3_robot2]: off by 0.088 m and 0.002 rad.
+[06:37:29] Seed check for [tb3_robot3]: off by 0.310 m and 0.011 rad.
+[06:37:46] all 3 robots registered after 8x2s (fleet_adapter_attempt15.log)
+[06:37:59] [Head-on] repeat 2/5 (attempt 15): submitting
+[06:40:12] [Head-on] repeat 2/5 (attempt 15): run_benchmark_concurrent.py exited with code 0
+[06:40:33] [Head-on] repeat 2/5 (attempt 15): traffic-scheduling analyze exited 0
+[06:40:39] [Head-on] repeat 2/5 (attempt 15): task-planning analyze exited 0
+[06:40:39] [Head-on] repeat 2/5 (attempt 15): outcome annotation exited 0
+tasks per robot: tb3_robot1 1, tb3_robot2 1, tb3_robot3 1
+robots the fleet used: 3 of 3
+path per robot: tb3_robot1 9.92 m, tb3_robot2 17.78 m, tb3_robot3 11.95 m
+tasks completed: 3 of 3
+resolved conflicts: 2
+furthest from any lane: tb3_robot1 0.41 m, tb3_robot2 0.23 m, tb3_robot3 0.35 m
+fleet state for tb3_robot1: 146 sample(s), gaps head 0.6 s, max 1.0 s, tail 0.4 s
+fleet state for tb3_robot2: 146 sample(s), gaps head 0.6 s, max 1.0 s, tail 0.4 s
+fleet state for tb3_robot3: 146 sample(s), gaps head 0.6 s, max 1.0 s, tail 0.4 s
+robot issues: none
+
+VALID N=3 SAMPLE: 3 robot(s) carried a task, each of them moved, and every dispatched task completed.
+[06:40:39] [Head-on] 2/5 repeats completed after 15 attempt(s)
+merged 2 repeat dir(s) into 2 task entries -> /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/repeats_summary.json
+[06:40:39] [Head-on] merge_repeat_metrics exited with code 0
+[06:40:39] Tearing down
+[06:40:40] Navigation stopped on 3 robots.
+[06:40:51] Teardown complete
+[06:40:51] === [Head-on] DONE: /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522 ===
+[06:40:51] ########## RUN COMPLETE [Bottleneck,Head-on] ##########

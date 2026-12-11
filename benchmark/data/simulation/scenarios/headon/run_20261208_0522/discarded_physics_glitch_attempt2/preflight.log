@@ -1,0 +1,26 @@
+/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/attempt_2: 2874 samples over 318.8 s (9.0 Hz)
+dispatched by RMF: tb3_robot1, tb3_robot2, tb3_robot3
+robot         coverage   max gap  travelled  min soc verdict
+------------------------------------------------------------
+tb3_robot1     100.00%      0.1s      7.02m        - ok
+tb3_robot2     100.00%      0.1s     19.32m        - ok
+tb3_robot3     100.00%      0.1s     10.71m        - ok
+
+robot           max amcl sd  against reference
+----------------------------------------------
+tb3_robot1            0.60m  within
+tb3_robot2            0.29m  within
+tb3_robot3            0.46m  within
+A robot above the reference reported an unusually wide pose spread. This is a property of the run, not of the recording, so it is reported and never discards the repeat.
+
+recorded stream             messages      rate   delivered  head gap   max gap  tail gap
+----------------------------------------------------------------------------------------
+/fleet_states                   3173     9.98Hz       99.8%    0.742s    0.164s    0.059s
+/tb3_robot1/scan                3173     9.98Hz       99.8%    0.736s    0.129s    0.076s
+/tb3_robot1/tf                 25388    79.84Hz      190.1%    0.578s    0.051s    0.007s
+/tb3_robot2/scan                3173     9.98Hz       99.8%    0.704s    0.118s    0.095s
+/tb3_robot2/tf                 25387    79.84Hz      190.1%    0.597s    0.051s    0.007s
+/tb3_robot3/scan                3172     9.98Hz       99.8%    0.803s    0.123s    0.085s
+/tb3_robot3/tf                 25385    79.83Hz      190.1%    0.682s    0.050s    0.007s
+
+KEEP: every dispatched robot is tracked, moved, and stayed above the recharge threshold

@@ -1,0 +1,18 @@
+/home/eiu/rmf_ws/src/benchmark/data/simulation/baselines/bottleneck_r2/run_20261208_0216/attempt_7: 913 samples over 100.1 s (9.1 Hz)
+dispatched by RMF: tb3_robot1
+robot         coverage   max gap  travelled  min soc verdict
+------------------------------------------------------------
+tb3_robot1     100.00%      0.1s     13.87m        - ok
+
+robot           max amcl sd  against reference
+----------------------------------------------
+tb3_robot1            1.83m  above
+A robot above the reference reported an unusually wide pose spread. This is a property of the run, not of the recording, so it is reported and never discards the repeat.
+
+recorded stream             messages      rate   delivered  head gap   max gap  tail gap
+----------------------------------------------------------------------------------------
+/fleet_states                    992     9.92Hz       99.2%    0.892s    0.105s    0.009s
+/tb3_robot1/scan                 993     9.93Hz       99.3%    0.717s    0.113s    0.084s
+/tb3_robot1/tf                  7945    79.45Hz      189.2%    0.697s    0.024s    0.004s
+
+KEEP: every dispatched robot is tracked, moved, and stayed above the recharge threshold

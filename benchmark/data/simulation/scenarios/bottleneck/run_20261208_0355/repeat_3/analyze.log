@@ -1,0 +1,297 @@
+{
+  "scenario": "Bottleneck, N=3, CONFIG_01, repeat 3",
+  "bag_path": "/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_7/bag",
+  "robots": [
+    "tb3_robot1",
+    "tb3_robot2",
+    "tb3_robot3"
+  ],
+  "n_submit": 3,
+  "n_conflicts_detected": 2,
+  "2a_method": "schedule feasibility = (resolved + recovered) / classified conflicts; a conflict is recovered when, after an unresolved negotiation, a participant established a new itinerary within 5.0s (replan recovery). Null where no conflict was classified",
+  "2a_method_conflict_free": "conflict-free scheduling rate = itineraries that did not trigger a negotiation / all itineraries; an itinerary triggered one when its participant is in a negotiation_notice and it is that participant's most recent itinerary at or before the notice",
+  "2a_conflict_free_scheduling_pct": 82.75862068965517,
+  "2a_n_itineraries": 29,
+  "2a_n_itineraries_triggering_negotiation": 5,
+  "2a_n_conflicts_classified": 2,
+  "2a_n_task_infeasible": 0,
+  "2a_schedule_feasibility_pct": 100.0,
+  "2a_conflict_outcome_counts": {
+    "resolved_by_negotiation": 2
+  },
+  "2b_method": "planner compute = bid_response - bid_notice (one per task, bounds rmf_task::TaskPlanner); schedule confirm = query_update_1 - itinerary_set (one per itinerary, contains no planning). 2b_scheduling_time_s is the schedule-confirm figure under its original key, kept so metrics files already written stay readable",
+  "2b_planner_compute_s": {
+    "n": 3,
+    "mean": 0.001155535380045573,
+    "stdev": 0.0002983710484501502,
+    "min": 0.0008382797241210938,
+    "max": 0.001430511474609375
+  },
+  "raw_planner_compute_s": [
+    0.00119781494140625,
+    0.001430511474609375,
+    0.0008382797241210938
+  ],
+  "2b_schedule_confirm_s": {
+    "n": 29,
+    "mean": 0.004683790535762392,
+    "stdev": 0.0030325160285206688,
+    "min": 0.00042724609375,
+    "max": 0.010190010070800781
+  },
+  "2b_scheduling_time_s": {
+    "n": 29,
+    "mean": 0.004683790535762392,
+    "stdev": 0.0030325160285206688,
+    "min": 0.00042724609375,
+    "max": 0.010190010070800781
+  },
+  "raw_scheduling_times_s": [
+    0.0018548965454101562,
+    0.0016798973083496094,
+    0.009617090225219727,
+    0.010148048400878906,
+    0.00042724609375,
+    0.010190010070800781,
+    0.0032465457916259766,
+    0.009034156799316406,
+    0.005607128143310547,
+    0.004587888717651367,
+    0.005700588226318359,
+    0.004940509796142578,
+    0.004107475280761719,
+    0.01013326644897461,
+    0.005655050277709961,
+    0.0014655590057373047,
+    0.002312898635864258,
+    0.005780458450317383,
+    0.0033757686614990234,
+    0.0017156600952148438,
+    0.0032503604888916016,
+    0.004013538360595703,
+    0.008651971817016602,
+    0.0018467903137207031,
+    0.0009567737579345703,
+    0.0013806819915771484,
+    0.0032181739807128906,
+    0.0063974857330322266,
+    0.004534006118774414
+  ],
+  "per_conflict": [
+    {
+      "conflict_version": 0,
+      "resolved": true,
+      "participants": [
+        "tb3_robot2",
+        "tb3_robot1"
+      ],
+      "outcome": "resolved_by_negotiation"
+    },
+    {
+      "conflict_version": 1,
+      "resolved": true,
+      "participants": [
+        "tb3_robot3",
+        "tb3_robot2",
+        "tb3_robot1"
+      ],
+      "outcome": "resolved_by_negotiation"
+    }
+  ]
+}
+{
+  "scenario": "Bottleneck, N=3, CONFIG_01, repeat 3",
+  "bag_path": "/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_7/bag",
+  "robots": [
+    "tb3_robot1",
+    "tb3_robot2",
+    "tb3_robot3"
+  ],
+  "analysis_version": 2,
+  "api_state_path": "/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/api_state_attempt7.jsonl",
+  "n_tasks": 3,
+  "n_tasks_completed": 3,
+  "n_tasks_censored": 0,
+  "n_makespan_unresolved": 0,
+  "makespan_resolution_rate_pct": 100.0,
+  "per_task": [
+    {
+      "task_id": "patrol.dispatch-c3a01ec798",
+      "t_submit": 1796704186.6024878,
+      "places": [
+        "wp_2",
+        "wp_5"
+      ],
+      "t_bid_notice": 1796704186.7294576,
+      "t_bid_response": 1796704186.7306554,
+      "planning_latency_s": 0.00119781494140625,
+      "dispatch_id": 0,
+      "dispatch_success": true,
+      "t_award": 1796704191.728286,
+      "route_start_xy": [
+        18.647486653140287,
+        -6.031494200199116
+      ],
+      "robot": "tb3_robot1",
+      "reassigned": false,
+      "task_status": "completed",
+      "t_completed": 1796704237.9862444,
+      "completed": true,
+      "censored": false,
+      "t_last_observed_api": 1796704237.9862444,
+      "queueing_s": 5.125798225402832,
+      "makespan_incl_transit_s": 51.38375663757324,
+      "t_arrival_at_route_start": 1796704191.748537,
+      "t_end_physical": 1796704237.8485515,
+      "makespan_s": 46.2377073764801,
+      "censored_lower_bound_s": null,
+      "makespan_unresolved_reason": null
+    },
+    {
+      "task_id": "patrol.dispatch-3ab2d94de6",
+      "t_submit": 1796704186.6025586,
+      "places": [
+        "wp_3",
+        "wp_4"
+      ],
+      "t_bid_notice": 1796704191.9282641,
+      "t_bid_response": 1796704191.9296947,
+      "planning_latency_s": 0.001430511474609375,
+      "dispatch_id": 1,
+      "dispatch_success": true,
+      "t_award": 1796704196.928285,
+      "route_start_xy": [
+        18.586686207580414,
+        -7.702956449065112
+      ],
+      "robot": "tb3_robot2",
+      "reassigned": false,
+      "task_status": "completed",
+      "t_completed": 1796704297.9885235,
+      "completed": true,
+      "censored": false,
+      "t_last_observed_api": 1796704297.9885235,
+      "queueing_s": 10.32572627067566,
+      "makespan_incl_transit_s": 111.38596487045288,
+      "t_arrival_at_route_start": 1796704196.9485307,
+      "t_end_physical": 1796704297.7485867,
+      "makespan_s": 101.03999280929565,
+      "censored_lower_bound_s": null,
+      "makespan_unresolved_reason": null
+    },
+    {
+      "task_id": "patrol.dispatch-e042fd43e6",
+      "t_submit": 1796704186.6025841,
+      "places": [
+        "wp_4",
+        "wp_3"
+      ],
+      "t_bid_notice": 1796704197.1283848,
+      "t_bid_response": 1796704197.129223,
+      "planning_latency_s": 0.0008382797241210938,
+      "dispatch_id": 2,
+      "dispatch_success": true,
+      "t_award": 1796704202.128269,
+      "route_start_xy": [
+        23.647923297508665,
+        -4.8141352791084335
+      ],
+      "robot": "tb3_robot3",
+      "reassigned": false,
+      "task_status": "completed",
+      "t_completed": 1796704240.1873958,
+      "completed": true,
+      "censored": false,
+      "t_last_observed_api": 1796704240.1873958,
+      "queueing_s": 15.525684833526611,
+      "makespan_incl_transit_s": 53.58481168746948,
+      "t_arrival_at_route_start": 1796704202.1485524,
+      "t_end_physical": 1796704239.8485484,
+      "makespan_s": 38.038843393325806,
+      "censored_lower_bound_s": null,
+      "makespan_unresolved_reason": null
+    }
+  ],
+  "per_robot": {
+    "tb3_robot1": {
+      "n_tasks": 1,
+      "makespan_s": {
+        "n": 1,
+        "mean": 46.2377073764801,
+        "stdev": 0.0,
+        "min": 46.2377073764801,
+        "max": 46.2377073764801
+      },
+      "observed_path_m": 5.809
+    },
+    "tb3_robot2": {
+      "n_tasks": 1,
+      "makespan_s": {
+        "n": 1,
+        "mean": 101.03999280929565,
+        "stdev": 0.0,
+        "min": 101.03999280929565,
+        "max": 101.03999280929565
+      },
+      "observed_path_m": 16.745
+    },
+    "tb3_robot3": {
+      "n_tasks": 1,
+      "makespan_s": {
+        "n": 1,
+        "mean": 38.038843393325806,
+        "stdev": 0.0,
+        "min": 38.038843393325806,
+        "max": 38.038843393325806
+      },
+      "observed_path_m": 6.515
+    }
+  },
+  "1a_task_dispatch_success_rate_pct": 100.0,
+  "1b_planning_latency_s": {
+    "n": 3,
+    "mean": 0.001155535380045573,
+    "stdev": 0.0002983710484501502,
+    "min": 0.0008382797241210938,
+    "max": 0.001430511474609375
+  },
+  "1c_makespan_s": {
+    "n": 3,
+    "mean": 61.77218119303385,
+    "stdev": 34.253118317917206,
+    "min": 38.038843393325806,
+    "max": 101.03999280929565
+  },
+  "1c_makespan_incl_transit_s": {
+    "n": 3,
+    "mean": 72.11817773183186,
+    "stdev": 34.02470412665194,
+    "min": 51.38375663757324,
+    "max": 111.38596487045288
+  },
+  "1c_queueing_s": {
+    "n": 3,
+    "mean": 10.3257364432017,
+    "stdev": 5.199943304069352,
+    "min": 5.125798225402832,
+    "max": 15.525684833526611
+  },
+  "1c_batch_makespan_s": 111.38603568077087,
+  "1c_batch_makespan_status": "complete",
+  "1c_batch_censored_lower_bound_s": null,
+  "1c_batch_makespan_detail": null,
+  "negotiation_message_counts": {
+    "/rmf_traffic/negotiation_notice": 2,
+    "/rmf_traffic/negotiation_proposal": 17,
+    "/rmf_traffic/negotiation_conclusion": 2,
+    "/rmf_traffic/negotiation_rejection": 2,
+    "/rmf_traffic/negotiation_forfeit": 1
+  },
+  "blockade_message_counts": {
+    "/rmf_traffic/blockade_set": 0,
+    "/rmf_traffic/blockade_ready": 0,
+    "/rmf_traffic/blockade_reached": 0,
+    "/rmf_traffic/blockade_release": 0
+  }
+}
+annotated 1 repeat entr(ies) in /home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/bottleneck/run_20261208_0355/attempt_7/repeats_summary.json

@@ -1,0 +1,149 @@
+1796703679.660420 [4]    python3: 192.168.10.0: optional interface was not found.
+1796703679.660452 [4]    python3: selected interface "lo" is not multicast-capable: disabling multicast
+=== Repeat 1/1: submitting 3 concurrent patrol tasks ===
+  route ['wp_2', 'wp_5']: task_id=patrol.dispatch-6f0e39b69f
+  route ['wp_3', 'wp_4']: task_id=patrol.dispatch-68081f7415
+  route ['wp_4', 'wp_3']: task_id=patrol.dispatch-1a9ab45360
+Repeat 1: outcome={'tb3_robot1': 'unknown', 'tb3_robot2': 'unknown', 'tb3_robot3': 'unknown'} total_distance_m={'tb3_robot1': 12.989, 'tb3_robot2': 25.422, 'tb3_robot3': 8.76}
+=== DONE ===
+[
+  {
+    "repeat": 1,
+    "tasks": [
+      {
+        "request_id": "bench_patrol_1_0_ccaff6f7-fccb-4075-af73-5244136cba22",
+        "places": [
+          "wp_2",
+          "wp_5"
+        ],
+        "submit_wall_time": 1796703679.758163,
+        "response": {
+          "state": {
+            "booking": {
+              "id": "patrol.dispatch-6f0e39b69f",
+              "requester": "benchmark_task_planning",
+              "unix_millis_earliest_start_time": 0,
+              "unix_millis_request_time": 1796703679758
+            },
+            "category": "patrol",
+            "detail": {
+              "places": [
+                "wp_2",
+                "wp_5"
+              ],
+              "rounds": 1
+            },
+            "dispatch": {
+              "errors": [],
+              "status": "queued"
+            },
+            "status": "queued",
+            "unix_millis_start_time": 0
+          },
+          "success": true
+        },
+        "task_id": "patrol.dispatch-6f0e39b69f",
+        "terminal_status": null,
+        "task_outcome": "unknown"
+      },
+      {
+        "request_id": "bench_patrol_1_1_496753b3-4b1d-4a00-9725-48790104ceb3",
+        "places": [
+          "wp_3",
+          "wp_4"
+        ],
+        "submit_wall_time": 1796703679.758292,
+        "response": {
+          "state": {
+            "booking": {
+              "id": "patrol.dispatch-68081f7415",
+              "requester": "benchmark_task_planning",
+              "unix_millis_earliest_start_time": 0,
+              "unix_millis_request_time": 1796703679758
+            },
+            "category": "patrol",
+            "detail": {
+              "places": [
+                "wp_3",
+                "wp_4"
+              ],
+              "rounds": 1
+            },
+            "dispatch": {
+              "errors": [],
+              "status": "queued"
+            },
+            "status": "queued",
+            "unix_millis_start_time": 0
+          },
+          "success": true
+        },
+        "task_id": "patrol.dispatch-68081f7415",
+        "terminal_status": null,
+        "task_outcome": "unknown"
+      },
+      {
+        "request_id": "bench_patrol_1_2_cfde3851-3aa7-4629-898a-ca38241352cb",
+        "places": [
+          "wp_4",
+          "wp_3"
+        ],
+        "submit_wall_time": 1796703679.7583454,
+        "response": {
+          "state": {
+            "booking": {
+              "id": "patrol.dispatch-1a9ab45360",
+              "requester": "benchmark_task_planning",
+              "unix_millis_earliest_start_time": 0,
+              "unix_millis_request_time": 1796703679758
+            },
+            "category": "patrol",
+            "detail": {
+              "places": [
+                "wp_4",
+                "wp_3"
+              ],
+              "rounds": 1
+            },
+            "dispatch": {
+              "errors": [],
+              "status": "queued"
+            },
+            "status": "queued",
+            "unix_millis_start_time": 0
+          },
+          "success": true
+        },
+        "task_id": "patrol.dispatch-1a9ab45360",
+        "terminal_status": null,
+        "task_outcome": "unknown"
+      }
+    ],
+    "requested_tasks": 3,
+    "accepted_tasks": 3,
+    "dispatch_complete": true,
+    "fixed_wait_exceeded": false,
+    "completion_wall_time": 1796703811.8899817,
+    "dispatch_status": {
+      "patrol.dispatch-6f0e39b69f": 3,
+      "patrol.dispatch-68081f7415": 3,
+      "patrol.dispatch-1a9ab45360": 3
+    },
+    "total_distance_m": {
+      "tb3_robot1": 12.989,
+      "tb3_robot2": 25.422,
+      "tb3_robot3": 8.76
+    },
+    "task_released": {
+      "patrol.dispatch-6f0e39b69f": true,
+      "patrol.dispatch-68081f7415": true,
+      "patrol.dispatch-1a9ab45360": true
+    },
+    "outcome": {
+      "tb3_robot1": "unknown",
+      "tb3_robot2": "unknown",
+      "tb3_robot3": "unknown"
+    },
+    "outcome_basis": "RMF API terminal status"
+  }
+]

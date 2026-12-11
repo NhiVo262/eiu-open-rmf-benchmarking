@@ -82,6 +82,8 @@ STOP_CONFIRM_TIMEOUT_S=${STOP_CONFIRM_TIMEOUT_S:-60}
 SEED_TIMEOUT_S=${SEED_TIMEOUT_S:-30}
 BIDDING_WINDOW_S=${BIDDING_WINDOW_S:-5.0}
 FIXED_WAIT_S=${FIXED_WAIT_S:-300}
+# Seconds to wait for the bag recorder to subscribe before submitting the batch.
+BAG_SUBSCRIBE_TIMEOUT_S=${BAG_SUBSCRIBE_TIMEOUT_S:-15}
 N3_GATE_ARGS=""
 [ "${N3_REPORT_ONLY:-0}" = "1" ] && N3_GATE_ARGS="--report-only"
 
@@ -648,6 +650,22 @@ run_scenario() {
         setsid ros2 bag record -o "$attempt_dir/bag" "${BAG_TOPICS[@]}" \
             > "$attempt_dir/rosbag_record.log" 2>&1 &
         BAG_PID=$!
+
+        # The dispatcher solicits the first bid of a batch within about 0.1 s of
+        # submission, so a recorder that is still matching its subscriptions misses it
+        # and the task loses its planning latency. Wait for the recorder to say it has
+        # subscribed before submitting. Proceeding on the timeout keeps a recorder that
+        # never prints the line from stalling the collection.
+        local waited=0
+        while ! grep -q "Subscribed to topic '/rmf_task/bid_notice'" \
+                "$attempt_dir/rosbag_record.log" 2>/dev/null; do
+            if [ "$waited" -ge "$BAG_SUBSCRIBE_TIMEOUT_S" ]; then
+                log_warn "rosbag2: no subscription to /rmf_task/bid_notice after ${waited}s; submitting anyway"
+                break
+            fi
+            sleep 1
+            waited=$((waited + 1))
+        done
 
         log_info "task: submitting scenario [$scenario] for repeat $i."
         local window_start window_end

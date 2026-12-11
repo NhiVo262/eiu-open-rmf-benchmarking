@@ -1,0 +1,107 @@
+{
+  "scenario": "Crossing wp_7-wp_8 baseline repeat 5",
+  "bag_path": "/home/eiu/rmf_ws/src/benchmark/data/simulation/baselines/crossing_r3/run_20261208_0243/attempt_5/bag",
+  "robots": [
+    "tb3_robot1"
+  ],
+  "analysis_version": 2,
+  "api_state_path": "/home/eiu/rmf_ws/src/benchmark/data/simulation/baselines/crossing_r3/run_20261208_0243/api_state_attempt5.jsonl",
+  "n_tasks": 1,
+  "n_tasks_completed": 1,
+  "n_tasks_censored": 0,
+  "n_makespan_unresolved": 0,
+  "makespan_resolution_rate_pct": 100.0,
+  "per_task": [
+    {
+      "task_id": "patrol.dispatch-148c32d84d",
+      "t_submit": 1796698429.5944881,
+      "places": [
+        "wp_7",
+        "wp_8"
+      ],
+      "t_bid_notice": 1796698429.604079,
+      "t_bid_response": 1796698429.604835,
+      "planning_latency_s": 0.0007560253143310547,
+      "dispatch_id": 0,
+      "dispatch_success": true,
+      "t_award": 1796698431.6040964,
+      "route_start_xy": [
+        28.56775935121708,
+        -8.942265531011703
+      ],
+      "robot": "tb3_robot1",
+      "reassigned": false,
+      "task_status": "completed",
+      "t_completed": 1796698494.7833686,
+      "completed": true,
+      "censored": false,
+      "t_last_observed_api": 1796698494.7833686,
+      "queueing_s": 2.009608268737793,
+      "makespan_incl_transit_s": 65.188880443573,
+      "t_arrival_at_route_start": 1796698431.68193,
+      "t_end_physical": 1796698494.7821245,
+      "makespan_s": 63.10143852233887,
+      "censored_lower_bound_s": null,
+      "makespan_unresolved_reason": null
+    }
+  ],
+  "per_robot": {
+    "tb3_robot1": {
+      "n_tasks": 1,
+      "makespan_s": {
+        "n": 1,
+        "mean": 63.10143852233887,
+        "stdev": 0.0,
+        "min": 63.10143852233887,
+        "max": 63.10143852233887
+      },
+      "observed_path_m": 3.943
+    }
+  },
+  "1a_task_dispatch_success_rate_pct": 100.0,
+  "1b_planning_latency_s": {
+    "n": 1,
+    "mean": 0.0007560253143310547,
+    "stdev": 0.0,
+    "min": 0.0007560253143310547,
+    "max": 0.0007560253143310547
+  },
+  "1c_makespan_s": {
+    "n": 1,
+    "mean": 63.10143852233887,
+    "stdev": 0.0,
+    "min": 63.10143852233887,
+    "max": 63.10143852233887
+  },
+  "1c_makespan_incl_transit_s": {
+    "n": 1,
+    "mean": 65.188880443573,
+    "stdev": 0.0,
+    "min": 65.188880443573,
+    "max": 65.188880443573
+  },
+  "1c_queueing_s": {
+    "n": 1,
+    "mean": 2.009608268737793,
+    "stdev": 0.0,
+    "min": 2.009608268737793,
+    "max": 2.009608268737793
+  },
+  "1c_batch_makespan_s": 65.188880443573,
+  "1c_batch_makespan_status": "complete",
+  "1c_batch_censored_lower_bound_s": null,
+  "1c_batch_makespan_detail": null,
+  "negotiation_message_counts": {
+    "/rmf_traffic/negotiation_notice": 0,
+    "/rmf_traffic/negotiation_proposal": 0,
+    "/rmf_traffic/negotiation_conclusion": 0,
+    "/rmf_traffic/negotiation_rejection": 0,
+    "/rmf_traffic/negotiation_forfeit": 0
+  },
+  "blockade_message_counts": {
+    "/rmf_traffic/blockade_set": 0,
+    "/rmf_traffic/blockade_ready": 0,
+    "/rmf_traffic/blockade_reached": 0,
+    "/rmf_traffic/blockade_release": 0
+  }
+}

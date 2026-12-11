@@ -1,0 +1,116 @@
+{
+  "scenario": "Head-on, N=3, CONFIG_01",
+  "run_dir": "/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522",
+  "robots": [
+    "tb3_robot1",
+    "tb3_robot2",
+    "tb3_robot3"
+  ],
+  "n_repeats": 2,
+  "n_submit": 6,
+  "n_conflicts_detected": 4,
+  "2a_n_conflicts_classified": 4,
+  "2a_n_task_infeasible": 0,
+  "2a_schedule_feasibility_pct": 100.0,
+  "2a_conflict_outcome_counts": {
+    "resolved_by_negotiation": 4
+  },
+  "2b_scheduling_time_s": {
+    "n": 43,
+    "mean": 0.005196199860683707,
+    "stdev": 0.003477586996835297,
+    "min": 0.0001938343048095703,
+    "max": 0.010847330093383789
+  },
+  "raw_scheduling_times_s": [
+    0.008087396621704102,
+    0.0007078647613525391,
+    0.007292985916137695,
+    0.007077932357788086,
+    0.009551763534545898,
+    0.009259223937988281,
+    0.002135038375854492,
+    0.009795665740966797,
+    0.008439779281616211,
+    0.009128332138061523,
+    0.0012824535369873047,
+    0.0023615360260009766,
+    0.001184701919555664,
+    0.0010280609130859375,
+    0.00121307373046875,
+    0.0034377574920654297,
+    0.0031282901763916016,
+    0.0003418922424316406,
+    0.0042378902435302734,
+    0.0022125244140625,
+    0.0017976760864257812,
+    0.008421659469604492,
+    0.007919549942016602,
+    0.007055521011352539,
+    0.0001938343048095703,
+    0.004919528961181641,
+    0.0045506954193115234,
+    0.005042076110839844,
+    0.007104635238647461,
+    0.005405902862548828,
+    0.009491205215454102,
+    0.0031626224517822266,
+    0.0088348388671875,
+    0.0018002986907958984,
+    0.010847330093383789,
+    0.0017099380493164062,
+    0.009844541549682617,
+    0.009845495223999023,
+    0.0019931793212890625,
+    0.009825944900512695,
+    0.0007369518280029297,
+    0.008477926254272461,
+    0.0025510787963867188
+  ],
+  "per_conflict": [
+    {
+      "conflict_version": 0,
+      "resolved": true,
+      "participants": [
+        "tb3_robot3",
+        "tb3_robot1"
+      ],
+      "outcome": "resolved_by_negotiation",
+      "repeat": 1
+    },
+    {
+      "conflict_version": 1,
+      "resolved": true,
+      "participants": [
+        "tb3_robot1",
+        "tb3_robot2"
+      ],
+      "outcome": "resolved_by_negotiation",
+      "repeat": 1
+    },
+    {
+      "conflict_version": 0,
+      "resolved": true,
+      "participants": [
+        "tb3_robot3",
+        "tb3_robot1"
+      ],
+      "outcome": "resolved_by_negotiation",
+      "repeat": 2
+    },
+    {
+      "conflict_version": 1,
+      "resolved": true,
+      "participants": [
+        "tb3_robot3",
+        "tb3_robot1"
+      ],
+      "outcome": "resolved_by_negotiation",
+      "repeat": 2
+    }
+  ],
+  "per_repeat_source_files": [
+    "/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/repeat_1/traffic_scheduling_metrics.json",
+    "/home/eiu/rmf_ws/src/benchmark/data/simulation/scenarios/headon/run_20261208_0522/repeat_2/traffic_scheduling_metrics.json"
+  ]
+}
